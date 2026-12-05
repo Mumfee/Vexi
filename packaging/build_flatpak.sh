@@ -15,10 +15,10 @@ rm -rf "$BUILD_DIR"
 mkdir -p "$BUILD_DIR" releases/Linux
 
 echo "==> Initializing Flatpak build directory..."
-flatpak build-init "$BUILD_DIR" "$APP_ID" org.gnome.Sdk org.gnome.Platform 50
+flatpak build-init "$BUILD_DIR" "$APP_ID" org.gnome.Sdk org.gnome.Platform 51
 
 echo "==> Compiling and installing Vexi inside Flatpak SDK..."
-flatpak run --filesystem=host --command=bash org.gnome.Sdk//50 -c \
+flatpak run --filesystem=host --command=bash org.gnome.Sdk//51 -c \
     "cd '$REPO_ROOT' && make clean && make && make install PREFIX='$REPO_ROOT/$BUILD_DIR/files'"
 
 echo "==> Finishing Flatpak sandbox configuration..."

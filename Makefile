@@ -6,13 +6,13 @@ APP_ID := io.github.mumfee.Vexi
 HAS_HOST_DEPS := $(shell pkg-config --exists libadwaita-1 2>/dev/null && echo 1 || echo 0)
 
 ifeq ($(HAS_HOST_DEPS),1)
-    CFLAGS := -O2 -Wall -Wextra -Isrc -Ivendor/cjson $(shell pkg-config --cflags libadwaita-1 librsvg-2.0 cairo cairo-svg)
+    override CFLAGS += -O2 -Wall -Wextra -Isrc -Ivendor/cjson $(shell pkg-config --cflags libadwaita-1 librsvg-2.0 cairo cairo-svg)
     LIBS := $(shell pkg-config --libs libadwaita-1 librsvg-2.0 cairo cairo-svg) -lm
     RUN = $(1)
 else
     # Immutable Linux (Bluefin / Fedora Silverblue) Flatpak SDK fallback
-    SDK_ID ?= org.gnome.Sdk//50
-    CFLAGS := -O2 -Wall -Wextra -Isrc -Ivendor/cjson $$(pkg-config --cflags libadwaita-1 librsvg-2.0 cairo cairo-svg)
+    SDK_ID ?= org.gnome.Sdk//51
+    override CFLAGS += -O2 -Wall -Wextra -Isrc -Ivendor/cjson $$(pkg-config --cflags libadwaita-1 librsvg-2.0 cairo cairo-svg)
     LIBS := $$(pkg-config --libs libadwaita-1 librsvg-2.0 cairo cairo-svg) -lm
     RUN = flatpak run --filesystem=host --command=bash $(SDK_ID) -c 'cd $(CURDIR) && $(1)'
 endif
@@ -50,7 +50,7 @@ $(OBJ_DIR)/%.o: vendor/cjson/%.c | $(OBJ_DIR)
 	$(call RUN,$(CC) $(CFLAGS) -c $< -o $@)
 
 $(TARGET): $(OBJS)
-	$(call RUN,$(CC) $(OBJS) $(LIBS) -o $@)
+	$(call RUN,$(CC) $(OBJS) $(LDFLAGS) $(LIBS) -o $@)
 
 install: $(TARGET)
 	install -Dm755 $(TARGET) $(DESTDIR)$(PREFIX)/bin/$(TARGET)
