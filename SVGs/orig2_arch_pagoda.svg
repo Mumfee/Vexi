@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <line x1="100" y1="14" x2="100" y2="42" stroke="#1a1a1a" stroke-width="5"/>
+    <!-- Tier 1 roof -->
+    <path d="M 52,64 Q 100,34 148,64 L 138,72 H 62 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="74" y="72" width="52" height="22" fill="#f5f5f5" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Tier 2 roof -->
+    <path d="M 38,112 Q 100,82 162,112 L 152,120 H 48 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="62" y="120" width="76" height="24" fill="#f5f5f5" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Tier 3 roof -->
+    <path d="M 22,162 Q 100,132 178,162 L 168,170 H 32 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="44" y="170" width="112" height="12" fill="#5d4037" stroke="#1a1a1a" stroke-width="3"/>
+    
+</svg>

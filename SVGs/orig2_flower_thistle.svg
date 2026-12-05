@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <rect x="95" y="122" width="10" height="60" fill="#2e7d32"/>
+    <path d="M 96,158 L 54,136 L 68,128 L 46,112 L 78,120 L 96,142 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 104,158 L 146,136 L 132,128 L 154,112 L 122,120 L 104,142 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="2.5"/>
+    <!-- Purple bloom -->
+    <path d="M 64,76 L 52,36 L 76,52 L 84,22 L 100,46 L 116,22 L 124,52 L 148,36 L 136,76 Z" fill="#7b1fa2" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Green bulb -->
+    <path d="M 62,74 H 138 C 142,112 124,132 100,132 C 76,132 58,112 62,74 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3.5"/>
+    
+</svg>

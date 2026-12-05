@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Set square -->
+    <path d="M 38,108 L 100,174 L 162,108 L 146,94 L 100,144 L 54,94 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Dividers / Compass -->
+    <polygon points="94,38 42,164 56,168 100,62 144,168 158,164 106,38" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="100" cy="36" r="14" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="100" cy="36" r="5" fill="#1a1a1a"/>
+    
+</svg>

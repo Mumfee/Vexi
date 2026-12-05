@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(-75 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(-60 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(-45 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(-30 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(-15 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(0 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(15 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(30 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(45 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(60 100 120)"/>
+<polygon points="95,114 100,24 105,114" fill="#e6a817" transform="rotate(75 100 120)"/>
+<path d="M 52,120 A 48,48 0 0,1 148,120 Z" fill="#f5b81d"/>
+<path d="M 16,134 Q 30,125 44,134 T 72,134 T 100,134 T 128,134 T 156,134 T 184,134 L 184,147 Q 170,156 156,147 T 128,147 T 100,147 T 72,147 T 44,147 T 16,147 Z" fill="#1976d2"/>
+<path d="M 16,158 Q 30,149 44,158 T 72,158 T 100,158 T 128,158 T 156,158 T 184,158 L 184,171 Q 170,180 156,171 T 128,171 T 100,171 T 72,171 T 44,171 T 16,171 Z" fill="#0d47a1"/>
+</svg>

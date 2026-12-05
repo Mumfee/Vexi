@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 104,28 A 72,72 0 1,1 52,46" fill="none" stroke="#166534" stroke-width="20" stroke-linecap="round"/>
+    <path d="M 104,28 A 72,72 0 1,1 52,46" fill="none" stroke="#d4af37" stroke-width="4" stroke-dasharray="9 8"/>
+    <!-- Tail tip entering jaws -->
+    <path d="M 52,46 C 62,36 74,30 88,28" fill="none" stroke="#166534" stroke-width="10" stroke-linecap="round"/>
+    <!-- Sleek serpent head -->
+    <path d="M 80,26 C 92,12 116,12 128,26 C 118,38 96,42 80,32 L 94,28 Z" fill="#166534" stroke="#1a1a1a" stroke-width="2.8" stroke-linejoin="round"/>
+    <circle cx="106" cy="22" r="3.5" fill="#f5c42f"/>
+    
+</svg>

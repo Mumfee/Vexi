@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="56" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+<circle cx="100" cy="100" r="48" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<g transform="rotate(45 100 100)"><polygon points="100,100 100.00,34.00 111.31,88.69" fill="#b31b1b"/>
+<polygon points="100,100 100.00,34.00 88.69,88.69" fill="#6e1010"/>
+<polygon points="100,100 166.00,100.00 111.31,111.31" fill="#b31b1b"/>
+<polygon points="100,100 166.00,100.00 111.31,88.69" fill="#6e1010"/>
+<polygon points="100,100 100.00,166.00 88.69,111.31" fill="#b31b1b"/>
+<polygon points="100,100 100.00,166.00 111.31,111.31" fill="#6e1010"/>
+<polygon points="100,100 34.00,100.00 88.69,88.69" fill="#b31b1b"/>
+<polygon points="100,100 34.00,100.00 88.69,111.31" fill="#6e1010"/></g>
+<polygon points="100,100 100.00,12.00 114.14,85.86" fill="#1a1a1a"/>
+<polygon points="100,100 100.00,12.00 85.86,85.86" fill="#666666"/>
+<polygon points="100,100 188.00,100.00 114.14,114.14" fill="#1a1a1a"/>
+<polygon points="100,100 188.00,100.00 114.14,85.86" fill="#666666"/>
+<polygon points="100,100 100.00,188.00 85.86,114.14" fill="#1a1a1a"/>
+<polygon points="100,100 100.00,188.00 114.14,114.14" fill="#666666"/>
+<polygon points="100,100 12.00,100.00 85.86,85.86" fill="#1a1a1a"/>
+<polygon points="100,100 12.00,100.00 85.86,114.14" fill="#666666"/>
+<circle cx="100" cy="100" r="8" fill="#d4af37" stroke="#1a1a1a" stroke-width="2"/>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="600"
+stroke="#000"><clipPath id="c">
+<path d="m3,3v196c0,332 272,397 272,397c0,0 272-65 272-397V3"/>
+</clipPath><g clip-path="url(#c)">
+
+<path fill="#FFF" d="m0,0h550v600H0"/>
+
+
+</g><path fill="none" stroke-width="6"
+d="m3,3v196c0,332 272,397 272,397c0,0 272-65 272-397V3z"/>
+</svg>

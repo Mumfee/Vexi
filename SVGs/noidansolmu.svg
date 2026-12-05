@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+	xmlns:svg="http://www.w3.org/2000/svg"
+	xmlns="http://www.w3.org/2000/svg"
+	version="1.0"
+	width="600"
+	height="600">
+	<title>Noidansolmu</title>
+	<g style="fill:none;stroke:black;stroke-width:8;stroke-linecap:round;stroke-linejoin:round">
+		<path d="M 300,4 A 215,215 0 0 0 596,300 A 215,215 0 0 0 300,596 A 215,215 0 0 0 4,300 A 215,215 0 0 0 300,4 z" />
+		<circle cx="300" cy="300" r="140" />
+	</g>
+</svg>

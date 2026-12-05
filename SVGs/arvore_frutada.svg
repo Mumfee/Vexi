@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   id="svg2466"
+   inkscape:version="0.46"
+   width="320"
+   height="326"
+   version="1.0"
+   sodipodi:version="0.32"
+   sodipodi:docname="arvore frut00.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <defs
+     id="defs55">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 163 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="320 : 163 : 1"
+       inkscape:persp3d-origin="160 : 108.66667 : 1"
+       id="perspective57" />
+  </defs>
+  <sodipodi:namedview
+     inkscape:window-height="600"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     showgrid="false"
+     inkscape:zoom="1.4233129"
+     inkscape:cx="160"
+     inkscape:cy="134.89655"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:current-layer="layer7" />
+  <metadata
+     id="metadata2471">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:groupmode="layer"
+     id="layer7"
+     inkscape:label="Hintergrund"
+     style="display: inline;">
+    <path
+       style="fill:#782121;fill-opacity:1;fill-rule:evenodd;stroke:black;stroke-width:3;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:5;stroke-dasharray:none;stroke-opacity:1;display:inline"
+       d="M148.18,135.65C119.44,117.97 103.29,118.29 83.75,117.47C84.92,125.12 150.07,120.78 140.75,183.97C109.18,173.1 85.56,169.71 72.88,176.61C96.85,178.39 172.76,181.06 125.69,267.85C112.47,282.44 88.98,266.53 95.99,295.93C103.63,283.78 108.76,285.18 118.89,283.85L107.91,299.27C113.81,299.42 121.47,293.84 129.56,286.84L126.01,308.24C133.27,306.07 137.15,295.82 141.8,286.84C143.27,296.66 143.73,310.75 147.24,311.92L156.13,280.85C158.62,286.86 162.52,288.5 160.31,309.16C165.43,305.22 168.84,298.24 168.99,282.16C171.37,288.31 174.36,289.97 176.73,309.05C180.25,305.17 182.07,298.46 180.6,286.26C190.7,297.33 197.85,302.5 201.83,301.34C200.44,296.9 196.31,290.82 192.21,284.77C200.14,285.32 208.62,284.1 212.81,296.39C222.03,279.28 204.53,276.86 192.73,271.3C180.12,262.28 179.17,209.72 184.05,199.51C198.69,180.53 241.7,183.6 242.52,177.3C238.93,173.62 219.6,173.77 177.46,180.98C167.49,119.92 236.42,125.71 235.51,120.11C226.21,117.6 210.45,114.05 171.71,136.68C159.49,116.13 168.23,87.73 161.36,75.7C153.62,86.51 160.38,108.2 148.18,135.65z"
+       id="path11653" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Blätter"
+     style="opacity: 1; display: inline;">
+    <path
+       id="path7862"
+       style="opacity: 1; fill: rgb(34, 178, 76); fill-opacity: 1; fill-rule: evenodd; stroke: black; stroke-width: 3; stroke-linecap: round; stroke-linejoin: miter; stroke-miterlimit: 100; stroke-dasharray: none; stroke-opacity: 1; display: inline;"
+       d="M160.64,86.29C147.42,79.77 142.54,60.7 160.64,47.94C178.73,60.7 174.4,79.77 161.18,86.29L160.82,81.49L160.64,86.29z" />
+    <use
+       xlink:href="#path7862"
+       id="use10727"
+       transform="matrix(0.755648, -0.654978, 0.654978, 0.755648, -38.6943, 219.576)" />
+    <use
+       xlink:href="#path7862"
+       id="use10729"
+       transform="matrix(0.780013, 0.625764, -0.625764, 0.780013, 107.797, 10.8845)" />
+    <use
+       xlink:href="#path7862"
+       id="use10731"
+       transform="matrix(-0.21336, -0.976974, 0.976974, -0.21336, 28.6104, 349.385)" />
+    <use
+       xlink:href="#path7862"
+       id="use10750"
+       transform="matrix(0.672258, 0.740317, -0.740317, 0.672258, 179.583, -5.38563)" />
+    <use
+       xlink:href="#path7862"
+       id="use10752"
+       transform="matrix(-0.399349, 0.916799, -0.916799, -0.399349, 330.263, 85.7759)" />
+    <use
+       xlink:href="#path7862"
+       id="use10754"
+       transform="matrix(-0.722781, -0.691077, 0.691077, -0.722781, 148.442, 356.375)" />
+    <use
+       xlink:href="#path7862"
+       id="use10756"
+       transform="matrix(-0.748341, 0.663314, -0.663314, -0.748341, 403.869, 141.358)" />
+    <use
+       xlink:href="#path7862"
+       id="use10758"
+       transform="matrix(-0.232397, 0.972621, -0.972621, -0.232397, 361.854, 38.0838)" />
+    <use
+       xlink:href="#path7862"
+       id="use10760"
+       transform="matrix(0.697126, -0.716949, 0.716949, 0.697126, -79.0761, 226.491)" />
+    <use
+       xlink:href="#path7862"
+       id="use10762"
+       transform="matrix(-0.401537, -0.915843, 0.915843, -0.401537, 115.064, 379.284)" />
+    <use
+       xlink:href="#path7862"
+       id="use8792"
+       transform="matrix(0.957424, -0.288687, 0.288687, 0.957424, -31.2917, 97.2122)" />
+    <use
+       xlink:href="#path7862"
+       id="use10564"
+       transform="matrix(0.914684, 0.404169, -0.404169, 0.914684, 59.1848, -11.3062)" />
+    <use
+       xlink:href="#path7862"
+       id="use10566"
+       transform="matrix(0.386063, 0.922472, -0.922472, 0.386063, 186.203, -98.0021)" />
+    <use
+       xlink:href="#path7862"
+       id="use10568"
+       transform="matrix(0.449773, -0.893143, 0.893143, 0.449773, 3.49506, 190.098)" />
+    <use
+       xlink:href="#path7862"
+       id="use10570"
+       transform="matrix(0.994261, -0.106983, 0.106983, 0.994261, -49.1964, 53.0184)" />
+    <use
+       xlink:href="#path7862"
+       id="use10572"
+       transform="matrix(0.940926, 0.338613, -0.338613, 0.940926, 75.5791, -14.2014)" />
+    <use
+       xlink:href="#path7862"
+       id="use10574"
+       transform="matrix(0.964228, -0.265074, 0.265074, 0.964228, -80.4088, 76.6966)" />
+    <use
+       xlink:href="#path7862"
+       id="use10576"
+       transform="matrix(0.93588, 0.35232, -0.35232, 0.93588, 103.15, -19.8467)" />
+    <use
+       xlink:href="#path7862"
+       id="use10578"
+       transform="matrix(-0.120286, -0.992739, 0.992739, -0.120286, 21.4188, 286.306)" />
+    <use
+       xlink:href="#path7862"
+       id="use10580"
+       transform="matrix(-0.154838, 0.98794, -0.98794, -0.154838, 343.672, -28.6138)" />
+    <use
+       xlink:href="#path7862"
+       id="use10582"
+       transform="matrix(-0.315464, -0.948938, 0.948938, -0.315464, 92.7531, 313.626)" />
+    <use
+       xlink:href="#path7862"
+       id="use10584"
+       transform="matrix(-0.362063, 0.932154, -0.932154, -0.362063, 335.304, 14.4367)" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Früchte"
+     style="opacity: 1; display: inline;">
+    <g
+       id="g8772">
+      <path
+         transform="translate(1.25064, 1.25064)"
+         d="M148.41 58.78A6.67 6.67 0 1 1  135.07,58.78A6.67 6.67 0 1 1  148.41 58.78z"
+         id="path5149"
+         style="fill: rgb(237, 28, 36); fill-opacity: 1; fill-rule: evenodd; stroke: black; stroke-width: 3; stroke-linecap: butt; stroke-linejoin: miter; stroke-miterlimit: 4; stroke-dasharray: none; stroke-dashoffset: 0pt; stroke-opacity: 1;" />
+      <use
+         transform="translate(36, -1.25064)"
+         id="use6036"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(6.83376, 34.4169)"
+         id="use6923"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(28.9182, 34.8338)"
+         id="use6925"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-38, 23.5831)"
+         id="use6929"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(74.7494, 24.4169)"
+         id="use6931"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-72, 38.4169)"
+         id="use6933"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(106.332, 40.4169)"
+         id="use6935"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-53.1662, 68.4169)"
+         id="use6937"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-82.3325, 98)"
+         id="use7824"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(90, 70.4169)"
+         id="use7826"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-40, 107.166)"
+         id="use7828"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-86, 138.332)"
+         id="use7830"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(-42.7494, 129.166)"
+         id="use7832"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(71.6675, 108.749)"
+         id="use7834"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(116, 99.1662)"
+         id="use7836"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(74.4169, 130.834)"
+         id="use7838"
+         xlink:href="#path5149" />
+      <use
+         transform="translate(117.583, 138.834)"
+         id="use7840"
+         xlink:href="#path5149" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="82" fill="#0d47a1" stroke="#f5c42f" stroke-width="10"/>
+<circle cx="100" cy="100" r="87" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M 96,126 C 72,118 54,96 46,62 C 64,76 80,84 94,88 C 74,92 60,92 54,86 C 68,106 82,112 96,114 Z M 104,126 C 128,118 146,96 154,62 C 136,76 120,84 106,88 C 126,92 140,92 146,86 C 132,106 118,112 104,114 Z" fill="#f5c42f"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="sc"><path d="M 36,20 H 164 V 100 C 164,144 134,172 100,184 C 66,172 36,144 36,100 Z"/></clipPath></defs>
+<g clip-path="url(#sc)">
+<rect x="30" y="16" width="140" height="172" fill="#166534"/><path d="M 110,56 A 42,42 0 1,0 110,138 A 33,33 0 1,1 110,56 Z" fill="#f5c42f"/><polygon points="124.00,75.00 129.29,89.72 144.92,90.20 132.56,99.78 136.93,114.80 124.00,106.00 111.07,114.80 115.44,99.78 103.08,90.20 118.71,89.72" fill="#f5c42f"/>
+</g>
+<path d="M 36,20 H 164 V 100 C 164,144 134,172 100,184 C 66,172 36,144 36,100 Z" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+</svg>

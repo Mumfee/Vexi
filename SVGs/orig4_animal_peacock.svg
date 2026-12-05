@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<line x1="100" y1="154" x2="-12.2" y2="117.5" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="-12.2" cy="117.5" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="-12.2" cy="117.5" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="4.5" y2="84.6" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="4.5" cy="84.6" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="4.5" cy="84.6" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="30.6" y2="58.5" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="30.6" cy="58.5" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="30.6" cy="58.5" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="63.5" y2="41.8" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="63.5" cy="41.8" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="63.5" cy="41.8" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="100.0" y2="36.0" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="100.0" cy="36.0" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="100.0" cy="36.0" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="136.5" y2="41.8" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="136.5" cy="41.8" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="136.5" cy="41.8" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="169.4" y2="58.5" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="169.4" cy="58.5" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="169.4" cy="58.5" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="195.5" y2="84.6" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="195.5" cy="84.6" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="195.5" cy="84.6" r="6" fill="#1a1a1a"/>
+<line x1="100" y1="154" x2="212.2" y2="117.5" stroke="#2e7d32" stroke-width="7"/>
+<circle cx="212.2" cy="117.5" r="14" fill="#1565c0" stroke="#d4af37" stroke-width="4"/>
+<circle cx="212.2" cy="117.5" r="6" fill="#1a1a1a"/>
+<path d="M 88,166 C 84,132 90,104 100,90 C 110,104 116,132 112,166 Z" fill="#0d47a1" stroke="#1a1a1a" stroke-width="3.5"/>
+<circle cx="100" cy="84" r="12" fill="#0d47a1" stroke="#1a1a1a" stroke-width="3"/>
+</svg>

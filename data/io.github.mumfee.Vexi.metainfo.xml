@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.mumfee.Vexi</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Vexi</name>
+  <summary>Design and export custom flags</summary>
+  <developer id="io.github.mumfee">
+    <name>Mumfee</name>
+  </developer>
+  <description>
+    <p>
+      Vexi is a fast, native GTK4 and Libadwaita desktop studio for designing,
+      customizing, and exporting custom flags.
+    </p>
+    <p>Features include:</p>
+    <ul>
+      <li>Interactive vector canvas with drag, scale, rotate, and snap guides</li>
+      <li>1,410 built-in Public Domain and CC0 emblems with real-time search, favorites, and in-place color swapping</li>
+      <li>Custom SVG emblem importer with automatic color grouping</li>
+      <li>Vexillology-inspired random flag generator</li>
+      <li>Multi-stripe backgrounds (horizontal, vertical, and diagonal) and aspect ratio presets</li>
+      <li>50-step undo/redo history, project hub, and crisp SVG and PNG export</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.mumfee.Vexi.desktop</launchable>
+  <provides>
+    <binary>vexi</binary>
+  </provides>
+  <url type="homepage">https://github.com/Mumfee/Vexi</url>
+  <url type="bugtracker">https://github.com/Mumfee/Vexi/issues</url>
+  <url type="vcs-browser">https://github.com/Mumfee/Vexi</url>
+  <branding>
+    <color type="primary" scheme_preference="light">#3584e4</color>
+    <color type="primary" scheme_preference="dark">#1c71d8</color>
+  </branding>
+  <screenshots>
+    <screenshot type="default">
+      <caption>Flag editor workspace with vector canvas and emblem shelf</caption>
+      <image>https://raw.githubusercontent.com/Mumfee/Vexi/main/screenshots/editor.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Project Hub for browsing, generating, and managing saved flags</caption>
+      <image>https://raw.githubusercontent.com/Mumfee/Vexi/main/screenshots/hub.png</image>
+    </screenshot>
+  </screenshots>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-04">
+      <description>
+        <p>Initial public release of Vexi featuring 1,410 verified Public Domain and CC0 emblems, random flag generation, 50-step undo/redo, custom SVG emblem importing, and crisp SVG and PNG export.</p>
+      </description>
+    </release>
+  </releases>
+</component>

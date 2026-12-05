@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="sp"><path d="M 38,20 H 162 V 100 C 162,144 134,172 100,184 C 66,172 38,144 38,100 Z"/></clipPath></defs>
+<g clip-path="url(#sp)"><rect x="16" y="10" width="168" height="184" fill="#1565c0"/><polygon points="68,52 86,78 114,78 132,52 140,94 130,126 100,156 70,126 60,94" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3"/><polygon points="74,98 92,104 80,108" fill="#f5c42f"/><polygon points="126,98 108,104 120,108" fill="#f5c42f"/><polygon points="92,134 108,134 100,144" fill="#1a1a1a"/></g>
+<path d="M 38,20 H 162 V 100 C 162,144 134,172 100,184 C 66,172 38,144 38,100 Z" fill="none" stroke="#d4af37" stroke-width="8"/>
+<path d="M 38,20 H 162 V 100 C 162,144 134,172 100,184 C 66,172 38,144 38,100 Z" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+</svg>

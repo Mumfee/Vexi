@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Barrel -->
+    <g transform="rotate(-12 100 108)">
+      <path d="M 32,88 L 166,76 V 104 L 32,116 Z" fill="#263238" stroke="#1a1a1a" stroke-width="3.5"/>
+      <circle cx="24" cy="102" r="10" fill="#263238" stroke="#1a1a1a" stroke-width="3"/>
+      <rect x="158" y="72" width="12" height="36" rx="3" fill="#37474f" stroke="#1a1a1a" stroke-width="3"/>
+    </g>
+    <!-- Carriage -->
+    <polygon points="34,156 124,116 132,134 52,164" fill="#6d4c41" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Wheel -->
+    <circle cx="116" cy="136" r="32" fill="none" stroke="#8d5524" stroke-width="10"/>
+    <circle cx="116" cy="136" r="36" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+    <line x1="84" y1="136" x2="148" y2="136" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="116" y1="104" x2="116" y2="168" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="94" y1="114" x2="138" y2="158" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="138" y1="114" x2="94" y2="158" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="116" cy="136" r="8" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    
+</svg>

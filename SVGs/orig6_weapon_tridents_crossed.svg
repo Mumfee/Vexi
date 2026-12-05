@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(36 100 104)">
+    <rect x="96" y="42" width="8" height="140" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <polygon points="100,16 110,44 90,44" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 96,94 C 76,94 64,80 64,54 L 56,56 L 68,30 L 80,56 L 72,54 C 72,72 80,84 96,84 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 104,94 C 124,94 136,80 136,54 L 144,56 L 132,30 L 120,56 L 128,54 C 128,72 120,84 104,84 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+</g>
+<g transform="rotate(-36 100 104)">
+    <rect x="96" y="42" width="8" height="140" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <polygon points="100,16 110,44 90,44" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 96,94 C 76,94 64,80 64,54 L 56,56 L 68,30 L 80,56 L 72,54 C 72,72 80,84 96,84 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 104,94 C 124,94 136,80 136,54 L 144,56 L 132,30 L 120,56 L 128,54 C 128,72 120,84 104,84 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="122.76002"
+   height="122.76"
+   viewBox="0 0 4.0920006 4.0920001"
+   fill="#ff0000"
+   version="1.1"
+   id="svg4"
+   sodipodi:docname="Georgia.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="4.0920005"
+       height="4.092"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title1">Flag of Georgia</title>
+  <g
+     id="use3"
+     transform="translate(-4.4540004,-1.954)">
+    <path
+       id="path4"
+       d="m 5.7968,1.954 a 5.4,5.4 0 0 0 1.4064,0 10.4,10.4 0 0 0 0,4.092 5.4,5.4 0 0 0 -1.4064,0 10.4,10.4 0 0 0 0,-4.092 z" />
+    <path
+       id="use4"
+       d="m 8.546,3.2968 a 5.4,5.4 0 0 0 0,1.4064 10.4,10.4 0 0 0 -4.092,0 5.4,5.4 0 0 0 0,-1.4064 10.4,10.4 0 0 0 4.092,0 z" />
+  </g>
+</svg>

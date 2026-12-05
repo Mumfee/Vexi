@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Sun disk held above -->
+    <circle cx="100" cy="34" r="18" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Legs -->
+    <g fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round">
+      <path d="M 74,78 C 52,64 42,50 48,38"/>
+      <path d="M 126,78 C 148,64 158,50 152,38"/>
+      <path d="M 64,108 L 36,106 L 26,124"/>
+      <path d="M 136,108 L 164,106 L 174,124"/>
+      <path d="M 70,140 L 46,158 L 48,176"/>
+      <path d="M 130,140 L 154,158 L 152,176"/>
+    </g>
+    <!-- Body -->
+    <ellipse cx="100" cy="118" rx="36" ry="48" fill="#d4af37" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 66,104 H 134" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="100" y1="104" x2="100" y2="166" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 80,74 C 84,56 116,56 120,74 Z" fill="#1565c0" stroke="#1a1a1a" stroke-width="3.5"/>
+    
+</svg>

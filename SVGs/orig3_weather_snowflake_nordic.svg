@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="100.00,14.00 113.78,66.74 160.81,39.19 133.26,86.22 186.00,100.00 133.26,113.78 160.81,160.81 113.78,133.26 100.00,186.00 86.22,133.26 39.19,160.81 66.74,113.78 14.00,100.00 66.74,86.22 39.19,39.19 86.22,66.74" fill="none" stroke="#1565c0" stroke-width="10" stroke-linejoin="miter"/>
+<circle cx="174.0" cy="100.0" r="9" fill="#1565c0"/>
+<circle cx="152.3" cy="152.3" r="9" fill="#1565c0"/>
+<circle cx="100.0" cy="174.0" r="9" fill="#1565c0"/>
+<circle cx="47.7" cy="152.3" r="9" fill="#1565c0"/>
+<circle cx="26.0" cy="100.0" r="9" fill="#1565c0"/>
+<circle cx="47.7" cy="47.7" r="9" fill="#1565c0"/>
+<circle cx="100.0" cy="26.0" r="9" fill="#1565c0"/>
+<circle cx="152.3" cy="47.7" r="9" fill="#1565c0"/>
+<circle cx="100" cy="100" r="18" fill="#1565c0"/>
+</svg>

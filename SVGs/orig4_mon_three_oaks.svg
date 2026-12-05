@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="82" fill="none" stroke="#1a1a1a" stroke-width="12"/>
+<path d="M 100,98 L 90,74 L 78,76 L 86,56 L 76,50 L 92,38 L 100,26 L 108,38 L 124,50 L 114,56 L 122,76 L 110,74 Z" fill="#1a1a1a" transform="rotate(0 100 100)"/>
+<path d="M 100,98 L 90,74 L 78,76 L 86,56 L 76,50 L 92,38 L 100,26 L 108,38 L 124,50 L 114,56 L 122,76 L 110,74 Z" fill="#1a1a1a" transform="rotate(120 100 100)"/>
+<path d="M 100,98 L 90,74 L 78,76 L 86,56 L 76,50 L 92,38 L 100,26 L 108,38 L 124,50 L 114,56 L 122,76 L 110,74 Z" fill="#1a1a1a" transform="rotate(240 100 100)"/>
+</svg>

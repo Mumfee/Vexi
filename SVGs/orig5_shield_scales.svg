@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="sw"><path d="M 38,20 H 162 V 100 C 162,144 134,172 100,184 C 66,172 38,144 38,100 Z"/></clipPath></defs>
+<g clip-path="url(#sw)"><rect x="30" y="16" width="140" height="172" fill="#1565c0"/>
+<rect x="96" y="46" width="8" height="96" fill="#f5c42f"/><rect x="58" y="60" width="84" height="7" fill="#f5c42f"/><rect x="74" y="140" width="52" height="10" fill="#f5c42f"/><polyline points="48,108 64,66 80,108" fill="none" stroke="#f5c42f" stroke-width="2.5"/><path d="M 46,108 A 18,14 0 0,0 82,108 Z" fill="#f5c42f"/><polyline points="120,108 136,66 152,108" fill="none" stroke="#f5c42f" stroke-width="2.5"/><path d="M 118,108 A 18,14 0 0,0 154,108 Z" fill="#f5c42f"/>
+</g>
+<path d="M 38,20 H 162 V 100 C 162,144 134,172 100,184 C 66,172 38,144 38,100 Z" fill="none" stroke="#d4af37" stroke-width="9"/>
+<path d="M 38,20 H 162 V 100 C 162,144 134,172 100,184 C 66,172 38,144 38,100 Z" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+</svg>

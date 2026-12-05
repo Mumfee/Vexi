@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 96,176 C 34,164 16,104 42,46" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+    <path d="M 104,176 C 166,164 184,104 158,46" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+    <g fill="#d4af37" stroke="#8a5a00" stroke-width="2">
+      <ellipse cx="42" cy="142" rx="15" ry="7" transform="rotate(-44 42 142)"/>
+      <ellipse cx="30" cy="112" rx="15" ry="7" transform="rotate(-74 30 112)"/>
+      <ellipse cx="32" cy="80" rx="15" ry="7" transform="rotate(-100 32 80)"/>
+      <ellipse cx="46" cy="50" rx="15" ry="7" transform="rotate(-124 46 50)"/>
+      <ellipse cx="158" cy="142" rx="15" ry="7" transform="rotate(44 158 142)"/>
+      <ellipse cx="170" cy="112" rx="15" ry="7" transform="rotate(74 170 112)"/>
+      <ellipse cx="168" cy="80" rx="15" ry="7" transform="rotate(100 168 80)"/>
+      <ellipse cx="154" cy="50" rx="15" ry="7" transform="rotate(124 154 50)"/>
+    </g>
+    <polygon points="100.00,48.00 111.76,79.82 145.65,81.17 119.02,102.18 128.21,134.83 100.00,116.00 71.79,134.83 80.98,102.18 54.35,81.17 88.24,79.82" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3.5"/>
+
+</svg>

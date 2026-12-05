@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Claws -->
+    <path d="M 88,78 C 58,66 44,44 54,24 C 60,36 68,42 74,40 C 70,30 72,22 78,20 C 78,42 76,56 94,68 Z" fill="#1a1a1a"/>
+    <path d="M 112,78 C 142,66 156,44 146,24 C 140,36 132,42 126,40 C 130,30 128,22 122,20 C 122,42 124,56 106,68 Z" fill="#1a1a1a"/>
+    <!-- Legs -->
+    <g fill="none" stroke="#1a1a1a" stroke-width="6" stroke-linecap="round">
+      <path d="M 86,88 L 48,82 L 36,96"/><path d="M 86,102 L 46,104 L 36,120"/><path d="M 88,116 L 54,126 L 46,144"/>
+      <path d="M 114,88 L 152,82 L 164,96"/><path d="M 114,102 L 154,104 L 164,120"/><path d="M 112,116 L 146,126 L 154,144"/>
+    </g>
+    <!-- Body & curved stinger tail -->
+    <ellipse cx="100" cy="96" rx="18" ry="30" fill="#1a1a1a"/>
+    <path d="M 100,124 C 100,158 134,178 158,162 C 174,152 172,126 152,126" fill="none" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"/>
+    <polygon points="154,116 134,128 154,138" fill="#c62828"/>
+
+</svg>

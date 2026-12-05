@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="210mm"
+   height="297mm"
+   id="svg2455"
+   sodipodi:version="0.32"
+   inkscape:version="0.46"
+   sodipodi:docname="desenho.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <defs
+     id="defs2457">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective2463" />
+    <inkscape:perspective
+       id="perspective52"
+       inkscape:persp3d-origin="505.728 : 154.62233 : 1"
+       inkscape:vp_z="1011.456 : 231.9335 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 231.9335 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.35"
+     inkscape:cx="-41.428571"
+     inkscape:cy="520"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1280"
+     inkscape:window-height="964"
+     inkscape:window-x="-5"
+     inkscape:window-y="-3" />
+  <metadata
+     id="metadata2460">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g2546"
+       transform="matrix(2.1929399,0,0,2.1929399,-2.9630252,19.141354)">
+      <path
+         id="path7"
+         style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+      <g
+         id="g2440">
+        <path
+           d="M 310.924,395.798 L 331.092,417.648 C 331.092,417.648 219.327,381.513 197.48,352.101 C 175.631,322.689 180.672,257.983 188.236,234.455 C 195.798,210.925 228.572,115.967 238.656,111.766 C 241.177,115.127 244.538,111.766 244.538,111.766 C 244.538,111.766 235.294,114.287 223.529,152.942 C 211.764,191.597 191.597,235.294 191.597,264.706 C 188.236,298.32 187.395,330.255 215.966,352.942 C 250.42,377.31 286.554,390.755 310.924,395.798 z"
+           id="path3"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 242.856,288.236 C 242.856,288.236 253.78,296.639 251.258,308.404 C 248.737,320.17 238.654,330.252 232.772,334.455 C 226.889,338.656 200.247,342.435 195.824,326.549 C 191.401,310.66 194.956,300.842 208.402,292.439 C 222.688,284.035 235.293,288.236 242.856,288.236 z"
+           id="path5"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 172.268,16.807 C 172.268,16.807 173.724,26.891 180.139,34.454 C 186.554,42.017 203.494,89.916 204.688,103.362 C 205.88,116.808 206.966,135.064 204.688,174.79 C 178.991,153.782 169.747,112.605 168.906,95.798 C 168.065,78.991 168.066,36.135 172.268,16.807 z"
+           id="path9"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 114.285,101.681 C 114.285,101.681 130.251,126.051 136.134,131.933 C 142.018,137.815 168.868,176.47 168.467,184.034 C 168.067,191.598 190.334,230.944 183.403,258.749 C 154.621,230.252 106.722,183.194 114.285,101.681 z"
+           id="path11"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 29.411,194.118 C 29.411,194.118 36.974,205.883 47.058,208.404 C 57.142,210.925 114.285,239.347 133.613,258.75 C 152.941,278.153 186.254,310.168 187.244,330.295 C 159.663,321.01 105.882,299.16 88.235,280.674 C 70.588,262.186 31.932,237.816 29.411,194.118 z"
+           id="path13"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 10.924,361.345 C 10.924,361.345 21.008,361.345 29.411,357.984 C 37.814,354.623 86.555,339.257 98.319,338.117 C 110.083,336.977 173.286,339.486 189.912,338.117 C 170.588,352.101 127.814,372.269 113.487,373.951 C 99.16,375.63 26.05,382.353 10.924,361.345 z"
+           id="path15"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 94.958,456.302 C 94.958,456.302 104.893,448.74 108.328,442.017 C 111.765,435.294 137.815,409.246 142.857,408.404 C 148.739,405.043 177.851,382.353 187.245,380.674 C 196.64,378.994 210.566,373.58 236.796,379.649 C 207.565,386.557 210.925,385.715 200.001,394.12 C 189.077,402.525 170.589,416.809 160.505,423.532 C 150.421,430.255 128.2,459.487 113.488,456.305 C 98.776,453.123 94.958,456.302 94.958,456.302 z"
+           id="path17"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 197.479,442.017 C 197.479,442.017 203.641,436.974 206.022,431.091 C 208.403,425.21 244.423,383.571 251.638,386.821 C 250.419,397.477 250.419,405.042 247.059,410.925 C 243.698,416.808 230.538,427.732 222.83,431.933 C 215.124,436.136 197.479,442.017 197.479,442.017 z"
+           id="path19"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 251.638,422.689 C 251.638,422.689 257.143,449.582 278.992,442.017 C 285.715,424.371 285.824,389.669 265.315,386.64 C 244.806,383.611 235.209,396.638 251.638,422.689 z"
+           id="path21"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 174.629,162.865 C 174.629,162.865 167.478,198.65 183.74,208.243 C 206.167,211.236 209.923,216.646 211.604,208.243 C 213.285,199.84 204.881,147.739 174.629,162.865 z"
+           id="path23"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 230.251,170.749 C 230.251,170.749 241.838,185.875 224.7,200.161 C 212.604,211.085 198.973,224.531 194.024,200.161 C 192.437,179.993 206.721,164.867 230.251,170.749 z"
+           id="path25"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 222.831,5.883 C 222.831,5.883 225.209,20.169 231.092,30.253 C 236.976,40.337 236.135,68.908 235.294,73.95 C 234.453,78.992 233.122,103.362 235.89,107.564 C 238.657,111.766 234.206,125.085 234.206,125.085 C 234.206,125.085 215.126,110.925 212.604,56.304 C 214.285,12.605 220.452,26.891 222.831,5.883 z"
+           id="path27"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+        <path
+           d="M 293.348,15.806 C 293.348,15.806 284.945,26.73 284.945,33.453 C 284.945,40.176 277.383,67.907 274.861,71.268 C 272.339,74.629 253.494,117.487 230.984,130.932 C 235.365,93.117 240.322,72.823 245.827,64.482 C 251.332,56.141 258.895,36.814 293.348,15.806 z"
+           id="path29"
+           style="fill:#a1b73a;stroke:#d1d3d4;stroke-width:2" />
+      </g>
+    </g>
+  </g>
+</svg>

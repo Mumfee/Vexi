@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="100,14 186,100 100,186 14,100" fill="#1a1a1a" stroke="#d4af37" stroke-width="9"/>
+<polygon points="100,14 186,100 100,186 14,100" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+<g transform="translate(100,100) scale(0.76) translate(-100,-100)"><polygon points="112,44 70,106 98,106 88,158 130,94 102,94" fill="#f5c42f"/></g>
+</svg>

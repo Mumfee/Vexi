@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <defs><clipPath id="mc"><circle cx="100" cy="100" r="78"/></clipPath></defs>
+    <g clip-path="url(#mc)">
+      <circle cx="100" cy="100" r="80" fill="#1565c0"/>
+      <circle cx="130" cy="64" r="26" fill="#f5c42f"/>
+      <polygon points="10,180 76,78 142,180" fill="#37474f"/>
+      <polygon points="82,180 144,94 198,180" fill="#455a64"/>
+      <polygon points="76,78 58,106 70,100 78,110 86,100 94,106" fill="#ffffff"/>
+    </g>
+    <circle cx="100" cy="100" r="78" fill="none" stroke="#1a1a1a" stroke-width="6"/>
+
+</svg>

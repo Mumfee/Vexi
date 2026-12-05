@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 135.46667 135.46667"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   sodipodi:docname="Ngô Đình Diệm-style escutcheon.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="px"
+     showgrid="false"
+     inkscape:zoom="1.1383002"
+     inkscape:cx="299.56947"
+     inkscape:cy="255.64433"
+     inkscape:window-width="1920"
+     inkscape:window-height="974"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs2">
+    <clipPath
+       id="b">
+      <path
+         d="m781.33,111.44v605.5c0,170.88-348.57,130.01-390.67,260.03C348.56,846.95,0,887.82,0,716.94V111.44C269.31,111.44,390.66,0,390.66,0c0,0,121.35,111.44,390.67,111.44Z"
+         fill="none"
+         id="path849" />
+    </clipPath>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g4531"
+       transform="translate(2.0919349,-2.3243721)">
+      <path
+         d="m 112.4285,20.36534 v 80.39685 c 0,22.68904 -42.659224,17.26242 -47.811574,34.52616 C 59.464585,118.02461 16.806585,123.45123 16.806585,100.76219 V 20.36534 c 32.9591,0 47.810351,-14.7967386 47.810351,-14.7967386 0,0 14.85124,14.7967386 47.811564,14.7967386 z"
+         fill="#ffff00"
+         id="path854-2"
+         style="fill:#000000;fill-opacity:1;stroke-width:0.127475" />
+      <path
+         d="M 110.33849,22.027076 V 99.00352 c 0,21.72375 -40.817846,16.528 -45.747789,33.05727 C 59.660764,115.53152 18.844134,120.72727 18.844134,99.00352 V 22.027076 c 31.536392,0 45.746576,-14.1672241 45.746576,-14.1672241 0,0 14.210174,14.1672241 45.74778,14.1672241 z"
+         fill="#ffff00"
+         id="path2647"
+         style="fill:#ffffff;fill-opacity:1;stroke-width:0.122013" />
+    </g>
+  </g>
+</svg>

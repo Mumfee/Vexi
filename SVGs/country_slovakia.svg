@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="258"
+   height="319.00113"
+   viewBox="0 0 3096 3828.0135"
+   fill="#ee1c25"
+   version="1.1"
+   id="svg5"
+   sodipodi:docname="0000000006643.svg"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview5"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.4827499"
+     inkscape:cx="129.09073"
+     inkscape:cy="159.50056"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="3096"
+       height="3828.0134"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title1">Flag of Slovakia</title>
+  <defs
+     id="defs1">
+    <clipPath
+       id="c">
+      <path
+         id="s"
+         d="m 4678,1746 c 0,0 56,561 56,1683 -8,1146 -865,1726 -1494,2031 -629,-305 -1486,-885 -1494,-2031 0,-1122 56,-1683 56,-1683 z" />
+    </clipPath>
+  </defs>
+  <use
+     xlink:href="#s"
+     id="use3"
+     transform="translate(-1692,-1692)"
+     style="fill:#ee1c25;fill-opacity:1" />
+  <path
+     fill="#ffffff"
+     d="M 1421,3108 V 1705 c -475,0 -610,42 -752,85 a 2323,2323 0 0 0 0,-431 c 142,43 277,85 752,85 v -390 c -150,0 -357,6 -595,87 a 2323,2323 0 0 0 0,-432.00002 c 238,80 445,86 595,86 0,-113 -35,-356 -79,-557 a 2323,2323 0 0 0 412,0 c -44,201 -79,444 -79,557 150,0 357,-6 595,-86 A 2323,2323 0 0 0 2270,1141 c -238,-81 -445,-87 -595,-87 v 390 c 475,0 610,-42 752,-85 a 2323,2323 0 0 0 0,431 c -142,-43 -277,-85 -752,-85 v 1403 z"
+     id="path4" />
+  <path
+     clip-path="url(#c)"
+     fill="#0b4ea2"
+     d="m 2463,5903 a 507,867 0 1 1 319,-1541 584,1084 0 0 1 916,0 507,867 0 1 1 319,1541 z"
+     id="path5"
+     transform="translate(-1692,-1692)" />
+  <use
+     xlink:href="#s"
+     fill="none"
+     stroke="#ffffff"
+     stroke-width="108"
+     id="use5"
+     transform="translate(-1692,-1692)" />
+</svg>

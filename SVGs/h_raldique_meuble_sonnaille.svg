@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X6 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="31mm" height="35mm" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 3100 3500"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .str0 {stroke:#A75F4A;stroke-width:29.1;stroke-linejoin:round}
+    .str2 {stroke:#A75F4A;stroke-width:37.98;stroke-linecap:square;stroke-linejoin:round}
+    .str1 {stroke:#A75F4A;stroke-width:58.21;stroke-linejoin:round}
+    .str3 {stroke:#A75F4A;stroke-width:58.21;stroke-linecap:square;stroke-linejoin:round}
+    .fil2 {fill:none}
+    .fil0 {fill:#FFB700}
+    .fil1 {fill:#FFB700;fill-rule:nonzero}
+   ]]>
+  </style>
+ </defs>
+ <g id="Ebene_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_1103273072">
+   <path class="fil0 str0" d="M741 654l815 0 0 2416c-479,-1 -1255,-47 -1455,-233 57,-703 145,-2199 640,-2183z"/>
+   <path class="fil1 str1" d="M1553 88c-210,0 -410,9 -543,55 -100,35 -180,100 -219,189 -40,89 -46,193 -44,324l175 -4c-2,-121 8,-202 29,-249 21,-47 46,-71 116,-95 70,-24 278,-45 486,-45 207,0 416,21 486,45 70,24 96,48 116,95 21,47 31,128 29,249l175 4c3,-131 -4,-234 -44,-324 -40,-89 -119,-154 -219,-189 -133,-46 -333,-55 -543,-55z"/>
+   <path class="fil1 str2" d="M1759 3037c0,0 0,0 0,0 0,207 -91,375 -203,375 -112,0 -203,-168 -203,-375 0,0 0,0 0,0 0,0 0,0 0,0 0,-207 91,-375 203,-375 112,0 203,168 203,375 0,0 0,0 0,0l0 0z"/>
+   <path class="fil1 str1" d="M719 654c-475,30 -561,1491 -618,2183 199,184 962,231 1442,233l0 2c479,-1 1255,-47 1455,-233 -57,-703 -145,-2199 -640,-2183l-802 0 0 -2 -815 0c-8,0 -15,0 -23,0z"/>
+   <polygon class="fil0 str1" points="1556,2779 1556,2779 "/>
+   <path class="fil2 str1" d="M1556 2779c-274,-1 -587,-16 -892,-64 -228,-36 -447,-98 -533,-178"/>
+   <polygon class="fil0 str1" points="1544,2781 1544,2781 "/>
+   <path class="fil2 str1" d="M1544 2781c274,-1 587,-16 892,-64 228,-36 445,-103 531,-182"/>
+   <polygon class="fil0 str3" points="1544,1419 1544,1419 "/>
+   <path class="fil2 str3" d="M1544 1419c0,0 -278,9 -441,-52 -117,-43 -271,-137 -337,-242 -39,-62 -149,-242 -149,-242"/>
+   <polygon class="fil0 str3" points="1544,1419 1544,1419 "/>
+   <path class="fil2 str3" d="M1544 1419c0,0 278,9 441,-52 117,-43 271,-137 337,-242 39,-62 149,-242 149,-242"/>
+  </g>
+ </g>
+</svg>

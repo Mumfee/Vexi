@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Crown -->
+    <path d="M 68,62 L 58,24 L 82,42 L 100,18 L 118,42 L 142,24 L 132,62 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="66" y="56" width="68" height="12" rx="3" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Shield -->
+    <path d="M 50,74 H 150 V 126 C 150,156 126,176 100,186 C 74,176 50,156 50,126 Z" fill="#c62828" stroke="#d4af37" stroke-width="8"/>
+    <path d="M 50,74 H 150 V 126 C 150,156 126,176 100,186 C 74,176 50,156 50,126 Z" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+    
+</svg>

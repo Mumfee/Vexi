@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="90,56 100,16 110,56" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3" transform="rotate(36 100 100)"/>
+<polygon points="90,56 100,16 110,56" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3" transform="rotate(108 100 100)"/>
+<polygon points="90,56 100,16 110,56" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3" transform="rotate(180 100 100)"/>
+<polygon points="90,56 100,16 110,56" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3" transform="rotate(252 100 100)"/>
+<polygon points="90,56 100,16 110,56" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3" transform="rotate(324 100 100)"/>
+<path d="M 100,100 C 66,76 58,24 100,26 C 142,24 134,76 100,100 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(0 100 100)"/>
+<path d="M 100,100 C 66,76 58,24 100,26 C 142,24 134,76 100,100 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(72 100 100)"/>
+<path d="M 100,100 C 66,76 58,24 100,26 C 142,24 134,76 100,100 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(144 100 100)"/>
+<path d="M 100,100 C 66,76 58,24 100,26 C 142,24 134,76 100,100 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(216 100 100)"/>
+<path d="M 100,100 C 66,76 58,24 100,26 C 142,24 134,76 100,100 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5" transform="rotate(288 100 100)"/>
+<circle cx="100" cy="100" r="20" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3"/>
+</svg>

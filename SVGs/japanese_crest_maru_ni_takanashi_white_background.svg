@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" width="688" height="688" xmlns="http://www.w3.org/2000/svg">
+  <pattern id="p" width="176" height="176" patternUnits="userSpaceOnUse">
+    <path fill="#fff" d="m0,0h176v176H0"/>
+    <path d="m0,88h176v-88h-88v176H0"/>
+  </pattern>
+  <g transform="translate(344 344)">
+    <circle r="320"/>
+    <circle r="244" fill="url(#p)" stroke="#fff" stroke-width="7"/>
+  </g>
+</svg>

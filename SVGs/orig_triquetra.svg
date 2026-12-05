@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<path d="M 100,24 C 148,54 148,118 100,148 C 52,118 52,54 100,24 Z" fill="none" stroke="#1a1a1a" stroke-width="13" stroke-linejoin="round" transform="rotate(0 100 106)"/>
+<path d="M 100,24 C 148,54 148,118 100,148 C 52,118 52,54 100,24 Z" fill="none" stroke="#1a1a1a" stroke-width="13" stroke-linejoin="round" transform="rotate(120 100 106)"/>
+<path d="M 100,24 C 148,54 148,118 100,148 C 52,118 52,54 100,24 Z" fill="none" stroke="#1a1a1a" stroke-width="13" stroke-linejoin="round" transform="rotate(240 100 106)"/>
+</svg>

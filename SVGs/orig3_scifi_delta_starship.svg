@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 100,14 L 166,174 L 100,136 L 34,174 Z" fill="#1565c0" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="miter"/>
+    <path d="M 100,14 L 166,174 L 100,136 Z" fill="#0d47a1"/>
+    <polygon points="100.00,66.00 107.07,88.93 130.00,96.00 107.07,103.07 100.00,126.00 92.93,103.07 70.00,96.00 92.93,88.93" fill="#f5c42f" stroke="#1a1a1a" stroke-width="2.5"/>
+
+</svg>

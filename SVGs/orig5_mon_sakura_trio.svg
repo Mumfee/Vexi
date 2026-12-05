@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="84" fill="none" stroke="#c62828" stroke-width="11"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(0)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(72)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(144)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(216)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(288)"/>
+<circle cx="100.0" cy="62.0" r="5" fill="#ffffff"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(0)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(72)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(144)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(216)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(288)"/>
+<circle cx="132.9" cy="119.0" r="5" fill="#ffffff"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(0)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(72)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(144)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(216)"/>
+<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(288)"/>
+<circle cx="67.1" cy="119.0" r="5" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="64" fill="none" stroke="#8d5524" stroke-width="14"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(0 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(0 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(90 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(90 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(135 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(135 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(180 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(180 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(225 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(225 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(270 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(270 100 100)"/>
+<rect x="95" y="16" width="10" height="168" fill="#8d5524" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(315 100 100)"/>
+<rect x="88" y="12" width="24" height="14" rx="2" fill="#5d4037" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(315 100 100)"/>
+<circle cx="100" cy="100" r="64" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+<circle cx="100" cy="100" r="18" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+</svg>

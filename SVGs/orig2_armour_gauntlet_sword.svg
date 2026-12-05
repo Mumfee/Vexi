@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <polygon points="100,12 109,32 107,118 93,118 91,32" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="64" y="114" width="72" height="10" rx="3" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <rect x="94" y="124" width="12" height="58" fill="#5d4037" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Fist gripping hilt -->
+    <rect x="74" y="126" width="52" height="36" rx="10" fill="#90a4ae" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="76" y1="138" x2="124" y2="138" stroke="#1a1a1a" stroke-width="3"/>
+    <line x1="76" y1="150" x2="124" y2="150" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="100" cy="182" r="9" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <circle cx="100" cy="100" r="82" fill="none" stroke="#1a1a1a" stroke-width="12"/>
+    <g transform="rotate(42 100 100)" fill="#1a1a1a">
+      <rect x="96" y="42" width="8" height="114"/>
+      <polygon points="100,28 112,52 100,46 88,52"/>
+      <polygon points="100,136 88,150 88,162 100,150 112,162 112,150"/>
+    </g>
+    <g transform="rotate(-42 100 100)" fill="#1a1a1a">
+      <rect x="96" y="42" width="8" height="114"/>
+      <polygon points="100,28 112,52 100,46 88,52"/>
+      <polygon points="100,136 88,150 88,162 100,150 112,162 112,150"/>
+    </g>
+
+</svg>

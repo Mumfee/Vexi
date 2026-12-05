@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <g transform="rotate(42 100 100)">
+    <line x1="100" y1="30" x2="100" y2="176" stroke="#1a1a1a" stroke-width="7"/>
+    <polygon points="100,14 114,44 100,36 86,44" fill="#1a1a1a"/>
+    <polygon points="100,152 84,168 84,184 100,170 116,184 116,168" fill="#1a1a1a"/>
+</g>
+    <g transform="rotate(-42 100 100)">
+    <line x1="100" y1="30" x2="100" y2="176" stroke="#1a1a1a" stroke-width="7"/>
+    <polygon points="100,14 114,44 100,36 86,44" fill="#1a1a1a"/>
+    <polygon points="100,152 84,168 84,184 100,170 116,184 116,168" fill="#1a1a1a"/>
+</g>
+    
+</svg>

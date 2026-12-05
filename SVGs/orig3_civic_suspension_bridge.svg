@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Towers -->
+    <rect x="52" y="38" width="14" height="120" fill="#c62828" stroke="#1a1a1a" stroke-width="3"/>
+    <rect x="134" y="38" width="14" height="120" fill="#c62828" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Cables -->
+    <path d="M 14,104 Q 36,92 59,46 Q 100,122 141,46 Q 164,92 186,104" fill="none" stroke="#c62828" stroke-width="6"/>
+    <!-- Vertical suspenders -->
+    <g stroke="#c62828" stroke-width="3">
+      <line x1="78" y1="86" x2="78" y2="124"/><line x1="100" y1="98" x2="100" y2="124"/><line x1="122" y1="86" x2="122" y2="124"/>
+      <line x1="34" y1="92" x2="34" y2="124"/><line x1="166" y1="92" x2="166" y2="124"/>
+    </g>
+    <!-- Road deck -->
+    <rect x="14" y="120" width="172" height="12" fill="#37474f" stroke="#1a1a1a" stroke-width="3"/>
+<path d="M 16,154 Q 30,147 44,154 T 72,154 T 100,154 T 128,154 T 156,154 T 184,154 L 184,164 Q 170,171 156,164 T 128,164 T 100,164 T 72,164 T 44,164 T 16,164 Z" fill="#1565c0"/>
+</svg>

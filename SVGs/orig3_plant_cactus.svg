@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 86,180 V 40 A 14,14 0 0,1 114,40 V 180 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 86,120 H 54 C 42,120 36,112 36,100 V 66 A 12,12 0 0,1 60,66 V 96 H 86 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 114,104 H 146 C 158,104 164,96 164,84 V 54 A 12,12 0 0,0 140,54 V 80 H 114 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="4"/>
+
+</svg>

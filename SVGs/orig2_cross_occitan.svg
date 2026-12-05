@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(0 100 100)"><path d="M 100,100 L 76,36 L 100,52 L 124,36 Z" fill="none" stroke="#d4af37" stroke-width="9" stroke-linejoin="miter"/><circle cx="74" cy="30" r="8" fill="#d4af37"/><circle cx="100" cy="44" r="8" fill="#d4af37"/><circle cx="126" cy="30" r="8" fill="#d4af37"/></g>
+<g transform="rotate(90 100 100)"><path d="M 100,100 L 76,36 L 100,52 L 124,36 Z" fill="none" stroke="#d4af37" stroke-width="9" stroke-linejoin="miter"/><circle cx="74" cy="30" r="8" fill="#d4af37"/><circle cx="100" cy="44" r="8" fill="#d4af37"/><circle cx="126" cy="30" r="8" fill="#d4af37"/></g>
+<g transform="rotate(180 100 100)"><path d="M 100,100 L 76,36 L 100,52 L 124,36 Z" fill="none" stroke="#d4af37" stroke-width="9" stroke-linejoin="miter"/><circle cx="74" cy="30" r="8" fill="#d4af37"/><circle cx="100" cy="44" r="8" fill="#d4af37"/><circle cx="126" cy="30" r="8" fill="#d4af37"/></g>
+<g transform="rotate(270 100 100)"><path d="M 100,100 L 76,36 L 100,52 L 124,36 Z" fill="none" stroke="#d4af37" stroke-width="9" stroke-linejoin="miter"/><circle cx="74" cy="30" r="8" fill="#d4af37"/><circle cx="100" cy="44" r="8" fill="#d4af37"/><circle cx="126" cy="30" r="8" fill="#d4af37"/></g>
+</svg>

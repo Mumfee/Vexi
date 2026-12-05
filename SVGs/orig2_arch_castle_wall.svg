@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <rect x="22" y="102" width="156" height="72" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 18,102 V 84 H 34 V 94 H 46 V 84 H 62 V 94 H 74 V 84 H 90 V 94 H 110 V 84 H 126 V 94 H 138 V 84 H 154 V 94 H 166 V 84 H 182 V 102 Z" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Twin pointed turrets -->
+    <rect x="34" y="54" width="32" height="48" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <polygon points="28,56 50,20 72,56" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="134" y="54" width="32" height="48" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <polygon points="128,56 150,20 172,56" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 82,174 V 134 A 18,18 0 0,1 118,134 V 174 Z" fill="#1a1a1a"/>
+    
+</svg>

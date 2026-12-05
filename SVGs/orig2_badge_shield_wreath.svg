@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 96,176 C 34,166 18,104 42,46" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+    <path d="M 104,176 C 166,166 182,104 158,46" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+    <g fill="#d4af37" stroke="#8a5a00" stroke-width="2">
+      <ellipse cx="42" cy="138" rx="14" ry="7" transform="rotate(-50 42 138)"/>
+      <ellipse cx="30" cy="108" rx="14" ry="7" transform="rotate(-76 30 108)"/>
+      <ellipse cx="32" cy="76" rx="14" ry="7" transform="rotate(-100 32 76)"/>
+      <ellipse cx="46" cy="48" rx="14" ry="7" transform="rotate(-122 46 48)"/>
+      <ellipse cx="158" cy="138" rx="14" ry="7" transform="rotate(50 158 138)"/>
+      <ellipse cx="170" cy="108" rx="14" ry="7" transform="rotate(76 170 108)"/>
+      <ellipse cx="168" cy="76" rx="14" ry="7" transform="rotate(100 168 76)"/>
+      <ellipse cx="154" cy="48" rx="14" ry="7" transform="rotate(122 154 48)"/>
+    </g>
+    <path d="M 56,42 H 144 V 104 C 144,136 122,156 100,166 C 78,156 56,136 56,104 Z" fill="#1565c0" stroke="#d4af37" stroke-width="7"/>
+    <path d="M 56,42 H 144 V 104 C 144,136 122,156 100,166 C 78,156 56,136 56,104 Z" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+    
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg height="133.36" width="133.36" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <filter id="a" color-interpolation-filters="sRGB" height="1.02" width="1.02" x="-.01" y="-.01">
+  <feGaussianBlur stdDeviation=".23645416"/>
+ </filter>
+ <radialGradient id="b" cx="149.68" cy="91.53" gradientTransform="matrix(1.69874 .2639 -.26808 1.72563 -80.05 -105.92)" gradientUnits="userSpaceOnUse" r="23.93">
+  <stop offset="0" stop-color="#979797" stop-opacity="0"/>
+  <stop offset="1" stop-color="#979797"/>
+ </radialGradient>
+ <metadata/>
+ <path d="m107.71099 107.55184-29.88551-14.1404-11.02189 31.1707-11.13347-31.13102-29.83466 14.24736 14.14041-29.88551-31.1707-11.02189 31.13101-11.13346-14.24735-29.83467 29.8855 14.14041 11.02189-31.1707 11.13347 31.13102 29.83466-14.24736-14.14039 29.8855 31.17069 11.02189-31.13102 11.13347z" fill="none" stroke="#000" stroke-width=".575"/>
+ <path d="m66.59975 9.65679.20512 114.01246" fill="none" stroke="#000" stroke-width=".8"/>
+ <path d="m9.519 66.78731 114.43128-.19529" fill="none" stroke="#000" stroke-width=".8"/>
+ <path d="m107.3326 25.94294-81.18737 81.47666" fill="none" stroke="#000" stroke-width=".8"/>
+ <path d="m26.05853 26.21517 81.31565 80.9631" fill="none" stroke="#000" stroke-width=".8"/>
+ <path d="m77.72271 39.84544-22.15843 53.82946" fill="none" stroke="#000" stroke-width=".639"/>
+ <path d="m55.47885 39.76085 22.40171 53.73141" fill="none" stroke="#000" stroke-width=".639"/>
+ <path d="m93.50983 55.58813-53.61535 22.26502" fill="none" stroke="#000" stroke-width=".639"/>
+ <path d="m93.57603 77.80108-53.93894-22.26824" fill="none" stroke="#000" stroke-width=".639"/>
+ <path d="m163.66526 110.59322-11.17219-7.58408-6.40632 11.88676-2.53718-13.26269-12.93516 3.87526 7.58408-11.17219-11.88676-6.40632 13.26268-2.53717-3.87526-12.93517 11.17219 7.58408 6.40632-11.88677 2.53718 13.26269 12.93516-3.87526-7.58408 11.17219 11.88676 6.40632-13.26268 2.53718z" fill="url(#b)" filter="url(#a)" opacity=".403" transform="matrix(2.41197 -.37424 .37424 2.41197 -328.6 -98.06)"/>
+</svg>

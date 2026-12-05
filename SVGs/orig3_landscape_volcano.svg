@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Plume -->
+    <path d="M 86,58 C 66,46 66,22 90,22 C 102,12 124,18 124,34 C 140,36 142,56 122,60 Z" fill="#90a4ae" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Cone -->
+    <polygon points="18,174 82,66 118,66 182,174" fill="#455a64" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="miter"/>
+    <!-- Lava flow -->
+    <path d="M 82,66 H 118 L 128,96 L 114,90 L 106,120 L 94,94 L 78,108 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="3"/>
+
+</svg>

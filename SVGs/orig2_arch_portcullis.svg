@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Chains -->
+    <line x1="40" y1="22" x2="40" y2="54" stroke="#d4af37" stroke-width="7"/>
+    <line x1="160" y1="22" x2="160" y2="54" stroke="#d4af37" stroke-width="7"/>
+    <circle cx="40" cy="22" r="9" fill="none" stroke="#d4af37" stroke-width="5"/>
+    <circle cx="160" cy="22" r="9" fill="none" stroke="#d4af37" stroke-width="5"/>
+    <!-- Grid bars -->
+    <g fill="#d4af37" stroke="#1a1a1a" stroke-width="3">
+      <rect x="36" y="48" width="128" height="12"/>
+      <rect x="36" y="84" width="128" height="12"/>
+      <rect x="36" y="120" width="128" height="12"/>
+      <rect x="36" y="48" width="12" height="114"/>
+      <rect x="65" y="48" width="12" height="114"/>
+      <rect x="94" y="48" width="12" height="114"/>
+      <rect x="123" y="48" width="12" height="114"/>
+      <rect x="152" y="48" width="12" height="114"/>
+    </g>
+    <!-- Bottom spikes -->
+    <g fill="#1a1a1a">
+      <polygon points="36,162 48,162 42,184"/>
+      <polygon points="65,162 77,162 71,184"/>
+      <polygon points="94,162 106,162 100,184"/>
+      <polygon points="123,162 135,162 129,184"/>
+      <polygon points="152,162 164,162 158,184"/>
+    </g>
+    
+</svg>

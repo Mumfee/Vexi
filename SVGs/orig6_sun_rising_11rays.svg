@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(-80.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(-64.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(-48.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(-32.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(-16.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(0.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(16.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(32.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(48.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(64.0 100 148)"/>
+<polygon points="94,142 100,32 106,142" fill="#f5b81d" transform="rotate(80.0 100 148)"/><path d="M 48,148 A 52,52 0 0,1 152,148 Z" fill="#ef6c00"/><rect x="18" y="148" width="164" height="10" rx="4" fill="#1a1a1a"/>
+</svg>

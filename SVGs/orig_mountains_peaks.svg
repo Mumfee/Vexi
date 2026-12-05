@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <polygon points="14,166 64,66 114,166" fill="#455a64" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="miter"/>
+    <polygon points="88,166 140,76 186,166" fill="#546e7a" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="miter"/>
+    <polygon points="44,166 100,40 156,166" fill="#37474f" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="miter"/>
+    <!-- Snow caps -->
+    <polygon points="100,40 80,85 92,78 100,88 108,78 120,85" fill="#ffffff"/>
+    <polygon points="64,66 50,94 60,88 68,94 76,90" fill="#ffffff"/>
+    <polygon points="140,76 128,98 138,93 146,98 152,98" fill="#ffffff"/>
+    
+</svg>

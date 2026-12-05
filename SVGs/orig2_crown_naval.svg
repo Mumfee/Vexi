@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Sails -->
+    <path d="M 76,126 C 68,94 74,64 100,48 C 126,64 132,94 124,126 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="100" y1="48" x2="100" y2="126" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Left & Right ship prows -->
+    <path d="M 36,126 L 24,78 L 62,100 L 66,126 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 164,126 L 176,78 L 138,100 L 134,126 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Circlet -->
+    <rect x="34" y="124" width="132" height="32" rx="4" fill="#d4af37" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="36" y1="140" x2="164" y2="140" stroke="#8a5a00" stroke-width="3"/>
+    
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <polygon points="172.75,58.00 172.75,142.00 100.00,184.00 27.25,142.00 27.25,58.00 100.00,16.00" fill="none" stroke="#1565c0" stroke-width="12"/>
+    <polygon points="146.77,73.00 146.77,127.00 100.00,154.00 53.23,127.00 53.23,73.00 100.00,46.00" fill="#1565c0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <polygon points="126.00,100.00 113.00,122.52 87.00,122.52 74.00,100.00 87.00,77.48 113.00,77.48" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3"/>
+
+</svg>

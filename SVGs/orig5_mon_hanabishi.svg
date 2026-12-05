@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<path d="M 100,100 C 84,78 78,42 100,22 C 122,42 116,78 100,100 Z" fill="#1a1a1a" transform="rotate(0 100 100)"/>
+<path d="M 100,100 C 84,78 78,42 100,22 C 122,42 116,78 100,100 Z" fill="#1a1a1a" transform="rotate(90 100 100)"/>
+<path d="M 100,100 C 84,78 78,42 100,22 C 122,42 116,78 100,100 Z" fill="#1a1a1a" transform="rotate(180 100 100)"/>
+<path d="M 100,100 C 84,78 78,42 100,22 C 122,42 116,78 100,100 Z" fill="#1a1a1a" transform="rotate(270 100 100)"/>
+<polygon points="100,74 126,100 100,126 74,100" fill="#ffffff"/>
+<polygon points="100,84 116,100 100,116 84,100" fill="#1a1a1a"/>
+</svg>

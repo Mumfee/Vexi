@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<defs><clipPath id="sc"><path d="M 36,20 H 164 V 100 C 164,144 134,172 100,184 C 66,172 36,144 36,100 Z"/></clipPath></defs>
+<g clip-path="url(#sc)">
+<rect x="30" y="16" width="140" height="172" fill="#1565c0"/><g transform="translate(34,34) scale(0.32)"><path d="M 38,148 L 24,62 L 66,104 L 100,48 L 134,104 L 176,62 L 162,148 Z" fill="#f5c42f" stroke="#1a1a1a" stroke-width="6"/><rect x="38" y="144" width="124" height="24" fill="#f5c42f" stroke="#1a1a1a" stroke-width="6"/></g><g transform="translate(102,34) scale(0.32)"><path d="M 38,148 L 24,62 L 66,104 L 100,48 L 134,104 L 176,62 L 162,148 Z" fill="#f5c42f" stroke="#1a1a1a" stroke-width="6"/><rect x="38" y="144" width="124" height="24" fill="#f5c42f" stroke="#1a1a1a" stroke-width="6"/></g><g transform="translate(68,98) scale(0.32)"><path d="M 38,148 L 24,62 L 66,104 L 100,48 L 134,104 L 176,62 L 162,148 Z" fill="#f5c42f" stroke="#1a1a1a" stroke-width="6"/><rect x="38" y="144" width="124" height="24" fill="#f5c42f" stroke="#1a1a1a" stroke-width="6"/></g>
+</g>
+<path d="M 36,20 H 164 V 100 C 164,144 134,172 100,184 C 66,172 36,144 36,100 Z" fill="none" stroke="#1a1a1a" stroke-width="5"/>
+</svg>

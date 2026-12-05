@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <g fill="none" stroke="#c62828" stroke-width="8" stroke-linecap="round">
+      <path d="M 60,114 L 30,116 L 20,132"/><path d="M 64,128 L 36,136 L 28,154"/><path d="M 72,140 L 48,154 L 44,172"/>
+      <path d="M 140,114 L 170,116 L 180,132"/><path d="M 136,128 L 164,136 L 172,154"/><path d="M 128,140 L 152,154 L 156,172"/>
+    </g>
+    <!-- Claws -->
+    <path d="M 72,96 C 44,82 32,54 46,32 C 54,48 64,54 70,50 C 66,40 68,30 76,26 C 78,52 72,72 86,88 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3"/>
+    <path d="M 128,96 C 156,82 168,54 154,32 C 146,48 136,54 130,50 C 134,40 132,30 124,26 C 122,52 128,72 114,88 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3"/>
+    <ellipse cx="100" cy="118" rx="44" ry="32" fill="#c62828" stroke="#1a1a1a" stroke-width="4"/>
+    <circle cx="84" cy="96" r="5" fill="#1a1a1a"/><circle cx="116" cy="96" r="5" fill="#1a1a1a"/>
+
+</svg>

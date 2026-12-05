@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <polygon points="100.00,16.00 116.05,42.11 143.00,27.52 143.84,58.16 174.48,59.00 159.89,85.95 186.00,102.00 159.89,118.05 174.48,145.00 143.84,145.84 143.00,176.48 116.05,161.89 100.00,188.00 83.95,161.89 57.00,176.48 56.16,145.84 25.52,145.00 40.11,118.05 14.00,102.00 40.11,85.95 25.52,59.00 56.16,58.16 57.00,27.52 83.95,42.11" fill="#d4af37" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="62" cy="56" r="14" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="138" cy="56" r="14" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 58,80 C 58,56 142,56 142,80 L 146,118 L 122,154 H 78 L 54,118 Z" fill="#f5c42f" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+    <polygon points="74,94 92,102 78,106" fill="#1a1a1a"/>
+    <polygon points="126,94 108,102 122,106" fill="#1a1a1a"/>
+    <polygon points="88,122 112,122 100,136" fill="#1a1a1a"/>
+    <path d="M 86,144 Q 100,152 114,144" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

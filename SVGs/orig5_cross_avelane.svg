@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<path d="M 100,100 C 80,76 74,36 100,16 C 126,36 120,76 100,100 Z" fill="#1a1a1a" transform="rotate(0 100 100)"/><path d="M 100,100 C 80,76 74,36 100,16 C 126,36 120,76 100,100 Z" fill="#1a1a1a" transform="rotate(90 100 100)"/><path d="M 100,100 C 80,76 74,36 100,16 C 126,36 120,76 100,100 Z" fill="#1a1a1a" transform="rotate(180 100 100)"/><path d="M 100,100 C 80,76 74,36 100,16 C 126,36 120,76 100,100 Z" fill="#1a1a1a" transform="rotate(270 100 100)"/><circle cx="100" cy="100" r="12" fill="#d4af37"/>
+</svg>

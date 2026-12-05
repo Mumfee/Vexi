@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(36 100 106)">
+    <path d="M 100,16 C 114,34 118,52 108,68 H 92 C 82,52 86,34 100,16 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 100,34 C 106,44 108,54 100,62 C 92,54 94,44 100,34 Z" fill="#ffca28"/>
+    <path d="M 80,66 H 120 L 112,84 H 88 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <polygon points="90,84 110,84 105,178 95,178" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+</g>
+<g transform="rotate(-36 100 106)">
+    <path d="M 100,16 C 114,34 118,52 108,68 H 92 C 82,52 86,34 100,16 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="2.5"/>
+    <path d="M 100,34 C 106,44 108,54 100,62 C 92,54 94,44 100,34 Z" fill="#ffca28"/>
+    <path d="M 80,66 H 120 L 112,84 H 88 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+    <polygon points="90,84 110,84 105,178 95,178" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+</g>
+</svg>

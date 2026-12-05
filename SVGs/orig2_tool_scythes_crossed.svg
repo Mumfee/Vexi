@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(26 100 108)">
+    <path d="M 110,180 L 106,36" stroke="#6d4c41" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 110,180 L 106,36" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 108,36 C 72,30 38,48 22,82 C 48,64 78,56 108,58 Z" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="108" y1="122" x2="82" y2="112" stroke="#6d4c41" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g transform="translate(200,0) scale(-1,1) rotate(26 100 108)">
+    <path d="M 110,180 L 106,36" stroke="#6d4c41" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 110,180 L 106,36" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 108,36 C 72,30 38,48 22,82 C 48,64 78,56 108,58 Z" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="108" y1="122" x2="82" y2="112" stroke="#6d4c41" stroke-width="8" stroke-linecap="round"/>
+</g>
+</svg>

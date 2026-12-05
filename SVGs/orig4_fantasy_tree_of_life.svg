@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <circle cx="100" cy="100" r="84" fill="none" stroke="#d4af37" stroke-width="10"/>
+    <!-- Trunk & Roots -->
+    <path d="M 90,104 C 90,130 80,152 46,160 C 74,158 88,148 94,136 L 94,174 H 106 L 106,136 C 112,148 126,158 154,160 C 120,152 110,130 110,104 Z" fill="#6d4c41"/>
+    <!-- Spreading branches -->
+    <g fill="none" stroke="#6d4c41" stroke-width="7" stroke-linecap="round">
+      <path d="M 100,106 C 84,84 56,74 36,78"/>
+      <path d="M 100,106 C 116,84 144,74 164,78"/>
+      <path d="M 100,100 C 86,70 68,52 54,44"/>
+      <path d="M 100,100 C 114,70 132,52 146,44"/>
+      <path d="M 100,100 V 36"/>
+    </g>
+    <!-- Canopy leaves -->
+    <g fill="#2e7d32">
+      <circle cx="100" cy="36" r="16"/><circle cx="72" cy="46" r="15"/><circle cx="128" cy="46" r="15"/>
+      <circle cx="48" cy="68" r="15"/><circle cx="152" cy="68" r="15"/>
+      <circle cx="78" cy="70" r="14"/><circle cx="122" cy="70" r="14"/><circle cx="100" cy="62" r="16"/>
+    </g>
+
+</svg>

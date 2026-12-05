@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<rect x="88" y="42" width="24" height="116" fill="#1a1a1a"/>
+<rect x="42" y="88" width="116" height="24" fill="#1a1a1a"/>
+<g fill="#1a1a1a" transform="rotate(0 100 100)"><circle cx="100" cy="28" r="14"/><circle cx="84" cy="40" r="13"/><circle cx="116" cy="40" r="13"/></g>
+<g fill="#1a1a1a" transform="rotate(90 100 100)"><circle cx="100" cy="28" r="14"/><circle cx="84" cy="40" r="13"/><circle cx="116" cy="40" r="13"/></g>
+<g fill="#1a1a1a" transform="rotate(180 100 100)"><circle cx="100" cy="28" r="14"/><circle cx="84" cy="40" r="13"/><circle cx="116" cy="40" r="13"/></g>
+<g fill="#1a1a1a" transform="rotate(270 100 100)"><circle cx="100" cy="28" r="14"/><circle cx="84" cy="40" r="13"/><circle cx="116" cy="40" r="13"/></g>
+</svg>

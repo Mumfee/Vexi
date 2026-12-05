@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Light beams -->
+    <polygon points="86,44 16,22 16,66" fill="#f5c42f" opacity="0.85"/>
+    <polygon points="114,44 184,22 184,66" fill="#f5c42f" opacity="0.85"/>
+    <!-- Tower body -->
+    <polygon points="74,176 86,62 114,62 126,176" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>
+    <!-- Red stripes -->
+    <polygon points="82,98 118,98 121,126 79,126" fill="#c62828"/>
+    <polygon points="76,150 124,150 126,174 74,174" fill="#c62828"/>
+    <!-- Gallery & lantern -->
+    <rect x="78" y="56" width="44" height="8" rx="2" fill="#1a1a1a"/>
+    <rect x="86" y="32" width="28" height="24" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 82,32 Q 100,12 118,32 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="64" y="172" width="72" height="10" fill="#1a1a1a"/>
+    
+</svg>

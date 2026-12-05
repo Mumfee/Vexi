@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Symmetric antlers -->
+    <g fill="none" stroke="#1a1a1a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 86,96 C 60,82 42,56 36,24"/>
+      <path d="M 60,72 L 42,66"/>
+      <path d="M 48,54 L 66,42"/>
+      <path d="M 40,38 L 22,42"/>
+      <path d="M 114,96 C 140,82 158,56 164,24"/>
+      <path d="M 140,72 L 158,66"/>
+      <path d="M 152,54 L 134,42"/>
+      <path d="M 160,38 L 178,42"/>
+    </g>
+    <!-- Ears & Head -->
+    <path d="M 76,104 L 46,96 L 68,118 Z" fill="#1a1a1a"/>
+    <path d="M 124,104 L 154,96 L 132,118 Z" fill="#1a1a1a"/>
+    <path d="M 78,96 H 122 L 128,124 L 112,172 L 100,182 L 88,172 L 72,124 Z" fill="#1a1a1a"/>
+    
+</svg>

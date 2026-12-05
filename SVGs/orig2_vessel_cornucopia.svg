@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Horn -->
+    <path d="M 110,56 C 68,66 36,92 26,134 C 22,150 32,162 46,154 C 56,148 56,136 66,132 C 88,128 112,140 132,144 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="4"/>
+    <ellipse cx="122" cy="100" rx="22" ry="44" fill="#8a5a00" stroke="#1a1a1a" stroke-width="4" transform="rotate(-10 122 100)"/>
+    <!-- Overflowing fruit & grain -->
+    <circle cx="136" cy="74" r="14" fill="#c62828" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="152" cy="96" r="15" fill="#f5b81d" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="136" cy="118" r="14" fill="#2e7d32" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="164" cy="116" r="10" fill="#6a1b9a" stroke="#1a1a1a" stroke-width="2.5"/>
+    <circle cx="174" cy="102" r="9" fill="#6a1b9a" stroke="#1a1a1a" stroke-width="2.5"/>
+    <circle cx="160" cy="76" r="10" fill="#2e7d32" stroke="#1a1a1a" stroke-width="2.5"/>
+    
+</svg>

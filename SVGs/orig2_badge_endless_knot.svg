@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <g fill="none" stroke="#d4af37" stroke-width="12" stroke-linejoin="round" transform="rotate(45 100 100)">
+      <rect x="48" y="48" width="104" height="104" rx="10"/>
+      <rect x="74" y="48" width="52" height="104"/>
+      <rect x="48" y="74" width="104" height="52"/>
+    </g>
+    <g fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round" transform="rotate(45 100 100)">
+      <rect x="48" y="48" width="104" height="104" rx="10"/>
+      <rect x="74" y="48" width="52" height="104"/>
+      <rect x="48" y="74" width="104" height="52"/>
+    </g>
+    
+</svg>

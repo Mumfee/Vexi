@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Vexi
+Comment=Design and export custom flags
+Exec=vexi %F
+Icon=io.github.mumfee.Vexi
+Terminal=false
+Type=Application
+Categories=Graphics;VectorGraphics;2DGraphics;
+Keywords=flag;vexillology;heraldry;emblem;svg;design;
+StartupNotify=true

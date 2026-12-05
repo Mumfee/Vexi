@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<path d="M 96,178 C 32,166 14,104 40,42" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+<path d="M 104,178 C 168,166 186,104 160,42" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+<ellipse cx="46" cy="148" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(-40 46 148)"/>
+<ellipse cx="154" cy="148" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(40 154 148)"/>
+<ellipse cx="30" cy="118" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(-70 30 118)"/>
+<ellipse cx="170" cy="118" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(70 170 118)"/>
+<ellipse cx="28" cy="84" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(-98 28 84)"/>
+<ellipse cx="172" cy="84" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(98 172 84)"/>
+<ellipse cx="42" cy="52" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(-124 42 52)"/>
+<ellipse cx="158" cy="52" rx="15" ry="7" fill="#d4af37" stroke="#8a5a00" stroke-width="2" transform="rotate(124 158 52)"/><polygon points="100.00,48.00 106.21,72.82 124.00,54.43 116.97,79.03 141.57,72.00 123.18,89.79 148.00,96.00 123.18,102.21 141.57,120.00 116.97,112.97 124.00,137.57 106.21,119.18 100.00,144.00 93.79,119.18 76.00,137.57 83.03,112.97 58.43,120.00 76.82,102.21 52.00,96.00 76.82,89.79 58.43,72.00 83.03,79.03 76.00,54.43 93.79,72.82" fill="#f5b81d" stroke="#8a5a00" stroke-width="2.5"/><circle cx="100" cy="96" r="22" fill="#f5c42f"/>
+</svg>

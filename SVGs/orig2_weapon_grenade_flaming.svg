@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- 5-tongue heraldic flame -->
+    <path d="M 100,14 C 110,32 108,52 104,68 C 116,52 126,38 134,32 C 134,52 124,68 114,78 C 128,68 142,60 152,58 C 146,74 134,86 116,90 H 84 C 66,86 54,74 48,58 C 58,60 72,68 86,78 C 76,68 66,52 66,32 C 74,38 84,52 96,68 C 92,52 90,32 100,14 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="3"/>
+    <rect x="86" y="84" width="28" height="12" rx="3" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="100" cy="138" r="44" fill="#1a1a1a"/>
+    <path d="M 76,120 A 28,28 0 0,1 102,106" fill="none" stroke="#607d8b" stroke-width="6" stroke-linecap="round"/>
+    
+</svg>

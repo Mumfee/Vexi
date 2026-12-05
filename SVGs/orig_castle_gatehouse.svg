@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <rect x="46" y="82" width="108" height="92" fill="#b31b1b" stroke="#1a1a1a" stroke-width="4"/>
+    <rect x="24" y="42" width="44" height="132" fill="#b31b1b" stroke="#1a1a1a" stroke-width="4"/>
+    <rect x="132" y="42" width="44" height="132" fill="#b31b1b" stroke="#1a1a1a" stroke-width="4"/>
+    <!-- Crenellations -->
+    <path d="M 20,42 V 24 H 34 V 34 H 42 V 24 H 52 V 34 H 58 V 24 H 72 V 42 Z" fill="#b31b1b" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 128,42 V 24 H 142 V 34 H 148 V 24 H 158 V 34 H 166 V 24 H 180 V 42 Z" fill="#b31b1b" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 68,82 V 68 H 82 V 76 H 94 V 68 H 106 V 76 H 118 V 68 H 132 V 82 Z" fill="#b31b1b" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Portcullis arch -->
+    <path d="M 76,174 V 126 A 24,24 0 0,1 124,126 V 174 Z" fill="#1a1a1a"/>
+    <g stroke="#d4af37" stroke-width="3.5">
+      <line x1="88" y1="106" x2="88" y2="174"/>
+      <line x1="100" y1="102" x2="100" y2="174"/>
+      <line x1="112" y1="106" x2="112" y2="174"/>
+      <line x1="76" y1="128" x2="124" y2="128"/>
+      <line x1="76" y1="146" x2="124" y2="146"/>
+    </g>
+    <rect x="42" y="64" width="8" height="24" rx="4" fill="#1a1a1a"/>
+    <rect x="150" y="64" width="8" height="24" rx="4" fill="#1a1a1a"/>
+    <rect x="18" y="170" width="164" height="12" fill="#8f1414" stroke="#1a1a1a" stroke-width="3.5"/>
+    
+</svg>

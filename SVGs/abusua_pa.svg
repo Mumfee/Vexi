@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+	<style type="text/css">
+		.arco {fill: none; stroke: black; stroke-width: 30px;}
+		.grade {stroke: black; stroke-width: 3px;}
+		.cruz {stroke: black; stroke-width: 30px;}
+	</style>
+	<rect x="75" y="75" width="150" height="150" fill="none" stroke="black" stroke-width="30" />
+	<line class="grade" x1="90" y1="104.5" x2="210" y2="104.5" />
+	<line class="grade" x1="90" y1="120.5" x2="210" y2="120.5" />
+	<line class="cruz"  x1="90" y1="150.0" x2="210" y2="150.0" />
+	<line class="grade" x1="90" y1="179.5" x2="210" y2="179.5" />
+	<line class="grade" x1="90" y1="195.5" x2="210" y2="195.5" />
+	<line class="grade" x1="104.5" y1="90" x2="104.5" y2="210" />
+	<line class="grade" x1="120.5" y1="90" x2="120.5" y2="210"/>
+	<line class="cruz"  x1="150.0" y1="90" x2="150.0" y2="210"/>
+	<line class="grade" x1="179.5" y1="90" x2="179.5" y2="210"/>
+	<line class="grade" x1="195.5" y1="90" x2="195.5" y2="210"/>
+	<path class="arco"
+		d="M 105 60
+		A1 1 0 0 1 195 60" />
+	<path class="arco"
+		d="M 105 60
+		A1 1 0 0 1 195 60"
+		transform="rotate(90,150,150)"/>
+	<path class="arco"
+		d="M 105 60
+		A1 1 0 0 1 195 60"
+		transform="rotate(180,150,150)"/>
+	<path class="arco"
+		d="M 105 60
+		A1 1 0 0 1 195 60"
+		transform="rotate(-90,150,150)"/>
+</svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<circle cx="100" cy="100" r="82" fill="none" stroke="#1565c0" stroke-width="12"/>
+<g transform="translate(100,100) scale(1.22) translate(-100,-100)"><path d="M 64,50 L 100,86 L 136,50 L 150,64 L 114,100 L 150,136 L 136,150 L 100,114 L 64,150 L 50,136 L 86,100 L 50,64 Z" fill="#1565c0"/></g>
+</svg>

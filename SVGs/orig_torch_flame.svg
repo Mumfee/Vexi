@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Flame -->
+    <path d="M 100,14 C 122,36 130,58 118,80 C 126,68 134,74 128,88 C 122,98 112,102 100,102 C 84,102 72,90 72,72 C 72,54 84,40 86,28 C 90,38 94,42 94,42 C 94,30 96,20 100,14 Z" fill="#e65100"/>
+    <path d="M 100,44 C 110,58 114,72 106,86 C 102,92 94,92 90,84 C 86,74 92,58 100,44 Z" fill="#ffca28"/>
+    <!-- Torch cup & handle -->
+    <path d="M 74,98 H 126 L 116,120 H 84 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <polygon points="88,120 112,120 106,184 94,184" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="82" y="116" width="36" height="8" rx="3" fill="#b38f1d" stroke="#1a1a1a" stroke-width="2.5"/>
+    
+</svg>

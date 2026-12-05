@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="200"
+   height="200"
+   viewBox="0 0 20 20"
+   fill="none"
+   version="1.1"
+   id="svg6"
+   sodipodi:docname="Namibia.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview6"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="20"
+       height="20"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title1">Flag of Namibia</title>
+  <defs
+     id="defs1" />
+  <path
+     d="M 10,-2.1573486e-7 8.44707,4.2050782 5,1.3400389 5.757031,5.7580072 1.3400391,5.0000002 4.203906,8.4480472 0,10 4.203906,11.552929 1.3400391,15 5.757031,14.242968 5,18.660937 8.44707,15.795898 10,20 11.55293,15.795898 15,18.660937 14.242969,14.242968 18.659961,15 15.796094,11.552929 20,10 15.796094,8.4480472 18.659961,5.0000002 14.242969,5.7580072 15,1.3400389 11.55293,4.2050782 Z M 10,4.0007812 c 3.307786,0 6,2.692214 6,5.9999998 0,3.307786 -2.692214,6 -6,6 -3.307786,0 -6,-2.692214 -6,-6 0,-3.3077858 2.692214,-5.9999998 6,-5.9999998 z m 0,1 c -2.767346,0 -5,2.232654 -5,4.9999998 0,2.767346 2.232654,5 5,5 2.767346,0 5,-2.232654 5,-5 0,-2.7673458 -2.232654,-4.9999998 -5,-4.9999998 z"
+     style="baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill:#ffce00;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+     id="path9" />
+</svg>

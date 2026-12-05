@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 100,18 C 144,18 164,40 160,76 C 154,122 128,162 100,186 C 72,162 46,122 40,76 C 36,40 56,18 100,18 Z" fill="#c62828" stroke="#d4af37" stroke-width="9"/>
+    <path d="M 100,18 C 144,18 164,40 160,76 C 154,122 128,162 100,186 C 72,162 46,122 40,76 C 36,40 56,18 100,18 Z" fill="none" stroke="#1a1a1a" stroke-width="3"/>
+    <line x1="100" y1="22" x2="100" y2="180" stroke="#d4af37" stroke-width="10"/>
+    <line x1="44" y1="74" x2="156" y2="74" stroke="#d4af37" stroke-width="10"/>
+    
+</svg>

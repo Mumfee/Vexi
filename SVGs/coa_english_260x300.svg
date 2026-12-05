@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="300">
+<path fill="none" stroke="#000" stroke-width="3"
+d="m4,4q16,0 16,20v240q0,20 20,20h60q25,0 25,15 0-15 25-15h60q20,0 20-20V24q0-20 16-20z"/>
+</svg>

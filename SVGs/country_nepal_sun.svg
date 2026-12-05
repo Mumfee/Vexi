@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="260.49307"
+   height="260.4931"
+   viewBox="-17.582 -4.664 25.680096 25.680205"
+   id="svg10"
+   sodipodi:docname="Nepal.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="25.680096"
+       height="25.680204"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title1">Flag of Nepal</title>
+  <!-- Coding according to the official construction in &quot;Constitution of the Kingdom of Nepal, Article 5, Schedule 1&quot;, adopted in November 1990 -->
+  <g
+     transform="matrix(8.1434,0,0,8.1434,-4.7420473,8.1761033)"
+     id="g9"
+     style="fill:#ffffff">
+    <circle
+       r="1"
+       id="circle5"
+       cx="0"
+       cy="0" />
+    <g
+       id="g">
+      <g
+         id="f">
+        <path
+           id="e"
+           d="M 0.25881905,0.96592583 0,1.5767493 -0.25881905,0.96592583" />
+        <use
+           xlink:href="#e"
+           transform="scale(-1)"
+           id="use6" />
+      </g>
+      <use
+         xlink:href="#f"
+         transform="rotate(90)"
+         id="use7" />
+    </g>
+    <use
+       xlink:href="#g"
+       transform="rotate(30)"
+       id="use8" />
+    <use
+       xlink:href="#g"
+       transform="rotate(60)"
+       id="use9" />
+  </g>
+</svg>

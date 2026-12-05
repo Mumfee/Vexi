@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(0.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(22.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(45.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(67.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(90.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(112.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(135.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(157.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(180.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(202.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(225.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(247.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(270.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(292.5 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(315.0 100 100)"/>
+<path d="M 92,60 C 90,34 95,18 100,14 C 105,18 110,34 108,60 Z" fill="#f5b81d" stroke="#8a5a00" stroke-width="2" transform="rotate(337.5 100 100)"/>
+<circle cx="100" cy="100" r="44" fill="#5d4037" stroke="#1a1a1a" stroke-width="3.5"/>
+<circle cx="100" cy="100" r="32" fill="#3e2723"/>
+</svg>

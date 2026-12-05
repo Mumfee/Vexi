@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://web.resource.org/cc/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   height="309.95142"
+   width="287.34021"
+   version="1.0"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.45.1"
+   sodipodi:docname="chevreuil.svg"
+   sodipodi:docbase="C:\Documents and Settings\Propriétaire\Mes documents\Mes images\Héraldique\Meubles\animaux\cervidés"
+   inkscape:export-filename="/Users/olivier/Desktop/Blason Rouge/Blason_Vide_3D.png"
+   inkscape:export-xdpi="144"
+   inkscape:export-ydpi="144"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <metadata
+     id="metadata49">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>Gabarit d'un blason en pointe pour le projet Blasons de Wikipédia</dc:title>
+        <dc:date>03-AUG-2006</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Jérôme BLUM (wagner51)</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <cc:license
+           rdf:resource="http://web.resource.org/cc/PublicDomain" />
+        <dc:language>fr</dc:language>
+        <dc:subject>
+          <rdf:Bag>
+            <rdf:li>gabarit modèle blason projet wikipédia</rdf:li>
+          </rdf:Bag>
+        </dc:subject>
+      </cc:Work>
+      <cc:License
+         rdf:about="http://web.resource.org/cc/PublicDomain">
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/Distribution" />
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     inkscape:window-height="723"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     showgrid="false"
+     height="660px"
+     inkscape:zoom="1.6622104"
+     inkscape:cx="184.21015"
+     inkscape:cy="183.36757"
+     inkscape:window-x="-4"
+     inkscape:window-y="-4"
+     inkscape:current-layer="layer3"
+     showguides="true"
+     inkscape:guide-bbox="true" />
+  <desc
+     id="desc4">Flag of Canton of Valais (Wallis)</desc>
+  <defs
+     id="defs6" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Fond écu"
+     style="display:inline"
+     transform="translate(-154.45808,-229.54909)">
+    <path
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:2.45585704;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;display:inline"
+       d="M 188.21942,231.54529 C 199.79661,243.8686 199.65867,259.60574 198.97711,275.5013 L 210.76943,263.90372 C 201.69276,253.25011 211.23724,248.70101 218.13965,243.28578 L 205.30504,246.32535 C 208.42561,238.2508 202.16971,234.03363 193.57906,230.77702 L 188.21942,231.54529 z "
+       id="path3179"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:2.45585704;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="M 204.72354,267.20181 C 192.74531,283.94849 189.91314,286.43891 155.7378,298.35649 C 154.38184,319.75895 179.88496,309.9351 204.72354,316.16938 C 204.12526,331.63285 207.38351,347.09627 210.61971,362.55974 C 193.4379,392.76181 211.08036,402.66805 215.04182,420.54768 L 185.56095,439.87699 L 181.13885,490.13315 L 188.50906,506.88524 L 198.82733,505.59661 L 198.82733,491.42177 C 188.0027,477.67651 192.89103,463.9312 192.93117,450.18593 L 228.30819,430.85663 L 253.36694,433.43388 L 266.63331,457.91767 L 272.52947,521.06009 L 256.31499,536.52351 L 281.37375,536.52351 L 281.37375,523.63729 C 286.09185,522.02051 285.98809,514.8979 282.84779,504.30799 C 279.7889,478.86824 279.03048,455.43965 279.89968,433.43388 C 302.50167,433.23393 325.10375,436.0675 347.70572,429.568 C 348.87115,447.24662 358.8291,463.00358 375.71253,477.24698 C 364.64389,492.28088 354.54851,507.31478 335.91335,522.34867 L 331.40803,530.97897 L 345.7858,528.59676 L 391.92696,474.66972 C 378.32569,464.36078 383.24118,454.05178 384.55674,443.74283 C 397.22804,456.47162 409.37946,470.56379 425.82998,473.38109 L 420.91491,522.47788 L 400.77123,537.14961 L 421.40781,538.27259 L 434.6742,521.06009 C 431.64534,503.87846 435.88495,486.69688 440.57035,469.51526 C 432.23129,458.33508 421.77864,449.00266 416.9857,434.72247 C 428.32278,411.52732 454.88196,388.33216 406.66739,365.137 C 372.82351,364.20906 336.43719,366.2446 313.80265,352.2508 C 273.2518,340.98516 270.19437,343.76692 254.84099,341.9418 C 247.96211,342.60315 239.42495,318.01521 232.54607,291.68559 C 228.64439,281.80618 223.44297,280.15451 229.41373,270.10123 C 234.76613,261.08913 231.50109,245.56086 227.01842,244.00666 L 216.51586,255.60423 L 204.72354,267.20181 z "
+       id="path4064"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccsccc" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 189.50669,288.20592 C 192.77997,289.00963 195.35917,286.97501 198.53082,284.59627 C 201.43733,282.41639 206.7719,279.82479 202.74208,285.19788 C 200.96408,287.56854 199.27431,289.4205 197.92921,291.21397 C 195.7331,294.14211 190.65404,289.12381 189.50669,288.20592 z "
+       id="path3177" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="Meubles"
+     transform="translate(-154.45808,-229.54909)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Reflet final"
+     transform="translate(-154.45808,-229.54909)" />
+  <g
+     inkscape:groupmode="layer"
+     id="layer1"
+     inkscape:label="Contour final"
+     transform="translate(-154.45808,-229.54909)" />
+</svg>

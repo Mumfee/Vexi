@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(36 100 100)">
+    <path d="M 100,16 C 126,38 134,84 114,132 L 100,178 L 88,132 C 74,90 78,44 100,16 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="100" y1="22" x2="100" y2="180" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="100" y1="54" x2="120" y2="42" stroke="#1a1a1a" stroke-width="2.5"/>
+    <line x1="100" y1="84" x2="80" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+    <line x1="100" y1="110" x2="118" y2="96" stroke="#1a1a1a" stroke-width="2.5"/>
+</g>
+<g transform="rotate(-36 100 100)">
+    <path d="M 100,16 C 126,38 134,84 114,132 L 100,178 L 88,132 C 74,90 78,44 100,16 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="100" y1="22" x2="100" y2="180" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="100" y1="54" x2="120" y2="42" stroke="#1a1a1a" stroke-width="2.5"/>
+    <line x1="100" y1="84" x2="80" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+    <line x1="100" y1="110" x2="118" y2="96" stroke="#1a1a1a" stroke-width="2.5"/>
+</g>
+</svg>

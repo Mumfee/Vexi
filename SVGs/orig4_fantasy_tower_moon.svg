@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <path d="M 142,24 A 42,42 0 1,0 142,96 A 32,34 0 1,1 142,24 Z" fill="#f5c42f" stroke="#1a1a1a" stroke-width="2.5"/>
+    <polygon points="64,178 72,72 128,72 136,178" fill="#37474f" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 60,72 V 48 H 76 V 60 H 92 V 48 H 108 V 60 H 124 V 48 H 140 V 72 Z" fill="#37474f" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 86,178 V 142 A 14,14 0 0,1 114,142 V 178 Z" fill="#f5c42f"/>
+    <rect x="95" y="92" width="10" height="24" rx="5" fill="#f5c42f"/>
+
+</svg>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="240"
+   height="360"
+   id="svg2"
+   version="1.1"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="Casque_romain.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs4" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="1"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2"
+     inkscape:cx="-77.75"
+     inkscape:cy="151.25"
+     inkscape:document-units="px"
+     inkscape:current-layer="svg2"
+     showgrid="false"
+     inkscape:window-width="2154"
+     inkscape:window-height="1273"
+     inkscape:window-x="125"
+     inkscape:window-y="266"
+     inkscape:window-maximized="0"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     inkscape:snap-global="false"
+     inkscape:showpageshadow="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#d1d1d1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="g38212"
+     transform="translate(-223.62981,-103.3616)"
+     style="fill:#fcef3c;stroke:#000000;stroke-width:2;stroke-linecap:round;">
+    <path
+       sodipodi:nodetypes="ccccc"
+       inkscape:connector-curvature="0"
+       d="m 332.85655,146.47489 h 21.23119 v 49.14666 h -21.23119 z"
+       id="path38197" />
+    <path
+       sodipodi:nodetypes="csscc"
+       inkscape:connector-curvature="0"
+       id="path38182"
+       d="m 260.08321,302.23698 c -4.61726,-15.93598 -3.42735,-31.12507 2.07515,-48.0958 14.63355,-45.13257 63.07508,-69.86563 108.2139,-55.25137 45.1388,14.61426 69.89256,63.04518 55.29763,108.19023 z" />
+    <path
+       sodipodi:nodetypes="ccccccc"
+       inkscape:connector-curvature="0"
+       id="rect38194"
+       d="m 331.84309,316.78916 11.05929,-14.38391 11.97549,14.38391 c -2.36336,19.37255 -1.95246,38.34878 4,56.53336 l -15.51739,20 -15.51739,-20 c 6.77155,-15.94407 6.05829,-35.88004 4,-56.53336 z" />
+    <path
+       sodipodi:nodetypes="ccccccc"
+       d="m 428.49401,315.29302 c -8.6287,34.56037 1.62318,61.47964 11.61284,90.8036 l -64.8153,43.77148 -0.36466,-109.87154 c 12.81803,-2.14717 26.16734,-3.45948 26.8328,-24.70354 l 15.32194,-8.46417 z"
+       id="path38188"
+       inkscape:connector-curvature="0" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path38201"
+       d="m 258.76561,315.29302 c 8.6287,34.56037 -1.62318,61.47964 -11.61284,90.8036 l 64.8153,43.77148 0.36466,-109.87154 c -12.81803,-2.14717 -26.16734,-3.45948 -26.8328,-24.70354 l -12.07919,-12.66595 z"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       sodipodi:nodetypes="czcccc"
+       inkscape:connector-curvature="0"
+       id="rect38185"
+       d="m 257.30624,262.32594 c 55.61552,-0.22591 61.82192,-33.21797 86.13558,-31.99661 24.31367,1.22136 39.37279,36.40916 86.13559,31.99661 v 53.64344 H 257.30624 Z" />
+    <path
+       inkscape:connector-curvature="0"
+       id="path38190"
+       d="m 257.11426,302.15514 171.57624,0.50022" />
+    <circle
+       id="path38192"
+       cx="345.27844"
+       cy="261.01184"
+       r="11.829788" />
+    <path
+       id="path38199"
+       d="m 328.9143,118.09217 c 11.26164,-2.85964 21.95309,-2.69273 29.674,-0.22332 -0.738,10.26823 -3.01526,19.30504 -5.19644,28.41873 l -19.83943,-0.11167 c -3.55342,-7.79995 -3.55785,-18.36023 -4.63813,-28.08374 z"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccc" />
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Wings -->
+    <g fill="#ffffff" stroke="#1a1a1a" stroke-width="3.5">
+      <path d="M 92,84 C 46,56 18,74 28,100 C 36,118 68,116 94,102 Z"/>
+      <path d="M 108,84 C 154,56 182,74 172,100 C 164,118 132,116 106,102 Z"/>
+      <path d="M 94,104 C 60,114 42,136 58,150 C 70,158 88,142 96,120 Z"/>
+      <path d="M 106,104 C 140,114 158,136 142,150 C 130,158 112,142 104,120 Z"/>
+    </g>
+    <!-- Body -->
+    <ellipse cx="100" cy="130" rx="22" ry="40" fill="#f5b81d" stroke="#1a1a1a" stroke-width="3.5"/>
+    <path d="M 79,122 H 121 M 80,138 H 120 M 86,154 H 114" stroke="#1a1a1a" stroke-width="7"/>
+    <circle cx="100" cy="84" r="18" fill="#1a1a1a"/>
+    <circle cx="100" cy="56" r="13" fill="#1a1a1a"/>
+    <path d="M 94,46 C 84,30 74,24 68,26" fill="none" stroke="#1a1a1a" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 106,46 C 116,30 126,24 132,26" fill="none" stroke="#1a1a1a" stroke-width="3.5" stroke-linecap="round"/>
+    
+</svg>

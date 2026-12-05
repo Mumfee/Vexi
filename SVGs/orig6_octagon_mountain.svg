@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="132.91,20.55 179.45,67.09 179.45,132.91 132.91,179.45 67.09,179.45 20.55,132.91 20.55,67.09 67.09,20.55" fill="#0d47a1" stroke="#d4af37" stroke-width="9"/>
+<polygon points="132.91,20.55 179.45,67.09 179.45,132.91 132.91,179.45 67.09,179.45 20.55,132.91 20.55,67.09 67.09,20.55" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+<g transform="translate(100,100) scale(0.84) translate(-100,-100)"><polygon points="46,142 90,68 134,142" fill="#ffffff"/><polygon points="94,142 130,82 158,142" fill="#ffffff" opacity="0.8"/></g>
+</svg>

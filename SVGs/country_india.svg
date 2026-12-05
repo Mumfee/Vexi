@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="185"
+   height="185"
+   viewBox="-45 -30 18.5 18.5"
+   fill="#07038d"
+   version="1.1"
+   id="svg10"
+   sodipodi:docname="India.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs10" />
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="18.5"
+       height="18.5"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <title
+     id="title1">Flag of India</title>
+  <circle
+     r="9.25"
+     id="circle3"
+     cx="-35.75"
+     cy="-20.75" />
+  <circle
+     fill="#ffffff"
+     r="8"
+     id="circle4"
+     cx="-35.75"
+     cy="-20.75" />
+  <circle
+     r="1.6"
+     id="circle5"
+     cx="-35.75"
+     cy="-20.75" />
+  <g
+     id="d"
+     transform="translate(-35.75,-20.75)">
+    <g
+       id="c">
+      <g
+         id="b">
+        <g
+           id="a">
+          <path
+             d="M 0,-8 0.3,-3.18591 0,-0.80235 -0.3,-3.18591 Z"
+             id="path5" />
+          <circle
+             transform="rotate(7.5)"
+             r="0.34999999"
+             cy="-8"
+             id="circle6"
+             cx="0" />
+        </g>
+        <use
+           xlink:href="#a"
+           transform="scale(-1)"
+           id="use6" />
+      </g>
+      <use
+         xlink:href="#b"
+         transform="rotate(15)"
+         id="use7" />
+    </g>
+    <use
+       xlink:href="#c"
+       transform="rotate(30)"
+       id="use8" />
+  </g>
+  <use
+     xlink:href="#d"
+     transform="rotate(60,-35.75,-20.75)"
+     id="use9" />
+  <use
+     xlink:href="#d"
+     transform="rotate(120,-35.75,-20.75)"
+     id="use10" />
+</svg>

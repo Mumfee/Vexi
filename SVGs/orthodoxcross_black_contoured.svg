@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="580">
+<title>Крест Иисуса</title>
+<g stroke="#FFF" stroke-width="4">
+<rect x="171" y="18" width="48" height="534" rx="2"/>
+<rect x="125" y="55" width="140" height="46" rx="2"/>
+<rect x="18" y="141" width="354" height="48" rx="2"/>
+<path d="m125,343 140,117v54l-140-117z" stroke-linejoin="round"/>  
+</g>
+<path d="m173,20h44v530H173"/>
+</svg>

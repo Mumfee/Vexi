@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(40 100 102)">
+    <polygon points="100,24 112,62 108,128 92,128 88,62" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="100" y1="36" x2="100" y2="124" stroke="#607d8b" stroke-width="2.5"/>
+    <rect x="70" y="126" width="60" height="10" rx="4" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <rect x="94" y="136" width="12" height="30" fill="#5d4037" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="100" cy="172" r="9" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+</g>
+<g transform="rotate(-40 100 102)">
+    <polygon points="100,24 112,62 108,128 92,128 88,62" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="100" y1="36" x2="100" y2="124" stroke="#607d8b" stroke-width="2.5"/>
+    <rect x="70" y="126" width="60" height="10" rx="4" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <rect x="94" y="136" width="12" height="30" fill="#5d4037" stroke="#1a1a1a" stroke-width="3"/>
+    <circle cx="100" cy="172" r="9" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+</g>
+</svg>

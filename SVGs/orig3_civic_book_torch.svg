@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Flame & Torch behind book -->
+    <path d="M 100,14 C 118,34 124,52 112,72 H 88 C 76,52 82,34 100,14 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="3"/>
+    <path d="M 100,34 C 108,46 110,58 100,68 C 90,58 92,46 100,34 Z" fill="#ffca28"/>
+    <rect x="92" y="70" width="16" height="110" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Open book -->
+    <path d="M 100,92 C 74,78 44,78 24,90 V 164 C 46,152 74,152 100,166 C 126,152 154,152 176,164 V 90 C 156,78 126,78 100,92 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="100" y1="92" x2="100" y2="166" stroke="#1a1a1a" stroke-width="4"/>
+
+</svg>

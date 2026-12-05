@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Flippers & Head & Tail -->
+    <g fill="#2e7d32" stroke="#1a1a1a" stroke-width="3.5">
+      <ellipse cx="100" cy="36" rx="16" ry="20"/>
+      <path d="M 66,72 C 36,56 18,70 22,94 C 38,94 52,92 66,94 Z"/>
+      <path d="M 134,72 C 164,56 182,70 178,94 C 162,94 148,92 134,94 Z"/>
+      <path d="M 72,140 C 52,154 44,172 58,180 C 70,172 78,160 84,150 Z"/>
+      <path d="M 128,140 C 148,154 156,172 142,180 C 130,172 122,160 116,150 Z"/>
+      <polygon points="94,154 106,154 100,176"/>
+    </g>
+    <!-- Shell -->
+    <ellipse cx="100" cy="108" rx="44" ry="54" fill="#1b5e20" stroke="#1a1a1a" stroke-width="4"/>
+    <polygon points="100,72 122,88 122,126 100,142 78,126 78,88" fill="#43a047" stroke="#1a1a1a" stroke-width="3"/>
+
+</svg>

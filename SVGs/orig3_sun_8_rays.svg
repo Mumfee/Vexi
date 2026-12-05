@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(0.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(45.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(90.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(135.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(180.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(225.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(270.0 100 100)"/>
+<polygon points="93,48 100,12 107,48" fill="#f5b81d" transform="rotate(315.0 100 100)"/><circle cx="100" cy="100" r="40" fill="#f5b81d"/>
+</svg>

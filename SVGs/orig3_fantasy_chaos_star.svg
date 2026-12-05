@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(0 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(45 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(90 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(135 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(180 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(225 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(270 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<g transform="rotate(315 100 100)"><rect x="95" y="34" width="10" height="66" fill="#1a1a1a"/><polygon points="100,12 114,40 86,40" fill="#1a1a1a"/></g>
+<circle cx="100" cy="100" r="24" fill="#c62828" stroke="#1a1a1a" stroke-width="4"/>
+</svg>

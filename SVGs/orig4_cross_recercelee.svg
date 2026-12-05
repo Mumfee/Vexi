@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g transform="rotate(0 100 100)" fill="none" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"><line x1="100" y1="100" x2="100" y2="38"/><path d="M 100,38 C 100,18 66,18 66,38 C 66,48 76,52 82,46"/><path d="M 100,38 C 100,18 134,18 134,38 C 134,48 124,52 118,46"/></g>
+<g transform="rotate(90 100 100)" fill="none" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"><line x1="100" y1="100" x2="100" y2="38"/><path d="M 100,38 C 100,18 66,18 66,38 C 66,48 76,52 82,46"/><path d="M 100,38 C 100,18 134,18 134,38 C 134,48 124,52 118,46"/></g>
+<g transform="rotate(180 100 100)" fill="none" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"><line x1="100" y1="100" x2="100" y2="38"/><path d="M 100,38 C 100,18 66,18 66,38 C 66,48 76,52 82,46"/><path d="M 100,38 C 100,18 134,18 134,38 C 134,48 124,52 118,46"/></g>
+<g transform="rotate(270 100 100)" fill="none" stroke="#1a1a1a" stroke-width="14" stroke-linecap="round"><line x1="100" y1="100" x2="100" y2="38"/><path d="M 100,38 C 100,18 66,18 66,38 C 66,48 76,52 82,46"/><path d="M 100,38 C 100,18 134,18 134,38 C 134,48 124,52 118,46"/></g>
+</svg>

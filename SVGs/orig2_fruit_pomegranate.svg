@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Crown calyx -->
+    <polygon points="78,42 74,20 90,32 100,16 110,32 126,20 122,42" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Body -->
+    <circle cx="100" cy="108" r="64" fill="#d4af37" stroke="#1a1a1a" stroke-width="4"/>
+    <!-- Split revealing crimson seeds -->
+    <path d="M 100,66 C 122,82 124,132 100,154 C 76,132 78,82 100,66 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3"/>
+    <g fill="#ff8a80">
+      <circle cx="100" cy="86" r="5"/><circle cx="92" cy="102" r="5"/><circle cx="108" cy="102" r="5"/>
+      <circle cx="92" cy="118" r="5"/><circle cx="108" cy="118" r="5"/><circle cx="100" cy="134" r="5"/>
+    </g>
+    
+</svg>

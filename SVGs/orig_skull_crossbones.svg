@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Crossbones -->
+    <g fill="#ffffff" stroke="#1a1a1a" stroke-width="4">
+      <g transform="rotate(32 100 116)">
+        <rect x="26" y="108" width="148" height="16" rx="6"/>
+        <circle cx="24" cy="108" r="10"/><circle cx="24" cy="124" r="10"/>
+        <circle cx="176" cy="108" r="10"/><circle cx="176" cy="124" r="10"/>
+      </g>
+      <g transform="rotate(-32 100 116)">
+        <rect x="26" y="108" width="148" height="16" rx="6"/>
+        <circle cx="24" cy="108" r="10"/><circle cx="24" cy="124" r="10"/>
+        <circle cx="176" cy="108" r="10"/><circle cx="176" cy="124" r="10"/>
+      </g>
+    </g>
+    <!-- Skull -->
+    <path d="M 52,82 C 52,44 72,24 100,24 C 128,24 148,44 148,82 C 148,104 136,118 128,124 V 144 H 72 V 124 C 64,118 52,104 52,82 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="4.5"/>
+    <circle cx="80" cy="84" r="13" fill="#1a1a1a"/>
+    <circle cx="120" cy="84" r="13" fill="#1a1a1a"/>
+    <polygon points="100,98 92,114 108,114" fill="#1a1a1a"/>
+    <line x1="86" y1="126" x2="86" y2="144" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="100" y1="126" x2="100" y2="144" stroke="#1a1a1a" stroke-width="4"/>
+    <line x1="114" y1="126" x2="114" y2="144" stroke="#1a1a1a" stroke-width="4"/>
+    
+</svg>

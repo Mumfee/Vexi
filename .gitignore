@@ -1,0 +1,30 @@
+# Archived legacy non-PD emblem set (kept locally only — never upload to GitHub/Flathub)
+old_emblems/
+test_emblems/
+
+# Build & packaging outputs
+obj/
+vexi
+flagmaker
+build-flatpak/
+flatpak-repo/
+releases/
+
+# Local user data
+saved_flags/
+custom_svgs/
+custom_svgs_pngs/
+favorites.json
+
+# Test & scratch outputs
+test_project.flag
+test_project.json
+test_out.svg
+test_custom_emblem
+test_startup_preview
+test_flag_generator
+test_preview.png
+test_preview_flag.flag
+test_preview_out.png
+doc_*.png
+out_*.png

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.0"
+   width="251"
+   height="304.20001"
+   id="svg4166"
+   sodipodi:version="0.32"
+   inkscape:version="0.48.0 r9654"
+   sodipodi:docname="arvore.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape">
+  <sodipodi:namedview
+     inkscape:window-height="746"
+     inkscape:window-width="1024"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     guidetolerance="10.0"
+     gridtolerance="10.0"
+     objecttolerance="10.0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#ffffff"
+     id="base"
+     showgrid="false"
+     inkscape:zoom="1.7389874"
+     inkscape:cx="125.5"
+     inkscape:cy="152.10001"
+     inkscape:window-x="-5"
+     inkscape:window-y="-3"
+     inkscape:current-layer="svg4166"
+     inkscape:window-maximized="0" />
+  <defs
+     id="defs4168">
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 152.10001 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="251 : 152.10001 : 1"
+       inkscape:persp3d-origin="125.5 : 101.4 : 1"
+       id="perspective80" />
+    <clipPath
+       id="clipPath3090">
+      <path
+         id="use3086"
+         style="color:black;fill:#b3b3b3;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:1.88832211;stroke-linecap:round;stroke-linejoin:bevel;marker:none;marker-start:none;marker-mid:none;marker-end:none;stroke-miterlimit:4;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:block"
+         d="M 271.42689,-91.368868 L 122.97134,-91.368868 L -25.484278,-91.368868 L -25.484278,116.26055 C -26.402461,228.41959 70.600891,269.2269 122.97131,269.2269 C 174.42355,269.2269 272.34506,228.41959 271.42689,116.26055 L 271.42689,-91.368868 z " />
+    </clipPath>
+    <metadata
+       id="metadata2639">
+      <rdf:RDF>
+        <cc:Work
+           rdf:about="">
+          <dc:title></dc:title>
+          <dc:date>02-08-2007</dc:date>
+          <dc:creator>
+            <cc:Agent>
+              <dc:title>Lokal_Profil</dc:title>
+            </cc:Agent>
+          </dc:creator>
+          <cc:license
+             rdf:resource="http://creativecommons.org/licenses/by-sa/2.5/" />
+          <dc:rights>
+            <cc:Agent>
+              <dc:title>cc-by-sa-2.5</dc:title>
+            </cc:Agent>
+          </dc:rights>
+          <dc:format>image/svg+xml</dc:format>
+          <dc:type
+             rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        </cc:Work>
+        <cc:License
+           rdf:about="http://creativecommons.org/licenses/by-sa/2.5/">
+          <cc:permits
+             rdf:resource="http://web.resource.org/cc/Reproduction" />
+          <cc:permits
+             rdf:resource="http://web.resource.org/cc/Distribution" />
+          <cc:requires
+             rdf:resource="http://web.resource.org/cc/Notice" />
+          <cc:requires
+             rdf:resource="http://web.resource.org/cc/Attribution" />
+          <cc:permits
+             rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+          <cc:requires
+             rdf:resource="http://web.resource.org/cc/ShareAlike" />
+        </cc:License>
+      </rdf:RDF>
+    </metadata>
+    <inkscape:perspective
+       id="perspective41"
+       inkscape:persp3d-origin="125.5 : 101.4 : 1"
+       inkscape:vp_z="251 : 152.10001 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 152.10001 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <metadata
+     id="metadata1880">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Lycksele landskommunvapen</dc:title>
+        <dc:date>14-10-2007</dc:date>
+        <dc:creator>
+          <cc:Agent>
+            <dc:title>Lokal_Profil</dc:title>
+          </cc:Agent>
+        </dc:creator>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/2.5/" />
+        <dc:rights>
+          <cc:Agent>
+            <dc:title>cc-by-sa-2.5</dc:title>
+          </cc:Agent>
+        </dc:rights>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/2.5/">
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/Reproduction" />
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/Distribution" />
+        <cc:requires
+           rdf:resource="http://web.resource.org/cc/Notice" />
+        <cc:requires
+           rdf:resource="http://web.resource.org/cc/Attribution" />
+        <cc:permits
+           rdf:resource="http://web.resource.org/cc/DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://web.resource.org/cc/ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <path
+     sodipodi:nodetypes="cssssssccsssssccsssssssssssssccccccccccssssc"
+     id="use2644"
+     style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:1.92444158;stroke-miterlimit:4;stroke-opacity:1;stroke-dasharray:none"
+     d="m 129.93979,222.97952 c -4.30408,-2.00538 -3.39685,-4.21676 3.61529,-8.81221 3.50734,-2.29853 10.29014,-10.44049 15.07287,-18.09327 7.76518,-12.42481 9.32137,-13.89569 14.53904,-13.74193 12.71803,0.37468 13.14046,9.02058 1.11166,22.75174 -9.14546,10.43982 -16.1028,15.22889 -25.40746,17.48915 -3.01023,0.73126 -5.61257,1.41946 -5.78291,1.52932 -0.17052,0.10984 -1.58723,-0.39534 -3.14849,-1.1228 z m -42.589531,-8.1337 c 0.02547,-1.09604 2.32543,-3.46089 5.110931,-5.25527 13.14907,-8.47029 22.29976,-15.71414 29.2768,-23.17606 15.26222,-16.32278 14.62926,-15.97096 20.84602,-11.58779 3.00951,2.12184 5.43694,5.3561 5.39431,7.18724 -0.12202,5.24159 -21.2686,25.4537 -31.953,30.54087 -9.88184,4.70509 -28.766367,6.21386 -28.675061,2.29101 z m 122.421191,1.30661 c -10.54893,-3.32158 -21.30012,-14.56767 -24.88952,-26.03528 -2.33726,-7.46719 -2.44072,-9.80128 -0.54272,-12.24169 1.28986,-1.65838 2.04208,-3.05558 1.67159,-3.10479 -0.37045,-0.0492 -6.913,-0.47166 -14.53895,-0.93868 -12.34402,-0.75603 -14.71347,-1.57782 -21.59445,-7.4896 -11.96608,-10.28064 -18.07923,-27.63824 -14.78897,-41.9916 1.58797,-6.92742 -4.50042,-2.52689 -7.41893,5.36215 -3.20657,8.66778 -17.8143,22.50057 -48.071728,45.52172 -24.548522,18.67754 -54.097823,25.82853 -66.530468,16.10056 -6.7064457,-5.24755 -6.0618575,-8.44775 2.210251,-10.97289 17.782814,-5.42843 52.163305,-27.65431 90.208855,-58.31709 48.97389,-39.470451 65.87558,-46.634223 93.30071,-39.545635 5.7696,1.491254 16.62119,13.424851 19.31045,21.235915 4.9279,14.31318 1.12913,30.79625 -9.89201,42.92209 l -6.95376,7.65077 3.91188,6.84597 c 7.98531,13.97463 18.39467,18.61125 32.30774,14.39059 l 5.02415,-1.5241 -0.4785,20.56095 -0.47845,20.56098 -5.93623,1.74057 c -8.25433,2.42023 -16.57057,2.18496 -25.83094,-0.73091 z M 57.711845,208.60408 c -3.04332,-1.418 -3.843878,-7.03914 -0.990523,-6.95505 3.508507,0.10342 40.235111,-27.43386 53.427948,-40.05968 14.13446,-13.52698 17.54038,-15.23666 19.28795,-9.68176 2.60457,8.27896 0.59997,13.59236 -8.9764,23.79281 -22.336589,23.79232 -50.551006,38.58709 -62.748975,32.90368 z"
+     inkscape:connector-curvature="0" />
+</svg>

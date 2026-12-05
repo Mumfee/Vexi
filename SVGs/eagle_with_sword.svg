@@ -1,0 +1,642 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="560.1308"
+   height="688.50623"
+   id="svg2"
+   sodipodi:version="0.32"
+   inkscape:version="0.92.4 (5da689c313, 2019-01-14)"
+   sodipodi:docname="Eagle with sword.svg"
+   inkscape:output_extension="org.inkscape.output.svg.inkscape"
+   version="1.0">
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.40090725"
+     inkscape:cx="312.01516"
+     inkscape:cy="249.43818"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     inkscape:window-width="1920"
+     inkscape:window-height="1001"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     showgrid="false"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-maximized="1" />
+  <defs
+     id="defs4">
+    <inkscape:perspective
+       id="perspective159"
+       inkscape:persp3d-origin="367.65768 : 332.37716 : 1"
+       inkscape:vp_z="735.31537 : 498.56573 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 498.56573 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 308.53613 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="527.99805 : 308.53613 : 1"
+       inkscape:persp3d-origin="263.99902 : 205.69076 : 1"
+       id="perspective53" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 498.56573 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="735.31537 : 498.56573 : 1"
+       inkscape:persp3d-origin="367.65768 : 332.37716 : 1"
+       id="perspective4089" />
+    <inkscape:perspective
+       id="perspective4087"
+       inkscape:persp3d-origin="263.99902 : 205.69076 : 1"
+       inkscape:vp_z="527.99805 : 308.53613 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 308.53613 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <style
+       id="style1544"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1546">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1749"
+       type="text/css">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1747">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1873"
+       type="text/css">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1871">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1418"
+       type="text/css">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1416">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1855">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style2076"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1633">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style3635"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style5183">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1629"
+       type="text/css">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style2984">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1853"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style2987">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1850"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1848"
+       type="text/css">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1846">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style1365"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style1367">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style2054"
+       type="text/css">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style2183">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style2181">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       id="style2978"
+       type="text/css">
+   
+    .str4 {stroke:black;stroke-width:1.13778}
+    .str3 {stroke:black;stroke-width:1.13808}
+    .str2 {stroke:black;stroke-width:1.13818}
+    .str8 {stroke:black;stroke-width:1.13828}
+    .str6 {stroke:black;stroke-width:1.13848}
+    .str5 {stroke:black;stroke-width:1.13858}
+    .str7 {stroke:black;stroke-width:1.13878}
+    .str1 {stroke:black;stroke-width:1.13888}
+    .str0 {stroke:black;stroke-width:2.40736}
+    .fil0 {fill:#0000DC}
+    .fil2 {fill:red}
+    .fil1 {fill:#FFF000}
+    .fil4 {fill:#FFF020}
+    .fil3 {fill:#FFF02D}
+    .fil5 {fill:black;fill-rule:nonzero}
+   
+  </style>
+    <style
+       type="text/css"
+       id="style6">
+   
+    .fil8 {fill:none;fill-rule:nonzero}
+    .fil0 {fill:black;fill-rule:nonzero}
+    .fil7 {fill:white;fill-rule:nonzero}
+    .fil1 {fill:#000099;fill-rule:nonzero}
+    .fil6 {fill:#660000;fill-rule:nonzero}
+    .fil4 {fill:#8A8A01;fill-rule:nonzero}
+    .fil3 {fill:#939301;fill-rule:nonzero}
+    .fil5 {fill:red;fill-rule:nonzero}
+    .fil2 {fill:#FFCC00;fill-rule:nonzero}
+   
+  </style>
+    <inkscape:perspective
+       id="perspective39"
+       inkscape:persp3d-origin="337.5 : 235.41667 : 1"
+       inkscape:vp_z="675 : 353.125 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 353.125 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       sodipodi:type="inkscape:persp3d"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       id="perspective2452" />
+    <inkscape:perspective
+       id="perspective9"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3997"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective2548"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3441"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+    <inkscape:perspective
+       id="perspective3511"
+       inkscape:persp3d-origin="372.04724 : 350.78739 : 1"
+       inkscape:vp_z="744.09448 : 526.18109 : 1"
+       inkscape:vp_y="0 : 1000 : 0"
+       inkscape:vp_x="0 : 526.18109 : 1"
+       sodipodi:type="inkscape:persp3d" />
+  </defs>
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(-92.886377,-48.441238)"
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Ebene 1">
+    <path
+       inkscape:connector-curvature="0"
+       style="fill:#000000"
+       d="m 312.1177,732.99956 c 0,-2.3167 2.13731,-5.47746 4.74955,-7.02388 2.61226,-1.54629 3.42641,-4.8623 1.8092,-7.36864 -1.96607,-3.0471 -4.6238,-2.94453 -8.0209,0.30928 -7.33181,7.02278 -14.00463,5.98151 -10.92531,-1.70471 3.07924,-7.6861 -4.27957,-13.61968 -8.59545,-6.93082 -4.36096,6.75861 -12.35111,5.50709 -10.76699,-1.68655 0.75527,-3.42967 -4.45009,-11.4264 -11.56744,-17.77048 -11.24017,-10.01889 -14.48075,-10.86247 -24.66175,-6.41921 -16.56871,7.23096 -24.88317,-0.92943 -16.4058,-16.10174 6.49757,-11.62897 7.68277,-10.11341 -108.60559,-138.88042 -21.217847,-23.49478 -24.012257,-28.96284 -24.650817,-48.23669 -0.396,-11.9557 0.57539,-22.50474 2.15864,-23.44198 1.58324,-0.93736 12.763777,1.63289 24.845707,5.71162 19.84387,6.69922 28.08427,14.73509 85.26285,83.14873 34.81275,41.65308 62.1341,76.84574 60.71421,78.2058 -1.41995,1.36007 -4.0446,0.40112 -5.83261,-2.13095 -9.44575,-13.37674 -102.82779,-122.87355 -117.05908,-137.25985 -14.63277,-14.79193 -28.72857,-21.74994 -28.72857,-14.18104 0,4.74766 142.00785,167.4947 146.15058,167.4947 2.23507,0 7.2183,-3.02148 11.0738,-6.71446 9.24484,-8.85506 23.50202,-8.54456 28.8615,0.62856 5.92126,10.13463 14.11189,4.15203 24.59825,-17.96695 12.13104,-25.58805 11.4226,-55.12239 -1.90252,-79.31733 -12.28195,-22.3007 -24.26312,-26.52321 -42.60182,-15.01388 -13.56823,8.51553 -15.76774,4.49728 -4.22538,-7.71927 7.23936,-7.66208 7.15641,-8.18601 -1.29682,-8.18601 -11.00421,0 -29.80415,12.01912 -29.80415,19.05433 0,3.69847 1.55524,3.6281 5.60801,-0.25379 9.37368,-8.97848 12.99795,-6.07212 10.04766,8.05733 -3.47237,16.62994 1.03754,16.93935 18.14027,1.2447 10.48402,-9.62083 14.96224,-11.19834 21.28574,-7.49829 11.54991,6.75813 24.34934,32.97816 24.35776,49.89763 0.007,13.50503 -1.10965,14.54801 -15.57054,14.54801 -19.39655,0 -24.09348,-4.0619 -13.5579,-11.72483 7.03611,-5.11768 4.86825,-5.91443 -16.42931,-6.03809 -21.36995,-0.12391 -24.53502,-1.29726 -24.53502,-9.09495 0,-5.48782 -3.16511,-9.00774 -8.17834,-9.09494 -8.61562,-0.15001 -24.53502,-9.91938 -24.53502,-15.0567 0,-1.66166 3.92949,-1.00688 8.73218,1.45507 8.60605,4.41167 14.63451,2.39011 14.63451,-4.90731 0,-2.05168 -3.08053,-3.7303 -6.8456,-3.7303 -3.76507,0 -9.23156,-4.27032 -12.14776,-9.48948 -4.30748,-7.70939 -3.58493,-11.71446 3.85184,-21.34906 5.03473,-6.52275 10.75863,-16.85642 12.71975,-22.96378 5.62889,-17.52926 11.30957,-21.9169 37.99679,-29.34811 13.75308,-3.82958 26.22009,-8.84506 27.70444,-11.14554 4.60267,-7.13326 10.34544,-4.63131 13.51659,5.88894 1.83096,6.07432 18.0803,19.39215 40.94128,33.5549 30.6571,18.99274 39.19524,22.4579 44.65064,18.12123 4.80504,-3.81969 5.91364,-10.34305 3.85415,-22.67925 -3.99457,-23.92761 -14.41042,-37.45521 -35.79888,-46.49393 -21.80555,-9.21495 -25.19162,-17.23424 -18.03529,-42.71302 9.86677,-35.12912 10.69161,-36.26795 101.62353,-140.31609 45.57069,-52.14398 85.21091,-106.61122 113.84191,-156.423479 23.69566,-41.225752 36.64689,-48.720982 36.64689,-21.208572 0,24.213962 -14.1619,61.365491 -44.64087,117.108161 -16.80873,30.74134 -21.70039,42.60388 -13.96971,33.87722 12.61015,-14.23482 59.89149,-100.49285 64.40805,-117.503169 1.48251,-5.58356 6.28213,-10.0717 10.77076,-10.0717 7.06631,0 7.77171,3.43102 5.54392,26.963599 -1.84728,19.51398 -7.94099,37.06251 -22.05605,63.51621 -22.35461,41.89593 -12.74061,38.8421 12.19973,-3.87531 9.12373,-15.62684 18.32404,-28.41245 20.44524,-28.41245 6.54488,0 -8.50016,52.38811 -22.88207,79.67749 -7.49865,14.22836 -26.9708,42.71728 -43.27147,63.30875 -16.3007,20.59147 -32.52288,41.1588 -36.04928,45.70524 -4.22184,5.44294 -4.62127,8.26624 -1.16954,8.26624 2.88316,0 20.40125,-18.38234 38.92912,-40.84975 18.52776,-22.46742 34.48571,-38.55465 35.46198,-35.74952 2.40621,6.91473 -23.61332,59.40614 -39.06676,78.81243 -16.35944,20.54403 -7.24125,20.31024 11.65021,-0.2988 8.06197,-8.79505 16.74006,-15.32622 19.28458,-14.51386 8.11526,2.5911 -19.21373,48.06815 -42.85932,71.32072 -12.55571,12.34706 -22.8286,23.32209 -22.8286,24.38897 0,5.89785 11.55529,0.005 28.15009,-14.35507 10.35666,-8.96214 19.99662,-15.17768 21.42206,-13.81237 3.90018,3.73579 -6.82682,21.51896 -23.26121,38.56245 -14.93164,15.48489 -12.34467,16.90935 12.78774,7.04095 16.50388,-6.48031 -0.42826,14.86961 -20.49904,25.84758 -22.00945,12.03813 -24.10309,18.71735 -4.57962,14.60996 19.7998,-4.16544 17.9457,4.79413 -3.50501,16.93715 -16.13848,9.13581 -16.66265,10.0378 -6.62544,11.39945 10.46997,1.42043 10.57703,1.81997 2.71656,10.13951 -4.50065,4.76352 -16.20198,9.88913 -26.00295,11.3903 -17.90579,2.74257 -20.64082,10.5638 -3.69404,10.5638 13.45197,0 10.99805,7.76817 -4.94915,15.66709 -7.71101,3.81945 -14.02002,8.66444 -14.02002,10.76649 0,2.10217 9.29168,11.11504 20.64821,20.02852 l 20.64816,16.20625 h 49.06965 c 26.98824,0 52.39616,1.22275 56.46184,2.71709 11.26986,4.14239 8.82401,17.73633 -4.72071,26.23698 -10.51026,6.59617 -16.83532,6.99765 -47.80533,3.03368 -19.63088,-2.51256 -36.37554,-3.91409 -37.21043,-3.11441 -3.25296,3.11588 43.565,15.88978 58.23789,15.88978 17.56462,0 19.45301,4.15947 6.8485,15.08548 -13.14855,11.39761 -37.38663,10.08914 -65.39407,-3.53042 -13.74984,-6.68629 -25.9632,-11.23407 -27.14078,-10.10609 -3.08988,2.95953 23.04025,20.02998 42.71112,27.90243 19.46923,7.79184 18.01672,13.88286 -4.26535,17.88683 -16.21475,2.91368 -30.04387,-2.85282 -53.54144,-22.32582 -7.82051,-6.48104 -10.50949,-7.23766 -8.99356,-2.53085 1.18937,3.69298 10.8478,12.75756 21.46323,20.1434 22.61203,15.73294 23.58797,26.27186 2.61384,28.22769 -18.71478,1.7452 -43.53193,-18.15733 -57.7702,-46.32965 -11.77852,-23.30539 -19.86513,-25.19182 -27.94061,-6.51776 -5.5743,12.89013 -14.02,18.28332 -14.02,8.95263 0,-2.46195 -2.103,-4.47631 -4.67333,-4.47631 -2.57035,0 -4.67335,3.0216 -4.67335,6.71446 0,8.06563 -9.18334,9.12239 -9.72624,1.11908 -0.20876,-3.07746 -3.04964,0.1944 -6.31306,7.27084 l -5.9335,12.86622 -3.44968,-10.62807 -3.44967,-10.62807 -3.8412,11.19078 -3.8412,11.19078 -3.29779,-10.0717 c -4.08734,-12.48291 -11.55436,-13.20612 -11.55436,-1.11908 0,4.92402 -2.103,8.95262 -4.67334,8.95262 -2.57033,0 -4.67334,-4.0286 -4.67334,-8.95262 0,-4.97365 -3.11557,-8.95262 -7.00999,-8.95262 -4.9722,0 -7.0308,4.87987 -7.08161,16.78617 -0.0823,19.30385 -2.95466,24.62825 -17.14618,31.78322 -12.3907,6.24701 -15.49558,6.43409 -15.49558,0.93432 z m -14.02,-57.29494 c 0,-3.10075 -1.68241,-5.63771 -3.73868,-5.63771 -5.83877,0 -14.95467,10.11903 -14.95467,16.60031 0,4.73657 1.78811,4.78755 9.34667,0.26623 5.14067,-3.07514 9.34668,-8.12807 9.34668,-11.22883 z m -28.04003,-19.06664 c 14.27639,-12.27315 22.54881,-22.15984 18.60769,-22.23899 -7.13334,-0.1433 -52.30594,33.065 -55.21552,40.59109 -4.00476,10.35915 13.30326,1.68239 36.60783,-18.3521 z m 16.56436,8.63078 c 1.68568,-2.61256 1.81574,-5.9465 0.28891,-7.40901 -3.25568,-3.11845 -21.52661,11.76434 -21.52661,17.53474 0,4.69912 16.85846,-3.3387 21.2377,-10.12573 z m 59.10033,1.44092 c 14.85466,-15.25512 24.50173,-32.45326 18.20428,-32.45326 -2.52997,0 -10.25919,7.10693 -17.17611,15.7932 -11.76852,14.77875 -13.11544,15.32561 -20.97336,8.51406 -9.70186,-8.40991 -18.33281,-5.13183 -18.33281,6.9629 0,7.48145 6.47631,11.42164 21.32402,12.97379 2.73202,0.2855 10.36129,-5.02024 16.95398,-11.79069 z m -94.35803,-18.58515 c 0,-4.95183 -139.66661,-167.66301 -145.84399,-169.90763 -2.43207,-0.88383 -3.73445,3.51907 -2.89404,9.78425 0.91321,6.80813 28.66028,42.12396 68.96416,87.7759 59.83387,67.77348 79.77387,85.85727 79.77387,72.34748 z m 23.36668,-165.43157 c 0,-4.28618 2.52359,-10.21036 5.60801,-13.16465 3.96737,-3.80018 4.06505,-5.3716 0.33381,-5.3716 -12.3844,0 -24.83172,20.70111 -16.97333,28.22818 4.67975,4.48241 11.03151,-1.09798 11.03151,-9.69193 z m -67.10749,7.11852 c -15.67014,-15.00938 -15.92491,-22.21094 -0.65588,-18.54028 7.19875,1.73057 11.68336,0.90419 11.68336,-2.15291 0,-2.72879 -2.10303,-4.96158 -4.6734,-4.96158 -7.38498,0 -23.36672,-17.17057 -23.36672,-25.10498 0,-5.4444 2.84831,-6.51494 11.68336,-4.39094 18.37249,4.41668 13.34686,-2.45329 -17.71731,-24.21981 -21.43578,-15.01987 -31.98799,-26.37078 -41.48649,-44.62689 -7.00619,-13.46589 -11.89472,-25.2917 -10.8632,-26.27967 1.03139,-0.98785 13.95798,8.51894 28.72576,21.12625 24.21506,20.6727 34.33127,26.81311 34.33127,20.83868 0,-1.14615 -14.87437,-16.33103 -33.05414,-33.74442 -34.13553,-32.69632 -57.7574,-71.56427 -54.89983,-90.33358 1.32824,-8.72481 2.87088,-7.83965 13.66725,7.84135 14.67375,21.31285 55.2241,61.97418 58.58988,58.75024 1.32311,-1.26725 -11.25908,-17.92195 -27.96049,-37.0103 -40.31607,-46.07818 -55.966337,-76.30196 -58.390107,-112.76334 -2.07888,-31.27015 5.52563,-48.14352 11.352977,-25.19096 4.47972,17.64475 24.89742,61.80539 27.44681,59.36345 1.13188,-1.08408 -3.10137,-15.58575 -9.40716,-32.22581 -11.2831,-29.77411 -15.64149,-76.08632 -7.60792,-80.842039 2.12156,-1.25591 10.30683,13.428939 18.18964,32.632909 14.40203,35.08643 37.56082,74.66686 41.48735,70.90582 1.15859,-1.10968 -6.80496,-19.80631 -17.69645,-41.54808 -22.1396,-44.19467 -29.0148,-86.378151 -16.65226,-102.170131 5.99065,-7.65256 7.66902,-5.37269 19.77277,26.85787 31.74189,84.524771 72.36814,150.796871 127.97772,208.765251 29.23172,30.47157 33.36406,36.90091 33.36406,51.90894 0,9.4213 -3.40868,23.6743 -7.57477,31.67346 -4.16615,7.99917 -8.89789,24.7846 -10.515,37.30093 -2.6204,20.28158 -4.39747,23.12989 -16.33571,26.18296 -19.7797,5.05841 -49.69457,26.34931 -49.69457,35.36828 0,4.3163 -3.91088,12.47401 -8.69082,18.12818 l -8.69083,10.28012 z"
+       id="path2386" />
+  </g>
+</svg>

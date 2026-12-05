@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <g transform="rotate(40 100 100)">
+    <circle cx="100" cy="154" r="22" fill="none" stroke="#d4af37" stroke-width="11"/>
+    <circle cx="100" cy="154" r="27" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+    <circle cx="100" cy="154" r="16" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+    <rect x="94" y="24" width="12" height="110" rx="4" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <path d="M 106,32 H 134 V 44 H 118 V 52 H 130 V 64 H 106 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+</g>
+    <g transform="translate(200,0) scale(-1,1) rotate(40 100 100)">
+    <circle cx="100" cy="154" r="22" fill="none" stroke="#d4af37" stroke-width="11"/>
+    <circle cx="100" cy="154" r="27" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+    <circle cx="100" cy="154" r="16" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+    <rect x="94" y="24" width="12" height="110" rx="4" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+    <path d="M 106,32 H 134 V 44 H 118 V 52 H 130 V 64 H 106 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
+</g>
+    
+</svg>

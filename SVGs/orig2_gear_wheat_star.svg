@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="107.6,38.5 112.8,19.0 129.4,23.4 124.2,42.9" fill="#37474f"/>
+<polygon points="137.3,50.5 151.6,36.3 163.7,48.4 149.5,62.7" fill="#37474f"/>
+<polygon points="157.1,75.8 176.6,70.6 181.0,87.2 161.5,92.4" fill="#37474f"/>
+<polygon points="161.5,107.6 181.0,112.8 176.6,129.4 157.1,124.2" fill="#37474f"/>
+<polygon points="149.5,137.3 163.7,151.6 151.6,163.7 137.3,149.5" fill="#37474f"/>
+<polygon points="124.2,157.1 129.4,176.6 112.8,181.0 107.6,161.5" fill="#37474f"/>
+<path d="M 100,32 A 68,68 0 0,1 100,168 L 100,148 A 48,48 0 0,0 100,52 Z" fill="#37474f"/>
+<path d="M 96,166 C 42,158 26,100 46,52 C 56,32 76,22 96,24" fill="none" stroke="#8a5a00" stroke-width="4.5"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(76,158) rotate(-164)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(76,158) rotate(-120)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(56,142) rotate(-146)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(56,142) rotate(-102)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(42,118) rotate(-126)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(42,118) rotate(-82)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(38,90) rotate(-108)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(38,90) rotate(-64)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(44,62) rotate(-86)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(44,62) rotate(-42)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(60,38) rotate(-64)"/>
+<path d="M 0,0 C 8,-6 18,-5 24,0 C 18,5 8,6 0,0 Z" fill="#f0b922" stroke="#8a5a00" stroke-width="1.8" transform="translate(60,38) rotate(-20)"/>
+<polygon points="100.00,72.00 106.47,91.10 126.63,91.35 110.46,103.40 116.46,122.65 100.00,111.00 83.54,122.65 89.54,103.40 73.37,91.35 93.53,91.10" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Flame -->
+    <path d="M 164,56 C 176,74 176,94 164,102 C 152,94 152,74 164,56 Z" fill="#ef6c00"/>
+    <path d="M 164,74 C 170,84 170,94 164,98 C 158,94 158,84 164,74 Z" fill="#ffca28"/>
+    <!-- Handle -->
+    <path d="M 52,118 C 22,116 20,76 52,84" fill="none" stroke="#d4af37" stroke-width="10"/>
+    <path d="M 52,118 C 22,116 20,76 52,84" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+    <!-- Body -->
+    <path d="M 48,104 C 48,136 74,152 108,152 C 138,152 154,130 172,108 L 154,104 C 134,112 114,96 86,96 C 68,96 54,100 48,104 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="4"/>
+    <path d="M 72,168 L 86,152 H 122 L 136,168 Z" fill="#b38f1d" stroke="#1a1a1a" stroke-width="3.5"/>
+    
+</svg>

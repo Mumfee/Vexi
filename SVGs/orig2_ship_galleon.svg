@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <rect x="97" y="20" width="6" height="114" fill="#5d4037"/>
+    <rect x="64" y="44" width="5" height="88" fill="#5d4037"/>
+    <rect x="131" y="48" width="5" height="84" fill="#5d4037"/>
+    <!-- Sails -->
+    <path d="M 74,34 H 126 C 134,54 134,74 126,90 H 74 C 82,74 82,54 74,34 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+    <path d="M 44,58 H 84 C 90,74 90,90 84,106 H 44 C 50,90 50,74 44,58 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+    <path d="M 116,62 H 156 C 162,76 162,92 156,108 H 116 C 122,92 122,76 116,62 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+    <!-- Pennant -->
+    <polygon points="100,20 124,26 100,32" fill="#c62828"/>
+    <!-- Hull -->
+    <path d="M 28,116 L 52,126 H 148 L 172,110 L 154,158 H 48 Z" fill="#6d4c41" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+    <line x1="46" y1="142" x2="156" y2="142" stroke="#d4af37" stroke-width="4"/>
+    <path d="M 16,162 Q 30,156 44,162 T 72,162 T 100,162 T 128,162 T 156,162 T 184,162 L 184,172 Q 170,178 156,172 T 128,172 T 100,172 T 72,172 T 44,172 T 16,172 Z" fill="#1565c0"/>
+</svg>

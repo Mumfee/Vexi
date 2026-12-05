@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+    xmlns:dc="http://purl.org/dc/elements/1.1/"
+    xmlns:cc="http://creativecommons.org/ns#"
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns:svg="http://www.w3.org/2000/svg"
+    xmlns="http://www.w3.org/2000/svg"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+    inkscape:version="1.0 (4035a4fb49, 2020-05-01)"
+    sodipodi:docname="Coa_Illustration_Shield_Renaissance_3.svg"
+    id="svg2087"
+    version="1.1"
+    viewBox="0 0 426.19998 500.00002"
+    height="132.29167mm"
+    width="112.76541mm">
+   <defs
+       id="defs2081" />
+   <g
+       transform="translate(266.01571,-288.25534)"
+       id="layer1"
+       inkscape:groupmode="layer"
+       inkscape:label="Layer 1">
+      <path
+          id="path2079"
+          d="m -79.5547,764.37436 c -99.32953,-21.67933 -178.68407,-66.35035 -183.84825,-209.05558 41.99519,-23.02577 56.1413,-143.68865 12.96789,-206.31305 l 25.18181,-43.02223 c 83.79539,13.86151 112.17398,-34.37237 172.337537,-6.23673 60.1635624,-28.13564 88.542149,20.09824 172.337533,6.23673 l 25.18182,43.02223 c -43.17341,62.6244 -29.0273,183.28728 12.96789,206.31305 -5.16418,142.70523 -84.518728,187.37625 -183.848256,209.05558 -19.874424,4.33792 -19.554864,9.95358 -26.638987,19.56935 -7.084123,-9.61577 -6.764563,-15.23143 -26.638987,-19.56935 z"
+          style="fill:#e7e7e7;fill-opacity:1;stroke:#000000;stroke-width:5.11476;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+          sodipodi:nodetypes="ccccccccccc" />
+   </g>
+</svg>

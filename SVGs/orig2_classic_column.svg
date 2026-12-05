@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Capital with scrolls -->
+    <rect x="52" y="22" width="96" height="14" rx="3" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="58" cy="48" r="14" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="142" cy="48" r="14" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <circle cx="58" cy="48" r="5" fill="#1a1a1a"/>
+    <circle cx="142" cy="48" r="5" fill="#1a1a1a"/>
+    <!-- Fluted shaft -->
+    <rect x="74" y="48" width="52" height="114" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <line x1="88" y1="50" x2="88" y2="160" stroke="#757575" stroke-width="3"/>
+    <line x1="100" y1="50" x2="100" y2="160" stroke="#757575" stroke-width="3"/>
+    <line x1="112" y1="50" x2="112" y2="160" stroke="#757575" stroke-width="3"/>
+    <!-- Base -->
+    <rect x="60" y="162" width="80" height="10" fill="#e0e0e0" stroke="#1a1a1a" stroke-width="3.5"/>
+    <rect x="48" y="172" width="104" height="12" fill="#bdbdbd" stroke="#1a1a1a" stroke-width="3.5"/>
+    
+</svg>

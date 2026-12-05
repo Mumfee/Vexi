@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Crest plume -->
+    <path d="M 96,16 C 146,14 174,48 168,108 L 146,96 C 148,60 128,38 96,38 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Helmet dome & cheek guards -->
+    <path d="M 102,38 C 60,38 42,68 42,102 L 48,176 L 84,168 L 76,122 L 106,118 L 106,156 L 138,166 L 150,104 C 152,66 134,38 102,38 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Eye & T cutout -->
+    <path d="M 50,96 L 88,104 L 84,116 L 54,112 Z" fill="#1a1a1a"/>
+    
+</svg>

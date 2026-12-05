@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<g stroke="#1e88e5" stroke-width="9" stroke-linecap="round" transform="rotate(0 100 100)"><line x1="100" y1="100" x2="100" y2="18"/><line x1="100" y1="44" x2="80" y2="28"/><line x1="100" y1="44" x2="120" y2="28"/><line x1="100" y1="68" x2="82" y2="54"/><line x1="100" y1="68" x2="118" y2="54"/></g>
+<g stroke="#1e88e5" stroke-width="9" stroke-linecap="round" transform="rotate(60 100 100)"><line x1="100" y1="100" x2="100" y2="18"/><line x1="100" y1="44" x2="80" y2="28"/><line x1="100" y1="44" x2="120" y2="28"/><line x1="100" y1="68" x2="82" y2="54"/><line x1="100" y1="68" x2="118" y2="54"/></g>
+<g stroke="#1e88e5" stroke-width="9" stroke-linecap="round" transform="rotate(120 100 100)"><line x1="100" y1="100" x2="100" y2="18"/><line x1="100" y1="44" x2="80" y2="28"/><line x1="100" y1="44" x2="120" y2="28"/><line x1="100" y1="68" x2="82" y2="54"/><line x1="100" y1="68" x2="118" y2="54"/></g>
+<g stroke="#1e88e5" stroke-width="9" stroke-linecap="round" transform="rotate(180 100 100)"><line x1="100" y1="100" x2="100" y2="18"/><line x1="100" y1="44" x2="80" y2="28"/><line x1="100" y1="44" x2="120" y2="28"/><line x1="100" y1="68" x2="82" y2="54"/><line x1="100" y1="68" x2="118" y2="54"/></g>
+<g stroke="#1e88e5" stroke-width="9" stroke-linecap="round" transform="rotate(240 100 100)"><line x1="100" y1="100" x2="100" y2="18"/><line x1="100" y1="44" x2="80" y2="28"/><line x1="100" y1="44" x2="120" y2="28"/><line x1="100" y1="68" x2="82" y2="54"/><line x1="100" y1="68" x2="118" y2="54"/></g>
+<g stroke="#1e88e5" stroke-width="9" stroke-linecap="round" transform="rotate(300 100 100)"><line x1="100" y1="100" x2="100" y2="18"/><line x1="100" y1="44" x2="80" y2="28"/><line x1="100" y1="44" x2="120" y2="28"/><line x1="100" y1="68" x2="82" y2="54"/><line x1="100" y1="68" x2="118" y2="54"/></g>
+<circle cx="100" cy="100" r="12" fill="#1e88e5"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+
+    <!-- Bowstring -->
+    <polyline points="68,26 42,100 68,174" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+    <!-- Curved wooden bow -->
+    <path d="M 68,26 C 126,34 136,74 136,100 C 136,126 126,166 68,174" fill="none" stroke="#8d5524" stroke-width="11" stroke-linecap="round"/>
+    <path d="M 68,26 C 126,34 136,74 136,100 C 136,126 126,166 68,174" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Arrow -->
+    <line x1="42" y1="100" x2="170" y2="100" stroke="#1a1a1a" stroke-width="6"/>
+    <polygon points="186,100 156,86 164,100 156,114" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3"/>
+    <polygon points="42,100 22,86 38,86 54,100 38,114 22,114" fill="#c62828" stroke="#1a1a1a" stroke-width="2.5"/>
+    
+</svg>

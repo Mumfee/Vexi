@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+<polygon points="100.00,54.00 139.84,77.00 139.84,123.00 100.00,146.00 60.16,123.00 60.16,77.00" fill="none" stroke="#1565c0" stroke-width="9"/>
+<g stroke="#1565c0" stroke-width="8" stroke-linecap="round" transform="rotate(0 100 100)"><line x1="100" y1="54" x2="100" y2="16"/><line x1="100" y1="34" x2="82" y2="22"/><line x1="100" y1="34" x2="118" y2="22"/></g>
+<g stroke="#1565c0" stroke-width="8" stroke-linecap="round" transform="rotate(60 100 100)"><line x1="100" y1="54" x2="100" y2="16"/><line x1="100" y1="34" x2="82" y2="22"/><line x1="100" y1="34" x2="118" y2="22"/></g>
+<g stroke="#1565c0" stroke-width="8" stroke-linecap="round" transform="rotate(120 100 100)"><line x1="100" y1="54" x2="100" y2="16"/><line x1="100" y1="34" x2="82" y2="22"/><line x1="100" y1="34" x2="118" y2="22"/></g>
+<g stroke="#1565c0" stroke-width="8" stroke-linecap="round" transform="rotate(180 100 100)"><line x1="100" y1="54" x2="100" y2="16"/><line x1="100" y1="34" x2="82" y2="22"/><line x1="100" y1="34" x2="118" y2="22"/></g>
+<g stroke="#1565c0" stroke-width="8" stroke-linecap="round" transform="rotate(240 100 100)"><line x1="100" y1="54" x2="100" y2="16"/><line x1="100" y1="34" x2="82" y2="22"/><line x1="100" y1="34" x2="118" y2="22"/></g>
+<g stroke="#1565c0" stroke-width="8" stroke-linecap="round" transform="rotate(300 100 100)"><line x1="100" y1="54" x2="100" y2="16"/><line x1="100" y1="34" x2="82" y2="22"/><line x1="100" y1="34" x2="118" y2="22"/></g>
+<circle cx="100" cy="100" r="14" fill="#1565c0"/>
+</svg>
