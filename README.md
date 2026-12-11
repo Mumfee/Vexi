@@ -1,6 +1,9 @@
 # Vexi
 
-A fast, native **GTK4 & Libadwaita** desktop studio for designing, customizing, and exporting custom flags.
+A fast, native **GTK4 & Libadwaita** desktop studio — and installable **Web App / PWA** — for designing, customizing, and exporting custom flags.
+
+- **Try Vexi on the Web / Mobile (PWA):** https://mumfee.github.io/Vexi/ *(works offline on iOS, Android, and Desktop — tap "Add to Home Screen" on mobile to install)*
+- **Desktop Downloads (Linux Flatpak & Windows):** https://github.com/Mumfee/Vexi/releases
 
 ## Features
 

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#242424" media="(prefers-color-scheme: dark)" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Vexi" />
+  <meta name="description" content="Vexi — Fast, native-feeling studio for designing, customizing, and exporting custom flags with 1,410 Public Domain & CC0 emblems." />
+  <title>Vexi — Flag Design Studio</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- =====================================================================
+       VIEW 1: PROJECT HUB (StartupWindow 1:1)
+       ===================================================================== -->
+  <div id="hub-view" class="app-view active">
+    <header class="header-bar">
+      <div class="header-start">
+        <button id="hub-theme-btn" class="icon-btn flat" title="Toggle Light / Dark Theme" aria-label="Toggle Theme">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+      <div class="header-title">
+        <span class="window-title">Vexi</span>
+        <span class="window-subtitle">Project Hub</span>
+      </div>
+      <div class="header-end">
+        <button id="hub-header-new-btn" class="btn suggested-action">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+          <span>New Flag</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="hub-scroll">
+      <div class="hub-clamp">
+        <section class="hub-hero">
+          <img id="hub-logo" class="hub-logo" alt="Vexi logo" width="72" height="72" />
+          <h1 class="hero-title">Vexi</h1>
+          <p class="hero-subtitle">Design, customize, and export flags</p>
+          <div class="hero-actions">
+            <button id="hub-new-btn" class="btn pill suggested-action">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              <span>New Flag</span>
+            </button>
+            <button id="hub-random-btn" class="btn pill" title="Generate a random classic flag design">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+              <span>Random Flag</span>
+            </button>
+            <button id="hub-open-btn" class="btn pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+              <span>Open File...</span>
+            </button>
+          </div>
+        </section>
+
+        <section class="hub-saved-header">
+          <div class="hub-saved-titles">
+            <h2>Saved Flags</h2>
+            <span id="hub-count-label" class="dim-label">0 saved flags</span>
+          </div>
+          <div class="hub-saved-controls">
+            <div class="search-field">
+              <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+              <input id="hub-search-input" type="search" placeholder="Filter saved flags..." autocomplete="off" />
+            </div>
+            <button id="hub-refresh-btn" class="icon-btn flat" title="Refresh saved flags" aria-label="Refresh saved flags">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+            </button>
+          </div>
+        </section>
+
+        <section id="hub-grid" class="hub-grid"></section>
+
+        <section id="hub-empty" class="empty-state hidden">
+          <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+          <h3>No Saved Flags Yet</h3>
+          <p class="dim-label">Create a new flag or save your work to access it here with visual previews.</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- =====================================================================
+       VIEW 2: FLAG EDITOR (FlagMakerWindow 1:1)
+       ===================================================================== -->
+  <div id="editor-view" class="app-view">
+    <header class="header-bar editor-header">
+      <div class="header-start">
+        <button id="sidebar-toggle-btn" class="icon-btn active desktop-only" title="Toggle Controls Panel" aria-label="Toggle Controls Panel">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="15" y1="3" x2="15" y2="21"/></svg>
+        </button>
+        <button id="projects-btn" class="btn flat" title="Flag Projects Hub">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+          <span class="hide-sm">Projects</span>
+        </button>
+        <div class="linked-group">
+          <button id="undo-btn" class="icon-btn" title="Undo (Ctrl+Z)" aria-label="Undo" disabled>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>
+          </button>
+          <button id="redo-btn" class="icon-btn" title="Redo (Ctrl+Shift+Z)" aria-label="Redo" disabled>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 14 20 9 15 4"/><path d="M4 20v-7a4 4 0 0 1 4-4h12"/></svg>
+          </button>
+        </div>
+        <button id="random-btn" class="btn flat" title="Generate Random Flag">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+          <span class="hide-md">Random</span>
+        </button>
+      </div>
+
+      <button id="title-rename-btn" class="header-title title-clickable" title="Click to rename flag">
+        <div class="title-main-row">
+          <span id="editor-title" class="window-title">Untitled Flag</span>
+          <svg class="icon edit-pencil dim-label" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
+        </div>
+        <span class="window-subtitle">Vexi</span>
+      </button>
+
+      <div class="header-end">
+        <div class="popover-anchor">
+          <button id="export-menu-btn" class="btn flat" title="Export SVG, PNG, or Project">
+            <svg class="icon show-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span class="hide-xs">Export</span>
+            <svg class="icon chevron-sm hide-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div id="export-popover" class="popover hidden">
+            <button id="export-svg-btn" class="popover-item">Export SVG</button>
+            <button id="export-png-btn" class="popover-item">Export PNG...</button>
+            <button id="export-flag-btn" class="popover-item">Export Project (.flag)</button>
+          </div>
+        </div>
+
+        <div class="split-button popover-anchor">
+          <button id="save-btn" class="btn suggested-action split-main" title="Save Flag Project (Ctrl+S)">Save</button>
+          <button id="save-menu-btn" class="btn suggested-action split-drop" title="Save Options" aria-label="Save Options">
+            <svg class="icon chevron-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div id="save-popover" class="popover hidden">
+            <button id="pop-save-btn" class="popover-item">Save</button>
+            <button id="pop-save-as-btn" class="popover-item">Save As...</button>
+            <div class="popover-sep"></div>
+            <button id="pop-open-file-btn" class="popover-item">Open .flag File...</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div id="editor-body" class="editor-body">
+      <!-- Left / Center Pane: Canvas + Emblem Shelf (desktop) -->
+      <div class="workspace-column">
+        <div id="canvas-stage" class="canvas-stage">
+          <canvas id="flag-canvas"></canvas>
+          <div id="mobile-selection-bar" class="mobile-selection-bar hidden">
+            <button id="mob-sel-edit" class="btn pill-sm">Edit Selected</button>
+            <button id="mob-sel-center" class="btn pill-sm" title="Center object">Center</button>
+            <button id="mob-sel-dup" class="btn pill-sm" title="Duplicate">Duplicate</button>
+            <button id="mob-sel-del" class="btn pill-sm destructive" title="Delete">Delete</button>
+          </div>
+        </div>
+
+        <!-- Mobile Tab Switcher (only visible <= 860px) -->
+        <nav id="mobile-tabs" class="mobile-tabs" aria-label="Editor panels">
+          <button class="mobile-tab active" data-tab="emblems">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <span>Emblems</span>
+          </button>
+          <button class="mobile-tab" data-tab="objects">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            <span>Objects</span>
+          </button>
+          <button class="mobile-tab" data-tab="stripes">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+            <span>Stripes</span>
+          </button>
+          <button class="mobile-tab" data-tab="properties">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h4M7 13h2"/></svg>
+            <span>Flag</span>
+          </button>
+        </nav>
+
+        <!-- Emblem Library Shelf -->
+        <section id="emblem-shelf" class="emblem-shelf" data-mobile-panel="emblems">
+          <div class="shelf-toolbar">
+            <button id="shelf-collapse-btn" class="icon-btn flat desktop-only" title="Collapse / Expand Emblems" aria-label="Collapse Emblems">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <label class="fav-toggle" title="Show Favorite Emblems Only">
+              <svg class="icon star-accent" viewBox="0 0 24 24" fill="#f5c211" stroke="#c89a00" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <input id="emblem-fav-switch" type="checkbox" class="adw-switch" />
+            </label>
+            <div class="search-field shelf-search">
+              <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+              <input id="emblem-search-input" type="search" placeholder="Search emblems (e.g. crown, star, eagle)..." autocomplete="off" />
+            </div>
+            <span id="emblem-count-label" class="dim-label shelf-count">Loading...</span>
+            <button id="import-svg-btn" class="icon-btn flat" title="Import Custom SVG Emblem" aria-label="Import Custom SVG Emblem">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+          </div>
+          <div id="emblem-grid-scroll" class="emblem-grid-scroll">
+            <div id="emblem-grid" class="emblem-grid"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Right Sidebar: Inspector (PreferencesPage 1:1 on desktop, tabbed panels on mobile) -->
+      <aside id="inspector-sidebar" class="inspector-sidebar">
+        <div class="inspector-scroll">
+          <!-- Group 1: Flag Properties -->
+          <section class="pref-group" data-mobile-panel="properties">
+            <div class="pref-group-header">
+              <h3 class="pref-group-title">Flag Properties</h3>
+            </div>
+            <div class="boxed-list">
+              <div class="action-row">
+                <span class="row-title">Ratio Presets</span>
+                <div class="linked-group">
+                  <button class="btn preset-btn" data-rx="2" data-ry="1">2:1</button>
+                  <button class="btn preset-btn" data-rx="3" data-ry="2">3:2</button>
+                  <button class="btn preset-btn" data-rx="5" data-ry="3">5:3</button>
+                  <button class="btn preset-btn" data-rx="1" data-ry="1">1:1</button>
+                </div>
+              </div>
+              <label class="entry-row">
+                <span class="entry-label">Ratio X</span>
+                <input id="ratio-x-input" type="number" step="any" min="0.01" value="2" inputmode="decimal" />
+              </label>
+              <label class="entry-row">
+                <span class="entry-label">Ratio Y</span>
+                <input id="ratio-y-input" type="number" step="any" min="0.01" value="1" inputmode="decimal" />
+              </label>
+              <div class="action-row">
+                <span class="row-title">Base Color</span>
+                <label class="color-swatch-wrap" title="Base Flag Color">
+                  <input id="base-color-input" type="color" value="#ffffff" />
+                  <span id="base-color-swatch" class="color-swatch" style="background:#ffffff"></span>
+                </label>
+              </div>
+            </div>
+          </section>
+
+          <!-- Group 2: Stripes -->
+          <section class="pref-group" data-mobile-panel="stripes">
+            <div class="pref-group-header">
+              <h3 class="pref-group-title">Stripes</h3>
+              <button id="add-stripe-btn" class="icon-btn" title="Add Stripe" aria-label="Add Stripe">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </div>
+            <div class="boxed-list">
+              <div class="action-row stripes-colors-row">
+                <span class="row-title">Colors</span>
+                <div id="stripes-list" class="stripes-flow"></div>
+              </div>
+            </div>
+            <div class="linked-group orientation-group">
+              <button class="btn ori-btn active" data-ori="horizontal">Horiz</button>
+              <button class="btn ori-btn" data-ori="vertical">Vert</button>
+              <button class="btn ori-btn" data-ori="diagonalt">Diag \</button>
+              <button class="btn ori-btn" data-ori="diagonalb">Diag /</button>
+            </div>
+          </section>
+
+          <!-- Group 3: Objects -->
+          <section class="pref-group" data-mobile-panel="objects">
+            <div class="pref-group-header">
+              <h3 class="pref-group-title">Objects</h3>
+              <div class="pref-header-actions">
+                <button id="add-rect-btn" class="btn" title="Add Rectangle">+ Rect</button>
+                <button id="add-circle-btn" class="btn" title="Add Circle/Ellipse">+ Circle</button>
+              </div>
+            </div>
+            <div id="objects-list" class="boxed-list objects-list"></div>
+          </section>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Hidden file inputs -->
+  <input id="file-open-flag" type="file" accept=".flag,.json" class="hidden" />
+  <input id="file-import-svg" type="file" accept=".svg,image/svg+xml" class="hidden" />
+
+  <!-- =====================================================================
+       MODALS & TOAST OVERLAY
+       ===================================================================== -->
+  <div id="modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="modal-dialog" class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-title">Dialog</h3>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+      <div id="modal-footer" class="modal-footer"></div>
+    </div>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

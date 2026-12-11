@@ -9,6 +9,7 @@ flagmaker
 build-flatpak/
 flatpak-repo/
 releases/
+webapp/dist/
 
 # Local user data
 saved_flags/
