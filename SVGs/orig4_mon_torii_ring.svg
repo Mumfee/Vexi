@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="100" cy="100" r="82" fill="none" stroke="#c62828" stroke-width="12"/>
-    <path d="M 46,66 Q 100,78 154,66 L 150,78 Q 100,88 50,78 Z" fill="#c62828"/>
-    <rect x="56" y="92" width="88" height="10" fill="#c62828"/>
-    <rect x="68" y="76" width="12" height="74" fill="#c62828"/>
-    <rect x="120" y="76" width="12" height="74" fill="#c62828"/>
-
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 175.00 100.00 A 75.00 75.00 0 1 1 25.00 100.00 A 75.00 75.00 0 1 1 175.00 100.00 Z" fill="#C8102E" fill-rule="evenodd"/>
+<path d="M 42 58 Q 100 72 158 58 L 154 70 Q 100 82 46 70 Z" fill="#C8102E"/>
+<rect x="52.00" y="84.00" width="96.00" height="10.00" rx="1" fill="#C8102E"/>
+<rect x="94.00" y="72.00" width="12.00" height="16.00" fill="#C8102E"/>
+<path d="M 66 72 L 76 72 L 73 152 L 62 152 Z" fill="#C8102E"/>
+<path d="M 124 72 L 134 72 L 138 152 L 127 152 Z" fill="#C8102E"/>
+<rect x="58.00" y="148.00" width="19.00" height="8.00" rx="1" fill="#C8102E"/>
+<rect x="123.00" y="148.00" width="19.00" height="8.00" rx="1" fill="#C8102E"/>
 </svg>

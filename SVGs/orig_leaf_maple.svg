@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 100,16 L 86,44 L 74,38 L 80,74 L 54,54 L 50,66 L 26,62 L 36,84 L 24,92 L 56,118 L 48,132 L 94,126 L 94,184 L 106,184 L 106,126 L 152,132 L 144,118 L 176,92 L 164,84 L 174,62 L 150,66 L 146,54 L 120,74 L 126,38 L 114,44 Z" fill="#c62828"/>
-    
+<path d="M 100 18 L 109 42 L 122 36 L 116 64 L 136 52 L 138 66 L 166 64 L 154 84 L 168 94 L 140 112 L 146 126 L 112 122 L 104 128 L 105 178 L 95 178 L 96 128 L 88 122 L 54 126 L 60 112 L 32 94 L 46 84 L 34 64 L 62 66 L 64 52 L 84 64 L 78 36 L 91 42 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 18 L 109 42 L 122 36 L 116 64 L 136 52 L 138 66 L 166 64 L 154 84 L 168 94 L 140 112 L 146 126 L 112 122 L 104 128 L 105 178 L 100 178 Z" fill="#AB1117"/>
+<path d="M 100 18 L 109 42 L 122 36 L 116 64 L 136 52 L 138 66 L 166 64 L 154 84 L 168 94 L 140 112 L 146 126 L 112 122 L 104 128 L 105 178 L 95 178 L 96 128 L 88 122 L 54 126 L 60 112 L 32 94 L 46 84 L 34 64 L 62 66 L 64 52 L 84 64 L 78 36 L 91 42 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100.00" y1="30.00" x2="100.00" y2="130.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="100.00" y1="118.00" x2="52.00" y2="76.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="100.00" y1="118.00" x2="148.00" y2="76.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="100.00" y1="90.00" x2="82.00" y2="56.00" stroke="#161618" stroke-width="0.75" stroke-linecap="round"/>
+<line x1="100.00" y1="90.00" x2="118.00" y2="56.00" stroke="#161618" stroke-width="0.75" stroke-linecap="round"/>
+<line x1="100.00" y1="120.00" x2="62.00" y2="118.00" stroke="#161618" stroke-width="0.75" stroke-linecap="round"/>
+<line x1="100.00" y1="120.00" x2="138.00" y2="118.00" stroke="#161618" stroke-width="0.75" stroke-linecap="round"/>
 </svg>

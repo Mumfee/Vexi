@@ -1,6 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<defs><clipPath id="sp"><path d="M 38,20 H 162 V 118 A 62,62 0 0,1 38,118 Z"/></clipPath></defs>
-<g clip-path="url(#sp)"><rect x="16" y="10" width="168" height="184" fill="#ffffff"/><path d="M 84,50 H 116 V 84 H 150 V 116 H 116 V 150 H 84 V 116 H 50 V 84 H 84 Z" fill="#c62828"/></g>
-<path d="M 38,20 H 162 V 118 A 62,62 0 0,1 38,118 Z" fill="none" stroke="#d4af37" stroke-width="8"/>
-<path d="M 38,20 H 162 V 118 A 62,62 0 0,1 38,118 Z" fill="none" stroke="#1a1a1a" stroke-width="3.5"/>
+<defs><clipPath id="srim_142"><path d="M 36 22 L 164 22 L 164 114 A 64 68 0 0 1 36 114 Z"/></clipPath><clipPath id="sfld_143"><path d="M 36 22 L 164 22 L 164 114 A 64 68 0 0 1 36 114 Z" transform="translate(100,102) scale(0.905) translate(-100,-102)"/></clipPath></defs>
+<path d="M 36 22 L 164 22 L 164 114 A 64 68 0 0 1 36 114 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#srim_142)">
+<path d="M 100 8 L 195 8 L 195 196 L 100 196 Z" fill="#D2A00E"/>
+<path d="M 14 8 L 100 8 L 78 92 L 14 92 Z" fill="#FCDD68" opacity="0.55"/>
+</g>
+<path d="M 36 22 L 164 22 L 164 114 A 64 68 0 0 1 36 114 Z" fill="none" stroke="#161618" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#sfld_143)">
+<rect x="10.00" y="10.00" width="180.00" height="185.00" fill="#F2F4F7"/>
+<path d="M 86.0 14 H 114.0 V 80.0 H 186 V 108.0 H 114.0 V 192 H 86.0 V 108.0 H 14 V 80.0 H 86.0 Z" fill="#D41920" stroke="#161618" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 8 L 195 8 L 195 196 L 100 196 Z" fill="#000000" opacity="0.11"/>
+<path d="M 22 14 L 102 14 L 58 136 L 22 104 Z" fill="#FFFFFF" opacity="0.16"/>
+</g>
+<g transform="translate(100,102) scale(0.905) translate(-100,-102)">
+<path d="M 36 22 L 164 22 L 164 114 A 64 68 0 0 1 36 114 Z" fill="none" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="42.00" cy="28.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="100.00" cy="26.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="158.00" cy="28.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="41.00" cy="108.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="159.00" cy="108.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="64.00" cy="162.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="136.00" cy="162.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
+<circle cx="100.00" cy="176.00" r="2.00" fill="#FCDD68" stroke="#161618" stroke-width="0.75"/>
 </svg>

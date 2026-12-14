@@ -1,4 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<circle cx="100" cy="100" r="82" fill="none" stroke="#1565c0" stroke-width="12"/>
-<g transform="translate(100,100) scale(1.22) translate(-100,-100)"><path d="M 64,50 L 100,86 L 136,50 L 150,64 L 114,100 L 150,136 L 136,150 L 100,114 L 64,150 L 50,136 L 86,100 L 50,64 Z" fill="#1565c0"/></g>
+<circle cx="100.00" cy="100.00" r="84.00" fill="none" stroke="#161618" stroke-width="13.0"/>
+<circle cx="100.00" cy="100.00" r="84.00" fill="none" stroke="#F2C21A" stroke-width="9.4"/>
+<circle cx="100.00" cy="100.00" r="86.80" fill="none" stroke="#FCDD68" stroke-width="1.7"/>
+<circle cx="100.00" cy="100.00" r="81.20" fill="none" stroke="#D2A00E" stroke-width="1.7"/>
+<circle cx="184.00" cy="100.00" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="177.61" cy="132.15" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="159.40" cy="159.40" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="132.15" cy="177.61" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="100.00" cy="184.00" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="67.85" cy="177.61" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="40.60" cy="159.40" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="22.39" cy="132.15" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="16.00" cy="100.00" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="22.39" cy="67.85" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="40.60" cy="40.60" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="67.85" cy="22.39" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="100.00" cy="16.00" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="132.15" cy="22.39" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="159.40" cy="40.60" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="177.61" cy="67.85" r="1.90" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<g transform="translate(100,100) scale(0.640) translate(-100,-100)">
+<g transform="rotate(45 100 100)">
+<path d="M 74 16 H 126 V 74 H 184 V 126 H 126 V 184 H 74 V 126 H 16 V 74 H 74 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(0.00 100 100)"><path d="M 100 100 L 80 80 L 80 22 L 100 22 Z" fill="#D41920" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><path d="M 100 100 L 120 80 L 120 22 L 100 22 Z" fill="#AB1117" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(90.00 100 100)"><path d="M 100 100 L 80 80 L 80 22 L 100 22 Z" fill="#D41920" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><path d="M 100 100 L 120 80 L 120 22 L 100 22 Z" fill="#AB1117" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(180.00 100 100)"><path d="M 100 100 L 80 80 L 80 22 L 100 22 Z" fill="#D41920" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><path d="M 100 100 L 120 80 L 120 22 L 100 22 Z" fill="#AB1117" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(270.00 100 100)"><path d="M 100 100 L 80 80 L 80 22 L 100 22 Z" fill="#D41920" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/><path d="M 100 100 L 120 80 L 120 22 L 100 22 Z" fill="#AB1117" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/></g>
+</g>
+</g>
 </svg>

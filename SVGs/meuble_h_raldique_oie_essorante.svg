@@ -92,7 +92,7 @@
        xlink:href="#foot"
        id="foot2"
        transform="matrix(0.34249791,0.93951859,0.93951859,-0.34249791,-412.94633,603.08281)" />
-    <circle
+    <circle fill="#000000"
        id="eye"
        cx="68.898552"
        cy="721.61371"

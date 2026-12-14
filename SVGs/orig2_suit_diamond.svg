@@ -1,7 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <polygon points="100,16 164,100 100,184 36,100" fill="#c62828" stroke="#1a1a1a" stroke-width="4"/>
-    <polygon points="100,16 164,100 100,100" fill="#e53935"/>
-    <polygon points="100,184 36,100 100,100" fill="#8e0000"/>
-    
+<polygon points="100.00,16.00 34.00,100.00 100.00,100.00" fill="#EB464C" stroke="#161618" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,16.00 166.00,100.00 100.00,100.00" fill="#D41920" stroke="#161618" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,184.00 34.00,100.00 100.00,100.00" fill="#D41920" stroke="#161618" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,184.00 166.00,100.00 100.00,100.00" fill="#AB1117" stroke="#161618" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,54.00 66.00,100.00 100.00,146.00 134.00,100.00" fill="#D41920" stroke="#161618" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,54.00 66.00,100.00 100.00,100.00" fill="#EB464C"/>
+<polygon points="100.00,146.00 134.00,100.00 100.00,100.00" fill="#AB1117"/>
+<polygon points="100.00,54.00 66.00,100.00 100.00,146.00 134.00,100.00" fill="none" stroke="#161618" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,16.00 166.00,100.00 100.00,184.00 34.00,100.00" fill="none" stroke="#161618" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

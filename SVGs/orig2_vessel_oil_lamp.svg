@@ -1,13 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <!-- Flame -->
-    <path d="M 164,56 C 176,74 176,94 164,102 C 152,94 152,74 164,56 Z" fill="#ef6c00"/>
-    <path d="M 164,74 C 170,84 170,94 164,98 C 158,94 158,84 164,74 Z" fill="#ffca28"/>
-    <!-- Handle -->
-    <path d="M 52,118 C 22,116 20,76 52,84" fill="none" stroke="#d4af37" stroke-width="10"/>
-    <path d="M 52,118 C 22,116 20,76 52,84" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
-    <!-- Body -->
-    <path d="M 48,104 C 48,136 74,152 108,152 C 138,152 154,130 172,108 L 154,104 C 134,112 114,96 86,96 C 68,96 54,100 48,104 Z" fill="#d4af37" stroke="#1a1a1a" stroke-width="4"/>
-    <path d="M 72,168 L 86,152 H 122 L 136,168 Z" fill="#b38f1d" stroke="#1a1a1a" stroke-width="3.5"/>
-    
+<g transform="translate(166,64) scale(0.26) translate(-100,-100)">
+<path d="M 100 180 C 62 180 42 152 46 120 C 49 96 66 84 62 62 C 74 72 78 86 78 96 C 80 68 92 38 104 16 C 102 44 120 62 122 90 C 128 78 134 66 138 56 C 154 78 158 112 152 138 C 146 164 128 180 100 180 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 104 16 C 102 44 120 62 122 90 C 128 78 134 66 138 56 C 154 78 158 112 152 138 C 146 164 128 180 100 180 C 120 168 134 146 134 118 C 134 94 114 76 104 16 Z" fill="#AB1117"/>
+<path d="M 100 174 C 76 174 64 154 68 130 C 71 112 86 98 92 74 C 98 92 104 104 108 92 C 118 106 128 124 126 144 C 124 162 114 174 100 174 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 168 C 88 168 82 156 85 142 C 88 130 96 120 100 106 C 106 120 114 132 113 146 C 112 158 108 168 100 168 Z" fill="#FCDD68" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M 66 164 L 74 150 L 126 150 L 134 164 Z" fill="#D2A00E" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="62.00" y="162.00" width="76.00" height="7.00" rx="2.5" fill="#F2C21A" stroke="#161618" stroke-width="1.45" stroke-linejoin="round"/>
+<path d="M 88 150 L 92 138 L 108 138 L 112 150 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 58 118 C 30 116 20 92 32 78 C 42 66 60 76 58 92 C 52 84 42 84 40 92 C 38 100 46 108 60 108 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 104 C 52 132 76 144 108 142 C 138 140 156 116 178 96 L 166 90 C 150 96 138 100 124 98 C 106 94 74 94 52 104 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 56 120 C 70 140 102 146 132 138 C 148 132 162 114 176 97 C 154 114 134 128 106 130 C 80 132 64 126 56 120 Z" fill="#D2A00E"/>
+<path d="M 66 108 Q 100 104 138 106" fill="none" stroke="#FCDD68" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 104 C 52 132 76 144 108 142 C 138 140 156 116 178 96 L 166 90 C 150 96 138 100 124 98 C 106 94 74 94 52 104 Z" fill="none" stroke="#161618" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 74 108 Q 78 122 72 136" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 90 108 Q 94 122 88 136" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 106 108 Q 110 122 104 136" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 122 108 Q 126 122 120 136" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 74 98 C 78 78 118 78 122 98 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 96 82 L 100 66 L 104 82 Z" fill="#FCDD68" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="68.00" r="3.20" fill="#FCDD68" stroke="#161618" stroke-width="0.9"/>
 </svg>

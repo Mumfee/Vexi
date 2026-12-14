@@ -276,12 +276,12 @@
 	</g>
 	<g stroke-width="4.6795">
 		<ellipse transform="matrix(.99996 -.0091506 .0089002 .99996 0 0)" cx="188.89" cy="122.27" rx="25.975" ry="17.137" fill="#b52121" stroke="#000"/>
-		<ellipse transform="matrix(.99996 -.0091506 .0089002 .99996 0 0)" cx="185.8" cy="123.04" rx="7.6398" ry="3.8949" stroke="#000"/>
+		<ellipse fill="#000000" transform="matrix(.99996 -.0091506 .0089002 .99996 0 0)" cx="185.8" cy="123.04" rx="7.6398" ry="3.8949" stroke="#000"/>
 		<ellipse transform="matrix(.99036 .13853 -.13325 .99108 0 0)" cx="203.22" cy="89.522" rx="9.1711" ry="3.8934" fill="#fff" stroke="#fff"/>
 	</g>
 	<path d="m49.416 112.72c15.034-3.682 30.364 2.838 43.574 2.717 7.5053-0.07 31.255 10.13 32.988 15.278" fill="none" stroke="#369" stroke-width="4.7124"/>
 	<ellipse transform="matrix(.99996 -.0091506 .0089002 .99996 0 0)" cx="127.8" cy="113.37" rx="12.987" ry="6.6213" fill="#006" stroke="#006" stroke-width="4.6795"/>
-	<ellipse transform="matrix(.99996 -.0091506 .0089002 .99996 0 0)" cx="127.02" cy="113.76" rx="4.584" ry="2.3369" stroke="#000" stroke-width="3.3088"/>
+	<ellipse fill="#000000" transform="matrix(.99996 -.0091506 .0089002 .99996 0 0)" cx="127.02" cy="113.76" rx="4.584" ry="2.3369" stroke="#000" stroke-width="3.3088"/>
 	<g fill="none">
 		<path d="m304.62 108.08c5.9381 12.813 10.898 22.656 11.042 38.849 0.062 7.264-11.379 25.34-17.328 27.423" stroke="#333" stroke-width="6.6797"/>
 		<path d="m78.029 131.28c24.253 6.659 42.828 19.213 65.22 31.342" stroke="#f00" stroke-dasharray="1.98397, 1.98397" stroke-width="4.6748"/>

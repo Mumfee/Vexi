@@ -1,7 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 16,104 H 56 V 144 H 16 L 30,124 Z" fill="#b38f1d" stroke="#1a1a1a" stroke-width="3"/>
-    <path d="M 184,104 H 144 V 144 H 184 L 170,124 Z" fill="#b38f1d" stroke="#1a1a1a" stroke-width="3"/>
-    <path d="M 46,84 Q 100,64 154,84 V 126 Q 100,106 46,126 Z" fill="#f5e6b3" stroke="#1a1a1a" stroke-width="4"/>
-
+<path d="M 44 82 C 26 78 14 92 14 108 L 28 116 L 14 132 C 28 138 44 132 58 122 L 56 88 Z" fill="#F4ECD8" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 156 82 C 174 78 186 92 186 108 L 172 116 L 186 132 C 172 138 156 132 142 122 L 144 88 Z" fill="#F4ECD8" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 44 82 L 68 94 L 68 130 L 44 122 Z" fill="#D6CBB0" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 156 82 L 132 94 L 132 130 L 156 122 Z" fill="#D6CBB0" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 56 88 L 68 94 L 68 130 L 56 124 Z" fill="#733F18" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 144 88 L 132 94 L 132 130 L 144 124 Z" fill="#733F18" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 54 68 Q 100 48 146 68 L 146 114 Q 100 94 54 114 Z" fill="#FFFBF0" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 54 106 Q 100 86 146 106 L 146 114 Q 100 94 54 114 Z" fill="#D6CBB0"/>
+<path d="M 58 75 Q 100 56 142 75" fill="none" stroke="#F2C21A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 58 105 Q 100 86 142 105" fill="none" stroke="#F2C21A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 54 68 Q 100 48 146 68 L 146 114 Q 100 94 54 114 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,74.00 108.00,82.00 100.00,90.00 92.00,82.00" fill="#F2C21A" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

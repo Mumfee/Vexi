@@ -1,3 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<circle cx="100" cy="100" r="84" fill="none" stroke="#1a1a1a" stroke-width="12"/><circle cx="100" cy="100" r="14" fill="#1a1a1a"/><circle cx="100.0" cy="58.0" r="22" fill="#1a1a1a"/><circle cx="139.9" cy="87.0" r="22" fill="#1a1a1a"/><circle cx="124.7" cy="134.0" r="22" fill="#1a1a1a"/><circle cx="75.3" cy="134.0" r="22" fill="#1a1a1a"/><circle cx="60.1" cy="87.0" r="22" fill="#1a1a1a"/>
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 175.00 100.00 A 75.00 75.00 0 1 1 25.00 100.00 A 75.00 75.00 0 1 1 175.00 100.00 Z" fill="#C8102E" fill-rule="evenodd"/>
+<g transform="translate(100,100) scale(0.76) translate(-100,-100)">
+<polygon points="110.58,76.25 132.92,54.70 119.32,82.60" fill="#C8102E"/>
+<polygon points="125.86,102.72 153.26,117.30 122.52,113.00" fill="#C8102E"/>
+<polygon points="105.41,125.43 100.00,156.00 94.59,125.43" fill="#C8102E"/>
+<polygon points="77.48,113.00 46.74,117.30 74.14,102.72" fill="#C8102E"/>
+<polygon points="80.68,82.60 67.08,54.70 89.42,76.25" fill="#C8102E"/>
+<circle cx="100.00" cy="48.00" r="30.00" fill="#C8102E" stroke="#FFFFFF" stroke-width="2.6"/>
+<circle cx="149.45" cy="83.93" r="30.00" fill="#C8102E" stroke="#FFFFFF" stroke-width="2.6"/>
+<circle cx="130.56" cy="142.07" r="30.00" fill="#C8102E" stroke="#FFFFFF" stroke-width="2.6"/>
+<circle cx="69.44" cy="142.07" r="30.00" fill="#C8102E" stroke="#FFFFFF" stroke-width="2.6"/>
+<circle cx="50.55" cy="83.93" r="30.00" fill="#C8102E" stroke="#FFFFFF" stroke-width="2.6"/>
+<circle cx="100.00" cy="100.00" r="21.00" fill="#FFFFFF"/>
+<circle cx="100.00" cy="100.00" r="16.00" fill="#C8102E"/>
+<line x1="100.00" y1="84.00" x2="100.00" y2="66.00" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="100.00" cy="66.00" r="3.00" fill="#FFFFFF"/>
+<line x1="115.22" y1="95.06" x2="132.34" y2="89.49" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="132.34" cy="89.49" r="3.00" fill="#FFFFFF"/>
+<line x1="109.40" y1="112.94" x2="119.98" y2="127.51" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="119.98" cy="127.51" r="3.00" fill="#FFFFFF"/>
+<line x1="90.60" y1="112.94" x2="80.02" y2="127.51" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="80.02" cy="127.51" r="3.00" fill="#FFFFFF"/>
+<line x1="84.78" y1="95.06" x2="67.66" y2="89.49" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="67.66" cy="89.49" r="3.00" fill="#FFFFFF"/>
+<circle cx="100.00" cy="100.00" r="6.50" fill="#FFFFFF"/>
+<circle cx="100.00" cy="100.00" r="3.50" fill="#C8102E"/>
+</g>
 </svg>

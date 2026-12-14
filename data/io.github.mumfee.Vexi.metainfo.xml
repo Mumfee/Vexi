@@ -46,6 +46,16 @@
   </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.1.0" date="2026-12-14">
+      <description>
+        <p>Major emblem artwork and color-editing update:</p>
+        <ul>
+          <li>Redesigned all 719 original CC0 emblems in a refined, detailed heraldic style with crisp linework and dimensional tincture shading</li>
+          <li>Fixed color palette extraction for SVGs using CSS rgb() colors with spaces (such as arvore_frutada.svg)</li>
+          <li>Added explicit black fills to 77 multi-color emblems so every visible color can be recolored cleanly</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.0.0" date="2026-12-04">
       <description>
         <p>Initial public release of Vexi featuring 1,410 verified Public Domain and CC0 emblems, random flag generation, 50-step undo/redo, custom SVG emblem importing, and crisp SVG and PNG export.</p>

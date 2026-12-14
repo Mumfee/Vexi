@@ -5,7 +5,7 @@
     <path d="m0,88h176v-88h-88v176H0"/>
   </pattern>
   <g transform="translate(344 344)">
-    <circle r="320"/>
+    <circle fill="#000000" r="320"/>
     <circle r="244" fill="url(#p)" stroke="#fff" stroke-width="7"/>
   </g>
 </svg>

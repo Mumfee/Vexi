@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <rect x="95" y="106" width="10" height="76" fill="#2e7d32"/>
-    <path d="M 96,164 C 66,154 50,126 54,102 C 74,116 86,138 96,154 Z" fill="#2e7d32"/>
-    <path d="M 104,164 C 134,154 150,126 146,102 C 126,116 114,138 104,154 Z" fill="#2e7d32"/>
-    <path d="M 100,118 C 62,118 54,76 62,36 L 84,56 L 100,24 L 116,56 L 138,36 C 146,76 138,118 100,118 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5"/>
-    
+<path d="M 96 108 L 104 108 L 104 184 L 96 184 Z" fill="#0B7E32" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 96 182 C 66 164 46 132 46 92 C 62 114 78 144 96 170 Z" fill="#0B7E32" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M 94 174 C 74 150 60 126 52 104" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(200,0) scale(-1,1)">
+<path d="M 96 182 C 66 164 46 132 46 92 C 62 114 78 144 96 170 Z" fill="#0B7E32" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M 94 174 C 74 150 60 126 52 104" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M 100 106 C 84 82 84 44 100 22 C 116 44 116 82 100 106 Z" fill="#EB464C" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 112 C 74 108 62 78 68 44 C 76 34 86 44 92 60 C 98 76 100 94 100 112 Z" fill="#D41920" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 74 54 C 74 74 82 92 94 104" fill="none" stroke="#161618" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 112 C 126 108 138 78 132 44 C 124 34 114 44 108 60 C 102 76 100 94 100 112 Z" fill="#AB1117" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 126 54 C 126 74 118 92 106 104" fill="none" stroke="#161618" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

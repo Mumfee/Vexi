@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <!-- 5-tongue heraldic flame -->
-    <path d="M 100,14 C 110,32 108,52 104,68 C 116,52 126,38 134,32 C 134,52 124,68 114,78 C 128,68 142,60 152,58 C 146,74 134,86 116,90 H 84 C 66,86 54,74 48,58 C 58,60 72,68 86,78 C 76,68 66,52 66,32 C 74,38 84,52 96,68 C 92,52 90,32 100,14 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="3"/>
-    <rect x="86" y="84" width="28" height="12" rx="3" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
-    <circle cx="100" cy="138" r="44" fill="#1a1a1a"/>
-    <path d="M 76,120 A 28,28 0 0,1 102,106" fill="none" stroke="#607d8b" stroke-width="6" stroke-linecap="round"/>
-    
+<path d="M 100 94 C 72 86 58 64 66 40 C 74 52 80 60 84 58 C 80 38 92 22 100 12 C 108 22 120 38 116 58 C 120 60 126 52 134 40 C 142 64 128 86 100 94 Z" fill="#D41920" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 92 C 82 86 76 68 84 52 C 88 58 92 60 94 54 C 94 40 97 30 100 24 C 103 30 106 40 106 54 C 108 60 112 58 116 52 C 124 68 118 86 100 92 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 90 C 91 84 90 72 95 62 C 98 56 100 48 100 44 C 100 48 102 56 105 62 C 110 72 109 84 100 90 Z" fill="#FCDD68" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 86 84 L 114 84 L 111 98 L 89 98 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="88.00" y1="91.00" x2="112.00" y2="91.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<circle cx="100.00" cy="140.00" r="44.00" fill="#252629" stroke="#161618" stroke-width="1.75"/>
+<path d="M 116 99 A 44 44 0 0 1 76 177 A 38 38 0 0 0 116 99 Z" fill="#141517"/>
+<path d="M 70 126 C 72 112 82 104 94 104 C 84 110 78 120 77 132 Z" fill="#43464C"/>
+<circle cx="80.00" cy="120.00" r="4.50" fill="#F2F4F7"/>
+<circle cx="100.00" cy="140.00" r="44.00" fill="none" stroke="#161618" stroke-width="1.75"/>
 </svg>

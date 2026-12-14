@@ -1,7 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 74,24 C 54,48 60,82 94,96 L 60,174 L 74,180 L 104,106 C 126,90 132,54 114,24 L 104,32 C 118,54 114,76 100,86 C 86,76 82,54 96,32 Z" fill="#1a1a1a"/>
-    <path d="M 126,24 C 146,48 140,82 106,96 L 140,174 L 126,180 L 96,106" fill="#1a1a1a"/>
-    <circle cx="100" cy="96" r="8" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
-    
+<path d="M 100 72 C 88 54 78 36 86 20 C 90 16 96 18 95 24 C 92 34 96 48 104 66 L 106 76 C 118 110 132 146 144 178 C 142 183 136 183 134 178 C 122 146 108 112 96 78 Z" fill="#9BA7B4" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(200,0) scale(-1,1)">
+<path d="M 100 72 C 88 54 78 36 86 20 C 90 16 96 18 95 24 C 92 34 96 48 104 66 L 106 76 C 118 110 132 146 144 178 C 142 183 136 183 134 178 C 122 146 108 112 96 78 Z" fill="#C2CBD4" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M 96 82 C 84 114 72 146 62 174" fill="none" stroke="#E2E8EE" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="72.00" r="9.50" fill="#C2CBD4" stroke="#161618" stroke-width="1.5"/>
+<circle cx="100.00" cy="72.00" r="4.20" fill="#E2E8EE" stroke="#161618" stroke-width="1.0"/>
 </svg>

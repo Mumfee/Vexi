@@ -1,4 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<path d="M 74,56 L 66,24 L 86,40 L 100,18 L 114,40 L 134,24 L 126,56 Z" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3"/><rect x="74" y="52" width="52" height="10" fill="#d4af37" stroke="#1a1a1a" stroke-width="2.5"/>
-<g transform="translate(100,122) scale(1.06) translate(-100,-100)" stroke="#1a1a1a" stroke-width="2.5"><circle cx="100" cy="54" r="9" fill="none" stroke="#1565c0" stroke-width="6"/><rect x="76" y="68" width="48" height="8" rx="3" fill="#1565c0"/><rect x="95" y="64" width="10" height="78" fill="#1565c0"/><path d="M 60,112 C 60,140 78,152 100,152 C 122,152 140,140 140,112 L 128,112 C 128,132 116,140 100,140 C 84,140 72,132 72,112 Z" fill="#1565c0"/><polygon points="66,100 54,118 76,116" fill="#1565c0"/><polygon points="134,100 146,118 124,116" fill="#1565c0"/></g>
+<g transform="translate(100,132) scale(0.660) translate(-100,-100)">
+<circle cx="100.00" cy="32.00" r="13.00" fill="none" stroke="#161618" stroke-width="6.2"/>
+<circle cx="100.00" cy="32.00" r="13.00" fill="none" stroke="#134AA8" stroke-width="3.4"/>
+<path d="M 95 44 L 100 44 L 100 166 L 92 162 Z" fill="#134AA8" stroke="#161618" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 44 L 105 44 L 108 162 L 100 166 Z" fill="#0D3782" stroke="#161618" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 58 56 L 142 56 L 140 69 L 60 69 Z" fill="#134AA8" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 63 L 140 63 L 140 69 L 60 69 Z" fill="#0D3782"/>
+<line x1="74.00" y1="56.00" x2="74.00" y2="69.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="86.00" y1="56.00" x2="86.00" y2="69.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="56.00" x2="114.00" y2="69.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="126.00" y1="56.00" x2="126.00" y2="69.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<circle cx="57.00" cy="62.50" r="4.50" fill="#346AC4" stroke="#161618" stroke-width="1.2"/>
+<circle cx="143.00" cy="62.50" r="4.50" fill="#0D3782" stroke="#161618" stroke-width="1.2"/>
+<rect x="93.00" y="53.00" width="14.00" height="19.00" rx="2" fill="#346AC4" stroke="#161618" stroke-width="1.3" stroke-linejoin="round"/>
+<path d="M 100 178 C 68 178 44 156 38 124 L 30 128 L 40 100 L 58 122 L 49 122 C 55 148 74 162 100 162 C 126 162 145 148 151 122 L 142 122 L 160 100 L 170 128 L 162 124 C 156 156 132 178 100 178 Z" fill="#134AA8" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 178 C 132 178 156 156 162 124 L 170 128 L 160 100 L 154 114 C 150 148 128 166 100 166 Z" fill="#0D3782"/>
+<path d="M 42 106 L 45 123 M 158 106 L 155 123" fill="none" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 54 144 C 66 160 82 169 100 170 C 118 169 134 160 146 144" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 93 175 L 100 185 L 107 175 Z" fill="#0D3782" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,37) scale(0.420) translate(-100,-100)">
+<path d="M 42 130 C 36 96 58 70 100 72 C 142 70 164 96 158 130 Z" fill="#D41920" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 72 C 138 71 161 95 156 130 L 122 130 C 126 98 118 78 100 72 Z" fill="#AB1117"/>
+<path d="M 74 79 C 72 98 73 114 75 128" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 126 79 C 128 98 127 114 125 128" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 56 124 C 52 74 78 58 100 62 C 122 58 148 74 144 124" fill="none" stroke="#D2A00E" stroke-width="6.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 56 124 C 52 74 78 58 100 62 C 122 58 148 74 144 124" fill="none" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 36 128 C 22 72 62 48 100 58 L 100 67 C 68 58 36 78 48 128 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 164 128 C 178 72 138 48 100 58 L 100 67 C 132 58 164 78 152 128 Z" fill="#D2A00E" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 95 128 L 95 60 Q 100 56 105 60 L 105 128 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="38.00" cy="108.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="40.00" cy="92.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="48.00" cy="77.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="61.00" cy="65.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="78.00" cy="59.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="162.00" cy="108.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="160.00" cy="92.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="152.00" cy="77.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="139.00" cy="65.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="122.00" cy="59.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="100.00" cy="112.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="100.00" cy="97.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="100.00" cy="82.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="100.00" cy="69.00" r="3.20" fill="#FFFFFF" stroke="#161618" stroke-width="0.9"/>
+<circle cx="100.00" cy="50.00" r="9.50" fill="#F2C21A" stroke="#161618" stroke-width="1.4"/>
+<path d="M 91 50 Q 100 54 109 50" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100.00" y1="41.00" x2="100.00" y2="59.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<path d="M 98 41 L 95 25 L 105 25 L 102 41 M 100 32 L 90 29 L 90 36 L 100 33 L 110 36 L 110 29 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 36 130 C 34 118 39 110 44 105 C 49 110 54 118 52 130 Z" fill="#FCDD68" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="44.00" cy="119.00" r="2.30" fill="#134AA8" stroke="#161618" stroke-width="0.8"/>
+<path d="M 64 130 C 62 118 67 110 72 105 C 77 110 82 118 80 130 Z" fill="#FCDD68" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="119.00" r="2.30" fill="#134AA8" stroke="#161618" stroke-width="0.8"/>
+<path d="M 92 130 C 90 118 95 110 100 105 C 105 110 110 118 108 130 Z" fill="#FCDD68" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="119.00" r="2.30" fill="#D41920" stroke="#161618" stroke-width="0.8"/>
+<path d="M 120 130 C 118 118 123 110 128 105 C 133 110 138 118 136 130 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="128.00" cy="119.00" r="2.30" fill="#134AA8" stroke="#161618" stroke-width="0.8"/>
+<path d="M 148 130 C 146 118 151 110 156 105 C 161 110 166 118 164 130 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="156.00" cy="119.00" r="2.30" fill="#134AA8" stroke="#161618" stroke-width="0.8"/>
+<path d="M 36 128 Q 100 122 164 128 L 160 156 Q 100 163 40 156 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 125 Q 134 125 164 128 L 160 156 Q 132 160 100 159 Z" fill="#D2A00E"/>
+<path d="M 37 134 Q 100 128 163 134" fill="none" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 39 150 Q 100 156 161 150" fill="none" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="46.50" y="137.50" width="11.00" height="9.00" rx="1.5" fill="#134AA8" stroke="#161618" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="49.00" y="140.00" width="6.00" height="4.00" rx="0.5" fill="#346AC4" stroke="#161618" stroke-width="0.6" stroke-linejoin="round"/>
+<ellipse cx="76.00" cy="142.00" rx="5.20" ry="4.40" fill="#D41920" stroke="#161618" stroke-width="1.0"/>
+<circle cx="74.80" cy="141.00" r="1.30" fill="#EB464C"/>
+<rect x="94.50" y="137.50" width="11.00" height="9.00" rx="1.5" fill="#0B7E32" stroke="#161618" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="97.00" y="140.00" width="6.00" height="4.00" rx="0.5" fill="#279E4E" stroke="#161618" stroke-width="0.6" stroke-linejoin="round"/>
+<ellipse cx="124.00" cy="142.00" rx="5.20" ry="4.40" fill="#D41920" stroke="#161618" stroke-width="1.0"/>
+<circle cx="122.80" cy="141.00" r="1.30" fill="#EB464C"/>
+<rect x="142.50" y="137.50" width="11.00" height="9.00" rx="1.5" fill="#134AA8" stroke="#161618" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="145.00" y="140.00" width="6.00" height="4.00" rx="0.5" fill="#346AC4" stroke="#161618" stroke-width="0.6" stroke-linejoin="round"/>
+<path d="M 42 156 Q 100 164 158 156 L 155 162 Q 100 170 45 162 Z" fill="#D41920" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
 </svg>

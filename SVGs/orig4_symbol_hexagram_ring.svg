@@ -1,7 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="100" cy="100" r="82" fill="none" stroke="#1565c0" stroke-width="10"/>
-    <polygon points="100.00,26.00 164.09,137.00 35.91,137.00" fill="none" stroke="#1565c0" stroke-width="9"/>
-    <polygon points="100.00,174.00 35.91,63.00 164.09,63.00" fill="none" stroke="#1565c0" stroke-width="9"/>
-
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 175.00 100.00 A 75.00 75.00 0 1 1 25.00 100.00 A 75.00 75.00 0 1 1 175.00 100.00 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+<circle cx="100.00" cy="100.00" r="80.50" fill="none" stroke="#FCDD68" stroke-width="1.5"/>
+<path d="M 100.00 174.00 L 35.91 63.00 L 164.09 63.00 Z M 148.04 72.26 L 51.96 72.26 L 100.00 155.47 Z" fill="#D2A00E" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+<path d="M 100.00 26.00 L 164.09 137.00 L 35.91 137.00 Z M 51.96 127.74 L 148.04 127.74 L 100.00 44.52 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+<polygon points="100.00,164.74 43.94,67.63 156.06,67.63" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,35.26 156.06,132.37 43.94,132.37" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="85.90,149.58 71.80,125.16 80.03,120.41 94.13,144.83" fill="#D2A00E"/>
+<line x1="85.90" y1="149.58" x2="71.80" y2="125.16" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="94.13" y1="144.83" x2="80.03" y2="120.41" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="90.01" y1="147.20" x2="75.92" y2="122.78" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<polygon points="64.11,63.00 92.31,63.00 92.31,72.50 64.11,72.50" fill="#D2A00E"/>
+<line x1="64.11" y1="63.00" x2="92.31" y2="63.00" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="64.11" y1="72.50" x2="92.31" y2="72.50" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="64.11" y1="67.75" x2="92.31" y2="67.75" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<polygon points="149.99,87.42 135.89,111.84 127.66,107.09 141.76,82.67" fill="#D2A00E"/>
+<line x1="149.99" y1="87.42" x2="135.89" y2="111.84" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="141.76" y1="82.67" x2="127.66" y2="107.09" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="145.87" y1="85.04" x2="131.77" y2="109.46" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
 </svg>

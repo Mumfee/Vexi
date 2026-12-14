@@ -2,11 +2,11 @@
 <svg  xmlns="http://www.w3.org/2000/svg" width="750" height="750"
 xmlns:xlink="http://www.w3.org/1999/xlink" stroke="#000">
 <path fill="none" stroke-width="90" d="m512,371a140,140 0 1,0 0,2z"/>
-<g id='c'><g id='b'><path id="a"
+<g id='c'><g id='b'><path fill="#000000" id="a"
 d="M546,336q30,10 60,0a72,72 0 1,1 0,72q-30-10-60,0"/>
 <use xlink:href="#a" transform="rotate(36 372,372)"/></g>
 <use xlink:href="#b" transform="rotate(72 372,372)"/></g>
 <use xlink:href="#c" transform="rotate(144 372,372)"/>
 <use xlink:href="#c" transform="rotate(216 372,372)"/>
-<path stroke-width="64" d="m471,372H270m99-99v198"/>
+<path fill="#000000" stroke-width="64" d="m471,372H270m99-99v198"/>
 </svg>

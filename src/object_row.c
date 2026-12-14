@@ -345,7 +345,7 @@ gchar* tag_svg_colors(const gchar *svg_bytes, gsize svg_len, double cluster_thre
 
     GList *clusters = NULL;
 
-    GRegex *re = g_regex_new("\\b(?:fill|stroke|stop-color|flood-color)\\b\\s*=\\s*[\"']([^\"']+)[\"']|\\b(?:fill|stroke|stop-color|flood-color)\\b\\s*:\\s*([^;\"'\\s}]+)", G_REGEX_CASELESS, 0, NULL);
+    GRegex *re = g_regex_new("\\b(?:fill|stroke|stop-color|flood-color)\\b\\s*=\\s*[\"']([^\"']+)[\"']|\\b(?:fill|stroke|stop-color|flood-color)\\b\\s*:\\s*([^;\"'}\\r\\n]+)", G_REGEX_CASELESS, 0, NULL);
     GMatchInfo *match = NULL;
 
     if (re && g_regex_match_full(re, svg_bytes, svg_len, 0, 0, &match, NULL)) {
@@ -431,7 +431,7 @@ gchar* tag_svg_colors(const gchar *svg_bytes, gsize svg_len, double cluster_thre
         }
 
         // Tag styles (negative lookbehind ensures we never match already tagged /*cg...*/)
-        GRegex *tag_style_re = g_regex_new("(?<![a-zA-Z0-9_/-])(fill|stroke|stop-color|flood-color)\\s*:\\s*([^;\"'\\s}]+)", G_REGEX_CASELESS, 0, NULL);
+        GRegex *tag_style_re = g_regex_new("(?<![a-zA-Z0-9_/-])(fill|stroke|stop-color|flood-color)\\s*:\\s*([^;\"'}\\r\\n]+)", G_REGEX_CASELESS, 0, NULL);
         if (tag_style_re) {
             char *tagged2 = g_regex_replace_eval(tag_style_re, content, -1, 0, 0, tag_style_cb, clusters, NULL);
             if (tagged2) {
@@ -502,7 +502,7 @@ void on_svg_color_set(SquareColorButton *btn, gpointer user_data) {
     g_free(repl_attr);
 
     // 3. Replace all tagged style properties for this specific group:
-    char *pat_style = g_strdup_printf("/\\*cg%d\\*/([a-zA-Z0-9_-]+):\\s*[^;\"'\\s}]+", meta->group_id);
+    char *pat_style = g_strdup_printf("/\\*cg%d\\*/([a-zA-Z0-9_-]+):\\s*[^;\"'}\\r\\n]+", meta->group_id);
     char *repl_style = g_strdup_printf("/*cg%d*/\\1:%s", meta->group_id, new_hex);
     GRegex *re_style = g_regex_new(pat_style, G_REGEX_CASELESS, 0, NULL);
     if (re_style) {
@@ -580,7 +580,7 @@ static void populate_svg_color_buttons(ObjectRow *row) {
     if (match) g_match_info_free(match);
     if (re_attr) g_regex_unref(re_attr);
 
-    GRegex *re_style = g_regex_new("/\\*cg(\\d+)\\*/[a-zA-Z0-9_-]+:\\s*([^;\"'\\s}]+)", 0, 0, NULL);
+    GRegex *re_style = g_regex_new("/\\*cg(\\d+)\\*/[a-zA-Z0-9_-]+:\\s*([^;\"'}\\r\\n]+)", 0, 0, NULL);
     match = NULL;
     if (re_style && g_regex_match_full(re_style, obj->svg_bytes, obj->svg_len, 0, 0, &match, NULL)) {
         while (g_match_info_matches(match)) {

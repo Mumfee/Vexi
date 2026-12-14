@@ -10,7 +10,7 @@
 		<path d="m31.64 236.52c2.2667-5.482 12.058-8.465 12.058-8.465" fill="none" stroke-width="2.7779"/>
 		<path d="m20 187.34c9.7819 10.165 20.321 10.168 20.321 10.168" fill="none" stroke-width="2.7779"/>
 		<ellipse transform="matrix(.73043 -.68298 .68325 .73018 0 0)" cx="-66.459" cy="173.7" rx="13.112" ry="13.113" fill="#fff" fill-rule="evenodd" stroke-linecap="round" stroke-width="2.7779"/>
-		<ellipse transform="matrix(.73043 -.68298 .68325 .73018 0 0)" cx="-66.556" cy="173.7" rx="8.0821" ry="8.0821" fill-rule="evenodd" stroke-linecap="round" stroke-width="2.7779"/>
+		<ellipse fill="#000000" transform="matrix(.73043 -.68298 .68325 .73018 0 0)" cx="-66.556" cy="173.7" rx="8.0821" ry="8.0821" fill-rule="evenodd" stroke-linecap="round" stroke-width="2.7779"/>
 	</g>
 	<g fill="none" stroke="#000" stroke-width="2.7779">
 		<path d="m114.99 272.19c54.72-89.746-25.26-157.07-25.26-157.07"/>

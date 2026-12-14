@@ -1,6 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <polygon points="100.00,18.00 171.01,141.00 28.99,141.00" fill="none" stroke="#1a4a8a" stroke-width="14" stroke-linejoin="miter"/>
-    <polygon points="100.00,182.00 28.99,59.00 171.01,59.00" fill="none" stroke="#1a4a8a" stroke-width="14" stroke-linejoin="miter"/>
-    
+<path d="M 100.00 184.00 L 27.25 58.00 L 172.75 58.00 Z M 154.17 68.72 L 45.83 68.72 L 100.00 162.55 Z" fill="#D2A00E" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+<path d="M 100.00 16.00 L 172.75 142.00 L 27.25 142.00 Z M 45.83 131.28 L 154.17 131.28 L 100.00 37.45 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" fill-rule="evenodd"/>
+<polygon points="100.00,173.28 36.54,63.36 163.46,63.36" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,26.72 163.46,136.64 36.54,136.64" fill="none" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="84.00,156.28 67.99,128.56 77.52,123.06 93.52,150.78" fill="#D2A00E"/>
+<line x1="84.00" y1="156.28" x2="67.99" y2="128.56" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="93.52" y1="150.78" x2="77.52" y2="123.06" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="88.76" y1="153.53" x2="72.75" y2="125.81" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<polygon points="59.26,58.00 91.27,58.00 91.27,69.00 59.26,69.00" fill="#D2A00E"/>
+<line x1="59.26" y1="58.00" x2="91.27" y2="58.00" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="59.26" y1="69.00" x2="91.27" y2="69.00" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="59.26" y1="63.50" x2="91.27" y2="63.50" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<polygon points="156.74,85.72 140.74,113.44 131.21,107.94 147.22,80.22" fill="#D2A00E"/>
+<line x1="156.74" y1="85.72" x2="140.74" y2="113.44" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="147.22" y1="80.22" x2="131.21" y2="107.94" stroke="#161618" stroke-width="1.75" stroke-linecap="round"/>
+<line x1="151.98" y1="82.97" x2="135.97" y2="110.69" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
 </svg>

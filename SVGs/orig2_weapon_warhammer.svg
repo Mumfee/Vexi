@@ -1,9 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <rect x="94" y="20" width="12" height="164" rx="4" fill="#6d4c41" stroke="#1a1a1a" stroke-width="3.5"/>
-    <polygon points="100,12 108,30 92,30" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3"/>
-    <rect x="44" y="42" width="50" height="34" rx="3" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
-    <path d="M 106,46 L 164,58 L 106,72 Z" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="3.5"/>
-    <rect x="90" y="38" width="20" height="42" rx="3" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
-    
+<path d="M 95 48 L 105 48 L 105 182 L 95 182 Z" fill="#965624" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 48 L 105 48 L 105 182 L 100 182 Z" fill="#733F18"/>
+<rect x="97.50" y="76.00" width="5.00" height="42.00" fill="#C2CBD4" stroke="#161618" stroke-width="1.0" stroke-linejoin="round"/>
+<circle cx="100.00" cy="86.00" r="1.60" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="100.00" cy="102.00" r="1.60" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<rect x="93.50" y="136.00" width="13.00" height="34.00" rx="2" fill="#D41920" stroke="#161618" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="94.00" y1="145.00" x2="106.00" y2="148.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="94.00" y1="155.00" x2="106.00" y2="158.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<rect x="93.00" y="174.00" width="14.00" height="8.00" rx="2" fill="#F2C21A" stroke="#161618" stroke-width="1.25" stroke-linejoin="round"/>
+<path d="M 100 14 L 94 48 L 100 48 Z" fill="#E2E8EE" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 14 L 106 48 L 100 48 Z" fill="#9BA7B4" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 91 50 L 66 50 L 58 44 L 54 48 L 58 55 L 54 62 L 58 69 L 54 76 L 58 80 L 66 74 L 91 74 Z" fill="#C2CBD4" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 91 62 L 58 62 L 54 76 L 58 80 L 66 74 L 91 74 Z" fill="#9BA7B4"/>
+<line x1="66.00" y1="50.00" x2="66.00" y2="74.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<path d="M 109 50 C 128 50 144 58 156 76 C 142 70 126 68 109 74 Z" fill="#9BA7B4" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 109 50 C 128 50 144 58 156 76 C 142 64 126 58 109 60 Z" fill="#E2E8EE"/>
+<rect x="90.00" y="46.00" width="20.00" height="32.00" rx="2" fill="#C2CBD4" stroke="#161618" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="100.00,52.00 107.00,62.00 100.00,72.00 93.00,62.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

@@ -1,8 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="100" cy="100" r="82" fill="none" stroke="#1a1a1a" stroke-width="16"/>
-    <rect x="34" y="54" width="132" height="18" fill="#1a1a1a"/>
-    <rect x="26" y="91" width="148" height="18" fill="#1a1a1a"/>
-    <rect x="34" y="128" width="132" height="18" fill="#1a1a1a"/>
-
+<defs><clipPath id="clip_mon_three_bars"><circle cx="100" cy="100" r="75"/></clipPath></defs>
+<g clip-path="url(#clip_mon_three_bars)">
+<rect x="20.00" y="48.00" width="160.00" height="21.00" fill="#181818"/>
+<rect x="20.00" y="89.50" width="160.00" height="21.00" fill="#181818"/>
+<rect x="20.00" y="131.00" width="160.00" height="21.00" fill="#181818"/>
+</g>
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 173.00 100.00 A 73.00 73.00 0 1 1 27.00 100.00 A 73.00 73.00 0 1 1 173.00 100.00 Z" fill="#181818" fill-rule="evenodd"/>
 </svg>

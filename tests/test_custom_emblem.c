@@ -35,6 +35,23 @@ int main(void) {
     assert(has_diff_groups);
     g_free(unmerged);
 
+    // 1b. Test CSS rgb(...) with spaces (e.g. arvore_frutada.svg leaves & apples)
+    const char *rgb_svg =
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\">"
+        "<path style=\"fill:#782121;stroke:black;\" d=\"M0 0h10v10z\"/>"
+        "<path style=\"fill: rgb(34, 178, 76); stroke: black;\" d=\"M20 0h10v10z\"/>"
+        "<path style=\"fill: rgb(237, 28, 36); stroke: black;\" d=\"M40 0h10v10z\"/>"
+        "</svg>";
+    gchar *rgb_tagged = tag_svg_colors(rgb_svg, strlen(rgb_svg), 85.0);
+    assert(rgb_tagged != NULL);
+    assert(strstr(rgb_tagged, "/*cg0*/") != NULL);
+    assert(strstr(rgb_tagged, "/*cg1*/") != NULL);
+    assert(strstr(rgb_tagged, "/*cg2*/") != NULL);
+    assert(strstr(rgb_tagged, "/*cg3*/") != NULL);
+    assert(strstr(rgb_tagged, "fill:rgb(34, 178, 76)") != NULL);
+    assert(strstr(rgb_tagged, "fill:rgb(237, 28, 36)") != NULL);
+    g_free(rgb_tagged);
+
     // 2. Test JSON tag serialization & parsing
     cJSON *root = cJSON_CreateObject();
     cJSON *stem_obj = cJSON_CreateObject();

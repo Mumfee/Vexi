@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 134,34 A 74,74 0 1,0 134,166 A 58,58 0 1,1 134,34 Z" fill="#d4af37"/>
-    
+<defs><clipPath id="clip_cres_102_100_76_32_0"><path d="M 153.86 44.44 A 76.00 76.00 0 1 0 153.86 155.56 A 59.00 59.00 0 1 1 153.86 44.44 Z"/></clipPath></defs>
+<path d="M 153.86 44.44 A 76.00 76.00 0 1 0 153.86 155.56 A 59.00 59.00 0 1 1 153.86 44.44 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<g clip-path="url(#clip_cres_102_100_76_32_0)">
+<path d="M 151.4 164.6 A 76.0 76.0 0 0 1 29.8 113.7 A 66.9 66.9 0 0 0 151.4 164.6 Z" fill="#D2A00E"/>
+<path d="M 42.7 93.9 A 62.3 62.3 0 0 1 123.3 39.2" fill="none" stroke="#FCDD68" stroke-width="3.0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M 153.86 44.44 A 76.00 76.00 0 1 0 153.86 155.56 A 59.00 59.00 0 1 1 153.86 44.44 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

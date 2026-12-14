@@ -30,7 +30,7 @@
 		</g>
 	</g>
 	<ellipse cx="70.601" cy="125.55" rx="14.862" ry="14.621" fill="#e20909" stroke="#000" stroke-linejoin="round" stroke-width="3.4621"/>
-	<ellipse cx="70.601" cy="125.55" rx="7.843" ry="8.0141" stroke="#000" stroke-linejoin="round" stroke-width="3.4621"/>
+	<ellipse fill="#000000" cx="70.601" cy="125.55" rx="7.843" ry="8.0141" stroke="#000" stroke-linejoin="round" stroke-width="3.4621"/>
 	<g fill="none" stroke="#000" stroke-width="1.7311">
 		<path d="m182.09 145.07c-3.027-4.435 33.638-15.74 33.806-14.572"/>
 		<path d="m191.85 146.57c6.063-7.316 29.802-11.098 50.709-15.446"/>
@@ -71,7 +71,7 @@
 		</g>
 	</g>
 	<ellipse cx="70.601" cy="125.55" rx="14.862" ry="14.621" fill="#e20909" stroke="#000" stroke-linejoin="round" stroke-width="3.4621"/>
-	<ellipse cx="70.601" cy="125.55" rx="7.843" ry="8.0141" stroke="#000" stroke-linejoin="round" stroke-width="3.4621"/>
+	<ellipse fill="#000000" cx="70.601" cy="125.55" rx="7.843" ry="8.0141" stroke="#000" stroke-linejoin="round" stroke-width="3.4621"/>
 	<g fill="none" stroke="#000" stroke-width="1.7311">
 		<path d="m182.09 145.07c-3.027-4.435 33.638-15.74 33.806-14.572"/>
 		<path d="m191.85 146.57c6.063-7.316 29.802-11.098 50.709-15.446"/>

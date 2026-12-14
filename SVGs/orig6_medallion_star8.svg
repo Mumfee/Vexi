@@ -1,5 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<circle cx="100" cy="100" r="82" fill="#c62828" stroke="#f5c42f" stroke-width="10"/>
-<circle cx="100" cy="100" r="87" fill="none" stroke="#1a1a1a" stroke-width="3"/>
-<polygon points="100.00,50.00 108.42,79.67 135.36,64.64 120.33,91.58 150.00,100.00 120.33,108.42 135.36,135.36 108.42,120.33 100.00,150.00 91.58,120.33 64.64,135.36 79.67,108.42 50.00,100.00 79.67,91.58 64.64,64.64 91.58,79.67" fill="#f5c42f"/>
+<circle cx="100.00" cy="100.00" r="88.00" fill="#F2C21A" stroke="#161618" stroke-width="1.75"/>
+<circle cx="100.00" cy="100.00" r="81.00" fill="#D2A00E" stroke="#161618" stroke-width="0.95"/>
+<circle cx="100.00" cy="100.00" r="74.00" fill="#134AA8" stroke="#161618" stroke-width="1.4"/>
+<path d="M 100 26 A 74 74 0 0 1 100 174 Z" fill="#0D3782" opacity="0.32"/>
+<circle cx="100.00" cy="100.00" r="69.00" fill="none" stroke="#FCDD68" stroke-width="0.95" stroke-dasharray="3 3"/>
+<circle cx="181.00" cy="100.00" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="178.24" cy="120.96" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="170.15" cy="140.50" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="157.28" cy="157.28" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="140.50" cy="170.15" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="120.96" cy="178.24" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="100.00" cy="181.00" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="79.04" cy="178.24" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="59.50" cy="170.15" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="42.72" cy="157.28" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="29.85" cy="140.50" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="21.76" cy="120.96" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="19.00" cy="100.00" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="21.76" cy="79.04" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="29.85" cy="59.50" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="42.72" cy="42.72" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="59.50" cy="29.85" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="79.04" cy="21.76" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="100.00" cy="19.00" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="120.96" cy="21.76" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="140.50" cy="29.85" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="157.28" cy="42.72" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="170.15" cy="59.50" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<circle cx="178.24" cy="79.04" r="2.10" fill="#FCDD68" stroke="#161618" stroke-width="0.7"/>
+<g transform="translate(100,100) scale(0.600) translate(-100,-100)">
+<polygon points="100.00,100.00 87.75,70.44 100.00,24.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 100.00,24.00 112.25,70.44" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 112.25,70.44 153.74,46.26" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 153.74,46.26 129.56,87.75" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 129.56,87.75 176.00,100.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 176.00,100.00 129.56,112.25" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 129.56,112.25 153.74,153.74" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 153.74,153.74 112.25,129.56" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 112.25,129.56 100.00,176.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 100.00,176.00 87.75,129.56" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 87.75,129.56 46.26,153.74" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 46.26,153.74 70.44,112.25" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 70.44,112.25 24.00,100.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 24.00,100.00 70.44,87.75" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 70.44,87.75 46.26,46.26" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 46.26,46.26 87.75,70.44" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,24.00 112.25,70.44 153.74,46.26 129.56,87.75 176.00,100.00 129.56,112.25 153.74,153.74 112.25,129.56 100.00,176.00 87.75,129.56 46.26,153.74 70.44,112.25 24.00,100.00 70.44,87.75 46.26,46.26 87.75,70.44" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="100.00" r="4.48" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
+</g>
 </svg>

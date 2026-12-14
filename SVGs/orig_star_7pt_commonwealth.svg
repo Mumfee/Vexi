@@ -1,3 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<polygon points="100.00,14.00 116.49,65.76 167.24,46.38 137.05,91.54 183.84,119.14 129.71,123.69 137.31,177.48 100.00,138.00 62.69,177.48 70.29,123.69 16.16,119.14 62.95,91.54 32.76,46.38 83.51,65.76" fill="#d4af37"/>
+<polygon points="100.00,102.00 85.25,71.37 100.00,18.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 100.00,18.00 114.75,71.37" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 114.75,71.37 165.67,49.63" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 165.67,49.63 133.15,94.43" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 133.15,94.43 181.89,120.69" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 181.89,120.69 126.58,123.20" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 126.58,123.20 136.45,177.68" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 136.45,177.68 100.00,136.00" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 100.00,136.00 63.55,177.68" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 63.55,177.68 73.42,123.20" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 73.42,123.20 18.11,120.69" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 18.11,120.69 66.85,94.43" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 66.85,94.43 34.33,49.63" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 34.33,49.63 85.25,71.37" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,18.00 114.75,71.37 165.67,49.63 133.15,94.43 181.89,120.69 126.58,123.20 136.45,177.68 100.00,136.00 63.55,177.68 73.42,123.20 18.11,120.69 66.85,94.43 34.33,49.63 85.25,71.37" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="102.00" r="4.76" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
 </svg>

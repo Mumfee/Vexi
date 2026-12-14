@@ -1,8 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<path d="M 100,100 L 76,58 L 100,16 L 124,58 Z" fill="#1a1a1a" transform="rotate(0 100 100)"/>
-<path d="M 100,100 L 76,58 L 100,16 L 124,58 Z" fill="#1a1a1a" transform="rotate(72 100 100)"/>
-<path d="M 100,100 L 76,58 L 100,16 L 124,58 Z" fill="#1a1a1a" transform="rotate(144 100 100)"/>
-<path d="M 100,100 L 76,58 L 100,16 L 124,58 Z" fill="#1a1a1a" transform="rotate(216 100 100)"/>
-<path d="M 100,100 L 76,58 L 100,16 L 124,58 Z" fill="#1a1a1a" transform="rotate(288 100 100)"/>
-<polygon points="112.93,82.20 109.51,96.91 120.92,106.80 105.88,108.09 100.00,122.00 94.12,108.09 79.08,106.80 90.49,96.91 87.07,82.20 100.00,90.00" fill="#ffffff"/>
+<g transform="rotate(0.00 100 100)"><path d="M 100 84 C 89 72 80 56 83 38 C 86 24 94 18 100 14 C 106 18 114 24 117 38 C 120 56 111 72 100 84 Z" fill="#181818"/><path d="M 100 81 L 100 28 M 100 58 L 91 44 M 100 58 L 109 44" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(72.00 100 100)"><path d="M 100 84 C 89 72 80 56 83 38 C 86 24 94 18 100 14 C 106 18 114 24 117 38 C 120 56 111 72 100 84 Z" fill="#181818"/><path d="M 100 81 L 100 28 M 100 58 L 91 44 M 100 58 L 109 44" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(144.00 100 100)"><path d="M 100 84 C 89 72 80 56 83 38 C 86 24 94 18 100 14 C 106 18 114 24 117 38 C 120 56 111 72 100 84 Z" fill="#181818"/><path d="M 100 81 L 100 28 M 100 58 L 91 44 M 100 58 L 109 44" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(216.00 100 100)"><path d="M 100 84 C 89 72 80 56 83 38 C 86 24 94 18 100 14 C 106 18 114 24 117 38 C 120 56 111 72 100 84 Z" fill="#181818"/><path d="M 100 81 L 100 28 M 100 58 L 91 44 M 100 58 L 109 44" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<g transform="rotate(288.00 100 100)"><path d="M 100 84 C 89 72 80 56 83 38 C 86 24 94 18 100 14 C 106 18 114 24 117 38 C 120 56 111 72 100 84 Z" fill="#181818"/><path d="M 100 81 L 100 28 M 100 58 L 91 44 M 100 58 L 109 44" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></g>
+<circle cx="100.00" cy="100.00" r="18.00" fill="#FFFFFF"/>
+<circle cx="100.00" cy="100.00" r="14.00" fill="#181818"/>
+<polygon points="100.00,88.50 102.47,96.60 110.94,96.45 103.99,101.30 106.76,109.30 100.00,104.20 93.24,109.30 96.01,101.30 89.06,96.45 97.53,96.60" fill="#FFFFFF"/>
+<circle cx="100.00" cy="100.00" r="3.20" fill="#181818"/>
 </svg>

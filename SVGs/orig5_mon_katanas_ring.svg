@@ -1,13 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="100" cy="100" r="82" fill="none" stroke="#1a1a1a" stroke-width="12"/>
-    <g transform="rotate(38 100 104)" fill="#1a1a1a">
-      <path d="M 102,130 C 108,100 110,64 104,34 L 96,42 C 100,70 98,100 94,130 Z"/>
-      <rect x="86" y="128" width="24" height="6"/><rect x="94" y="134" width="8" height="28"/>
-    </g>
-    <g transform="translate(200,0) scale(-1,1) rotate(38 100 104)" fill="#1a1a1a">
-      <path d="M 102,130 C 108,100 110,64 104,34 L 96,42 C 100,70 98,100 94,130 Z"/>
-      <rect x="86" y="128" width="24" height="6"/><rect x="94" y="134" width="8" height="28"/>
-    </g>
-
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 175.00 100.00 A 75.00 75.00 0 1 1 25.00 100.00 A 75.00 75.00 0 1 1 175.00 100.00 Z" fill="#181818" fill-rule="evenodd"/>
+<g transform="rotate(-42 100 100) scale(0.92) translate(8.7,8.7)">
+<path d="M 96 28 C 102 68 102 118 96 168" fill="none" stroke="#FFFFFF" stroke-width="11.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 96 26 C 102 34 105 46 105 126 L 97 126 C 97 68 95 44 96 26 Z" fill="#181818"/>
+<path d="M 100 38 C 101 66 101 98 101 124" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="101.00" cy="127.00" rx="13.00" ry="3.80" fill="#181818" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M 97 130 L 105 130 L 103 166 L 95 166 Z" fill="#181818"/>
+<path d="M 98 136 L 103 141 L 97 146 L 102 151 L 96 156 L 101 161" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="rotate(42 100 100) scale(-0.92,0.92) translate(-208.7,8.7)">
+<path d="M 96 28 C 102 68 102 118 96 168" fill="none" stroke="#FFFFFF" stroke-width="11.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 96 26 C 102 34 105 46 105 126 L 97 126 C 97 68 95 44 96 26 Z" fill="#181818"/>
+<path d="M 100 38 C 101 66 101 98 101 124" fill="none" stroke="#FFFFFF" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="101.00" cy="127.00" rx="13.00" ry="3.80" fill="#181818" stroke="#FFFFFF" stroke-width="1.2"/>
+<path d="M 97 130 L 105 130 L 103 166 L 95 166 Z" fill="#181818"/>
+<path d="M 98 136 L 103 141 L 97 146 L 102 151 L 96 156 L 101 161" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
 </svg>

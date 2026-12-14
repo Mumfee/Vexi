@@ -1,7 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="100" cy="96" r="76" fill="#cfd8dc" stroke="#1a1a1a" stroke-width="4"/>
-    <path d="M 134,54 C 118,48 104,58 98,74 C 78,86 54,106 36,136 L 56,134 L 46,150 C 72,142 94,132 114,122 C 130,110 140,90 142,70 L 166,66 L 144,60 Z" fill="#1a1a1a"/>
-    <circle cx="130" cy="62" r="3" fill="#ffffff"/>
-
+<circle cx="108.00" cy="86.00" r="60.00" fill="#F2C21A" stroke="#161618" stroke-width="1.75"/>
+<path d="M 148 40 A 60 60 0 0 1 68 132 A 54 54 0 0 0 148 40 Z" fill="#D2A00E"/>
+<circle cx="108.00" cy="86.00" r="54.00" fill="none" stroke="#161618" stroke-width="0.85"/>
+<polygon points="38.00,42.00 34.82,38.82 38.00,30.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 38.00,30.00 41.18,38.82" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 41.18,38.82 50.00,42.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 50.00,42.00 41.18,45.18" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 41.18,45.18 38.00,54.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 38.00,54.00 34.82,45.18" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 34.82,45.18 26.00,42.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,42.00 26.00,42.00 34.82,38.82" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,30.00 41.18,38.82 50.00,42.00 41.18,45.18 38.00,54.00 34.82,45.18 26.00,42.00 34.82,38.82" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="38.00" cy="42.00" r="1.60" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
+<polygon points="168.00,36.00 165.53,33.53 168.00,27.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 168.00,27.00 170.47,33.53" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 170.47,33.53 177.00,36.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 177.00,36.00 170.47,38.47" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 170.47,38.47 168.00,45.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 168.00,45.00 165.53,38.47" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 165.53,38.47 159.00,36.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,36.00 159.00,36.00 165.53,33.53" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="168.00,27.00 170.47,33.53 177.00,36.00 170.47,38.47 168.00,45.00 165.53,38.47 159.00,36.00 165.53,33.53" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="168.00" cy="36.00" r="1.60" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
+<g transform="translate(94,108) scale(0.84) translate(-100,-100)">
+<path d="M 56 170 Q 100 164 144 170 L 140 178 Q 100 172 60 178 Z" fill="#965624" stroke="#161618" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 94 142 L 90 168 M 90 168 L 80 174 M 90 168 L 100 174" fill="none" stroke="#161618" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 94 142 L 90 168 M 90 168 L 80 174 M 90 168 L 100 174" fill="none" stroke="#43464C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 112 142 L 108 168 M 108 168 L 98 174 M 108 168 L 118 174" fill="none" stroke="#161618" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 112 142 L 108 168 M 108 168 L 98 174 M 108 168 L 118 174" fill="none" stroke="#43464C" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118 128 L 178 158 L 166 164 L 174 172 L 154 168 L 158 176 L 112 146 Z" fill="#141517" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="122.00" y1="136.00" x2="168.00" y2="162.00" stroke="#43464C" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="118.00" y1="142.00" x2="158.00" y2="168.00" stroke="#43464C" stroke-width="0.85" stroke-linecap="round"/>
+<path d="M 56 54 C 66 36 86 32 102 42 C 114 50 122 68 130 88 C 140 112 134 138 114 148 C 92 158 68 148 58 128 C 50 112 52 92 60 76 L 54 70 L 60 64 Z" fill="#252629" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 66 78 C 60 98 62 120 74 136 C 68 118 70 96 78 80 Z" fill="#43464C" opacity="0.7"/>
+<path d="M 84 74 C 106 72 130 86 154 120 L 168 144 L 150 142 L 156 154 L 132 144 C 110 134 90 118 82 98 C 78 88 80 78 84 74 Z" fill="#141517" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 86 78 C 104 78 120 88 134 106 C 118 102 100 96 86 88 Z" fill="#43464C" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 92 98 C 112 104 132 118 152 138 M 88 110 C 108 118 128 130 144 144" fill="none" stroke="#43464C" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 88 88 Q 98 94 108 88 Q 116 96 124 94" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60 48 C 44 46 28 52 18 64 C 30 64 44 62 60 60 Z" fill="#141517" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 58 60 C 44 62 32 63 22 65 C 34 70 46 70 60 66 Z" fill="#252629" stroke="#161618" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 56 50 C 44 50 34 54 24 61" fill="none" stroke="#43464C" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="72.00" cy="52.00" r="4.00" fill="#E2E8EE" stroke="#161618" stroke-width="1.0"/>
+<circle cx="71.50" cy="52.00" r="2.00" fill="#161618"/>
+<circle cx="70.60" cy="51.00" r="0.80" fill="#FFFFFF"/>
+</g>
 </svg>

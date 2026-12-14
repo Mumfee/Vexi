@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 88,16 H 112 V 46 H 146 V 68 H 112 V 102 H 162 V 124 H 112 V 184 H 88 V 124 H 38 V 102 H 88 V 68 H 54 V 46 H 88 Z" fill="#1a1a1a"/>
-    
+<path d="M 90.5 18.0 L 100.0 18.0 L 100.0 182.0 L 90.5 182.0 Z" fill="#D41920" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/><path d="M 100.0 18.0 L 109.5 18.0 L 109.5 182.0 L 100.0 182.0 Z" fill="#AB1117" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 60.0 49.0 L 140.0 49.0 L 140.0 58.0 L 60.0 58.0 Z" fill="#D41920" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/><path d="M 60.0 58.0 L 140.0 58.0 L 140.0 67.0 L 60.0 67.0 Z" fill="#AB1117" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 42.0 100.5 L 158.0 100.5 L 158.0 110.0 L 42.0 110.0 Z" fill="#D41920" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/><path d="M 42.0 110.0 L 158.0 110.0 L 158.0 119.5 L 42.0 119.5 Z" fill="#AB1117" stroke="#161618" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,50.00 108.00,58.00 100.00,66.00 92.00,58.00" fill="#EB464C" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,102.00 108.00,110.00 100.00,118.00 92.00,110.00" fill="#EB464C" stroke="#161618" stroke-width="1.0" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

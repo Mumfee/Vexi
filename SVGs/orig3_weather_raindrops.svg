@@ -1,9 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <g fill="#1976d2" stroke="#1a1a1a" stroke-width="3.5">
-      <path d="M 100,22 C 122,58 134,82 134,102 A 34,34 0 0,1 66,102 C 66,82 78,58 100,22 Z"/>
-      <path d="M 48,88 C 62,112 70,128 70,142 A 22,22 0 0,1 26,142 C 26,128 34,112 48,88 Z"/>
-      <path d="M 152,88 C 166,112 174,128 174,142 A 22,22 0 0,1 130,142 C 130,128 138,112 152,88 Z"/>
-    </g>
-
+<ellipse cx="100.00" cy="172.00" rx="62.00" ry="12.00" fill="none" stroke="#2169AD" stroke-width="2.2"/>
+<ellipse cx="100.00" cy="172.00" rx="40.00" ry="7.50" fill="none" stroke="#161618" stroke-width="1.1"/>
+<g transform="translate(100,62) scale(0.78)">
+<path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 C -17 46 -30 35 -30 18 C -30 2 -14 -20 0 -46 Z" fill="#3689D4" stroke="#161618" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/><path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 Z" fill="#2169AD" opacity="0.48"/><path d="M -18 16 C -18 4 -10 -12 -4 -26 C -8 -8 -10 8 -8 24 C -14 24 -18 20 -18 16 Z" fill="#5EA7E8" opacity="0.78"/><path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 C -17 46 -30 35 -30 18 C -30 2 -14 -20 0 -46 Z" fill="none" stroke="#161618" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(56,118) scale(0.66)">
+<path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 C -17 46 -30 35 -30 18 C -30 2 -14 -20 0 -46 Z" fill="#3689D4" stroke="#161618" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/><path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 Z" fill="#2169AD" opacity="0.48"/><path d="M -18 16 C -18 4 -10 -12 -4 -26 C -8 -8 -10 8 -8 24 C -14 24 -18 20 -18 16 Z" fill="#5EA7E8" opacity="0.78"/><path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 C -17 46 -30 35 -30 18 C -30 2 -14 -20 0 -46 Z" fill="none" stroke="#161618" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(144,118) scale(0.66)">
+<path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 C -17 46 -30 35 -30 18 C -30 2 -14 -20 0 -46 Z" fill="#3689D4" stroke="#161618" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/><path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 Z" fill="#2169AD" opacity="0.48"/><path d="M -18 16 C -18 4 -10 -12 -4 -26 C -8 -8 -10 8 -8 24 C -14 24 -18 20 -18 16 Z" fill="#5EA7E8" opacity="0.78"/><path d="M 0 -46 C 14 -20 30 2 30 18 C 30 35 17 46 0 46 C -17 46 -30 35 -30 18 C -30 2 -14 -20 0 -46 Z" fill="none" stroke="#161618" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
 </svg>

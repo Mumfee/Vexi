@@ -179,7 +179,7 @@ export function tagSvgColors(svgStr, clusterThreshold = COLOR_CLUSTER_THRESHOLD)
   }
 
   const clusters = [];
-  const scanRe = /\b(?:fill|stroke|stop-color|flood-color)\b\s*=\s*["']([^"']+)["']|\b(?:fill|stroke|stop-color|flood-color)\b\s*:\s*([^;"'\s}]+)/gi;
+  const scanRe = /\b(?:fill|stroke|stop-color|flood-color)\b\s*=\s*["']([^"']+)["']|\b(?:fill|stroke|stop-color|flood-color)\b\s*:\s*([^;"'}\r\n]+)/gi;
   let m;
   while ((m = scanRe.exec(svgStr)) !== null) {
     const colStr = (m[1] || m[2] || '').trim();
@@ -234,7 +234,7 @@ export function tagSvgColors(svgStr, clusterThreshold = COLOR_CLUSTER_THRESHOLD)
 
   // Tag inline CSS styles (skip if preceded by /*cg...*/)
   content = content.replace(
-    /(^|[^a-zA-Z0-9_/-])(fill|stroke|stop-color|flood-color)\s*:\s*([^;"'\s}]+)/gi,
+    /(^|[^a-zA-Z0-9_/-])(fill|stroke|stop-color|flood-color)\s*:\s*([^;"'}\r\n]+)/gi,
     (full, pre, prop, val) => {
       const rgba = parseColorString(val);
       if (rgba && rgba.a > 0.01) {
@@ -266,7 +266,7 @@ export function extractSvgColorGroups(svgStr) {
     }
   }
 
-  const reStyle = /\/\*cg(\d+)\*\/[a-zA-Z0-9_-]+:\s*([^;"'\s}]+)/g;
+  const reStyle = /\/\*cg(\d+)\*\/[a-zA-Z0-9_-]+:\s*([^;"'}\r\n]+)/g;
   while ((m = reStyle.exec(svgStr)) !== null) {
     const gid = parseInt(m[1], 10);
     if (!byId.has(gid)) {
@@ -305,7 +305,7 @@ export function recolorSvgGroup(svgStr, groupId, newRgba) {
   const reAttr = new RegExp(`\\bdata-cg-([a-zA-Z0-9_-]+)="${groupId}"\\s+([a-zA-Z0-9_-]+)=["'][^"']*["']`, 'gi');
   content = content.replace(reAttr, `data-cg-$1="${groupId}" $2="${newHex}"`);
 
-  const reStyle = new RegExp(`/\\*cg${groupId}\\*/([a-zA-Z0-9_-]+):\\s*[^;"'\\s}]+`, 'gi');
+  const reStyle = new RegExp(`/\\*cg${groupId}\\*/([a-zA-Z0-9_-]+):\\s*[^;"'}\\r\\n]+`, 'gi');
   content = content.replace(reStyle, `/*cg${groupId}*/$1:${newHex}`);
 
   return content;

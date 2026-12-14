@@ -1,5 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 20,66 H 180 V 90 H 158 L 166,138 H 134 L 142,90 H 112 L 118,138 H 82 L 88,90 H 58 L 66,138 H 34 L 42,90 H 20 Z" fill="#1565c0" stroke="#1a1a1a" stroke-width="3.5"/>
-
+<rect x="18.00" y="56.00" width="164.00" height="22.00" rx="2" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round"/>
+<rect x="18.00" y="67.00" width="164.00" height="11.00" fill="#AB1117"/>
+<rect x="18.00" y="56.00" width="164.00" height="6.00" fill="#EB464C"/>
+<rect x="18.00" y="56.00" width="164.00" height="22.00" rx="2" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round"/>
+<path d="M 35 78 L 57 78 L 64 142 L 28 142 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 46 78 L 57 78 L 64 142 L 46 142 Z" fill="#AB1117"/>
+<line x1="46.00" y1="78.00" x2="46.00" y2="142.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<path d="M 35 78 L 57 78 L 64 142 L 28 142 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 89 78 L 111 78 L 118 142 L 82 142 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 78 L 111 78 L 118 142 L 100 142 Z" fill="#AB1117"/>
+<line x1="100.00" y1="78.00" x2="100.00" y2="142.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<path d="M 89 78 L 111 78 L 118 142 L 82 142 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 143 78 L 165 78 L 172 142 L 136 142 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 154 78 L 165 78 L 172 142 L 154 142 Z" fill="#AB1117"/>
+<line x1="154.00" y1="78.00" x2="154.00" y2="142.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<path d="M 143 78 L 165 78 L 172 142 L 136 142 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

@@ -1,11 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <!-- Flame & Torch behind book -->
-    <path d="M 100,14 C 118,34 124,52 112,72 H 88 C 76,52 82,34 100,14 Z" fill="#ef6c00" stroke="#1a1a1a" stroke-width="3"/>
-    <path d="M 100,34 C 108,46 110,58 100,68 C 90,58 92,46 100,34 Z" fill="#ffca28"/>
-    <rect x="92" y="70" width="16" height="110" fill="#d4af37" stroke="#1a1a1a" stroke-width="3"/>
-    <!-- Open book -->
-    <path d="M 100,92 C 74,78 44,78 24,90 V 164 C 46,152 74,152 100,166 C 126,152 154,152 176,164 V 90 C 156,78 126,78 100,92 Z" fill="#ffffff" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round"/>
-    <line x1="100" y1="92" x2="100" y2="166" stroke="#1a1a1a" stroke-width="4"/>
-
+<g transform="translate(100,72) scale(0.62) translate(-100,-100)">
+<g transform="translate(100,56) scale(0.46) translate(-100,-100)">
+<path d="M 100 180 C 62 180 42 152 46 120 C 49 96 66 84 62 62 C 74 72 78 86 78 96 C 80 68 92 38 104 16 C 102 44 120 62 122 90 C 128 78 134 66 138 56 C 154 78 158 112 152 138 C 146 164 128 180 100 180 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 104 16 C 102 44 120 62 122 90 C 128 78 134 66 138 56 C 154 78 158 112 152 138 C 146 164 128 180 100 180 C 120 168 134 146 134 118 C 134 94 114 76 104 16 Z" fill="#AB1117"/>
+<path d="M 100 174 C 76 174 64 154 68 130 C 71 112 86 98 92 74 C 98 92 104 104 108 92 C 118 106 128 124 126 144 C 124 162 114 174 100 174 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 168 C 88 168 82 156 85 142 C 88 130 96 120 100 106 C 106 120 114 132 113 146 C 112 158 108 168 100 168 Z" fill="#FCDD68" stroke="#161618" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M 92 104 L 108 104 L 104 176 L 100 184 L 96 176 Z" fill="#965624" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 104 L 108 104 L 104 176 L 100 184 Z" fill="#733F18"/>
+<line x1="96.00" y1="108.00" x2="98.00" y2="174.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="103.00" y1="108.00" x2="102.00" y2="174.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
+<rect x="90.00" y="118.00" width="20.00" height="6.00" rx="2" fill="#F2C21A" stroke="#161618" stroke-width="1.15" stroke-linejoin="round"/>
+<rect x="93.00" y="152.00" width="14.00" height="5.00" rx="2" fill="#F2C21A" stroke="#161618" stroke-width="1.05" stroke-linejoin="round"/>
+<path d="M 74 86 L 126 86 C 122 100 114 106 108 108 L 92 108 C 86 106 78 100 74 86 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 86 L 126 86 C 122 100 114 106 108 108 L 100 108 Z" fill="#D2A00E"/>
+<path d="M 74 86 L 126 86 C 122 100 114 106 108 108 L 92 108 C 86 106 78 100 74 86 Z" fill="none" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="70.00" y="81.00" width="60.00" height="7.00" rx="2.5" fill="#FCDD68" stroke="#161618" stroke-width="1.35" stroke-linejoin="round"/>
+<line x1="84.00" y1="89.00" x2="91.20" y2="100.00" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="92.00" y1="89.00" x2="95.60" y2="103.00" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="100.00" y1="89.00" x2="100.00" y2="103.00" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="108.00" y1="89.00" x2="104.40" y2="103.00" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<line x1="116.00" y1="89.00" x2="108.80" y2="100.00" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,136) scale(0.76) translate(-100,-100)">
+<path d="M 18 146 L 24 58 L 98 66 L 100 72 L 102 66 L 176 58 L 182 146 Q 140 144 100 156 Q 60 144 18 146 Z" fill="#134AA8" stroke="#161618" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 24 139 L 28 144 Q 64 140 100 152 Q 136 140 172 144 L 176 139 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 26 138 L 30 50 Q 68 46 100 62 L 100 148 Q 66 134 26 138 Z" fill="#FFFBF0" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 174 138 L 170 50 Q 132 46 100 62 L 100 148 Q 134 134 174 138 Z" fill="#F4ECD8" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 88 57 Q 95 60 100 62 L 100 148 Q 94 144 88 142 Z" fill="#D6CBB0"/>
+<path d="M 100 62 Q 105 60 112 57 L 112 142 Q 106 144 100 148 Z" fill="#D6CBB0"/>
+<line x1="100.00" y1="62.00" x2="100.00" y2="148.00" stroke="#161618" stroke-width="1.3" stroke-linecap="round"/>
+<rect x="40.00" y="62.00" width="14.00" height="14.00" rx="1.5" fill="#134AA8" stroke="#161618" stroke-width="1.0" stroke-linejoin="round"/>
+<rect x="43.00" y="65.00" width="8.00" height="8.00" fill="#F2C21A"/>
+<line x1="58.00" y1="66.00" x2="86.00" y2="70.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="70.00" x2="160.00" y2="66.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="58.00" y1="73.00" x2="86.00" y2="77.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="77.00" x2="160.00" y2="73.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="40.00" y1="84.00" x2="86.00" y2="88.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="88.00" x2="160.00" y2="84.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="40.00" y1="92.00" x2="86.00" y2="96.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="96.00" x2="160.00" y2="92.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="40.00" y1="100.00" x2="86.00" y2="104.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="104.00" x2="160.00" y2="100.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="40.00" y1="108.00" x2="86.00" y2="112.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="112.00" x2="160.00" y2="108.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="40.00" y1="116.00" x2="86.00" y2="120.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="120.00" x2="160.00" y2="116.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="40.00" y1="124.00" x2="86.00" y2="128.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="114.00" y1="128.00" x2="160.00" y2="124.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
+<path d="M 96 148 L 104 148 L 106 178 L 100 170 L 94 178 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
 </svg>

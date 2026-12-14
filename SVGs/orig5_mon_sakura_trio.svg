@@ -1,21 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<circle cx="100" cy="100" r="84" fill="none" stroke="#c62828" stroke-width="11"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(0)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(72)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(144)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(216)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(100.0,62.0) rotate(288)"/>
-<circle cx="100.0" cy="62.0" r="5" fill="#ffffff"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(0)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(72)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(144)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(216)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(132.9,119.0) rotate(288)"/>
-<circle cx="132.9" cy="119.0" r="5" fill="#ffffff"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(0)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(72)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(144)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(216)"/>
-<path d="M 0,0 C -8,-6 -12,-18 -5,-26 L 0,-20 L 5,-26 C 12,-18 8,-6 0,0 Z" fill="#c62828" transform="translate(67.1,119.0) rotate(288)"/>
-<circle cx="67.1" cy="119.0" r="5" fill="#ffffff"/>
+<g transform="translate(100.0,63.0) scale(1.105)">
+<g transform="rotate(0.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(72.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(144.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(216.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(288.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<circle cx="0.00" cy="0.00" r="7.50" fill="#FFFFFF"/>
+<circle cx="0.00" cy="0.00" r="4.50" fill="#C8102E"/>
+</g>
+<g transform="translate(136.4,126.0) scale(1.105)">
+<g transform="rotate(0.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(72.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(144.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(216.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(288.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<circle cx="0.00" cy="0.00" r="7.50" fill="#FFFFFF"/>
+<circle cx="0.00" cy="0.00" r="4.50" fill="#C8102E"/>
+</g>
+<g transform="translate(63.6,126.0) scale(1.105)">
+<g transform="rotate(0.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(72.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(144.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(216.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<g transform="rotate(288.00 0 0)"><path d="M 0 -6 C -11 -14 -16 -28 -9 -37 C -6 -40 -2 -38 0 -32 C 2 -38 6 -40 9 -37 C 16 -28 11 -14 0 -6 Z" fill="#C8102E" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="0.00" y1="-10.00" x2="0.00" y2="-27.00" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></g>
+<circle cx="0.00" cy="0.00" r="7.50" fill="#FFFFFF"/>
+<circle cx="0.00" cy="0.00" r="4.50" fill="#C8102E"/>
+</g>
 </svg>

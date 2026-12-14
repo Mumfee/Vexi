@@ -1,8 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <ellipse cx="100" cy="100" rx="88" ry="26" fill="none" stroke="#d4af37" stroke-width="12" transform="rotate(-24 100 100)"/>
-    <circle cx="100" cy="100" r="46" fill="#1565c0" stroke="#1a1a1a" stroke-width="4"/>
-    <path d="M 18,128 A 88,26 -24 0,0 182,72" fill="none" stroke="#f5c42f" stroke-width="12"/>
-    <path d="M 18,128 A 88,26 -24 0,0 182,72" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
-
+<defs><clipPath id="clip_planet_ringed"><circle cx="100" cy="100" r="46"/></clipPath></defs>
+<g transform="rotate(-24 100 100)">
+<path d="M 14 100 A 86 24 0 0 1 186 100 L 164 100 A 64 17 0 0 0 36 100 Z" fill="#D2A00E" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M 24 100 A 76 21 0 0 1 176 100" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="100.00" cy="100.00" r="46.00" fill="#F2C21A" stroke="#161618" stroke-width="1.75"/>
+<g clip-path="url(#clip_planet_ringed)">
+<g transform="rotate(-24 100 100)">
+<rect x="46.00" y="62.00" width="108.00" height="12.00" fill="#C46528"/><rect x="46.00" y="82.00" width="108.00" height="10.00" fill="#DF8346"/><rect x="46.00" y="100.00" width="108.00" height="13.00" fill="#C46528"/><rect x="46.00" y="122.00" width="108.00" height="14.00" fill="#9B4B19"/>
+</g>
+<path d="M 122 58 A 46 46 0 0 1 70 136 A 44 44 0 0 0 122 58 Z" fill="#252629" opacity="0.28"/>
+<ellipse cx="80.00" cy="78.00" rx="14.00" ry="9.00" fill="#FCDD68" transform="rotate(-30 80 78)" opacity="0.55"/>
+</g>
+<circle cx="100.00" cy="100.00" r="46.00" fill="none" stroke="#161618" stroke-width="1.75"/>
+<g transform="rotate(-24 100 100)">
+<path d="M 186 100 A 86 24 0 0 1 14 100 L 36 100 A 64 17 0 0 0 164 100 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><path d="M 178 100 A 78 21.5 0 0 1 22 100" fill="none" stroke="#FCDD68" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M 172 100 A 72 19.5 0 0 1 28 100" fill="none" stroke="#161618" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="164.00" cy="46.00" r="6.00" fill="#F2F4F7" stroke="#161618" stroke-width="1.2"/>
+<polygon points="38.00,48.00 35.60,45.60 38.00,38.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 38.00,38.00 40.40,45.60" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 40.40,45.60 48.00,48.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 48.00,48.00 40.40,50.40" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 40.40,50.40 38.00,58.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 38.00,58.00 35.60,50.40" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 35.60,50.40 28.00,48.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,48.00 28.00,48.00 35.60,45.60" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="38.00,38.00 40.40,45.60 48.00,48.00 40.40,50.40 38.00,58.00 35.60,50.40 28.00,48.00 35.60,45.60" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="38.00" cy="48.00" r="1.60" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
 </svg>

@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 68,180 V 144 C 50,136 42,118 44,98 L 44,86 C 44,78 56,78 56,88 V 110 H 62 V 42 C 62,32 76,32 76,42 V 96 H 82 V 26 C 82,16 96,16 96,26 V 96 H 102 V 30 C 102,20 116,20 116,30 V 96 H 122 V 46 C 122,36 136,36 136,46 V 126 C 136,144 124,158 116,162 V 180 Z" fill="#c62828" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="round"/>
-    
+<path d="M 72 182 L 72 146 C 58 134 44 112 34 94 C 28 84 36 74 46 80 C 54 86 60 96 66 104 L 64 46 C 64 34 78 34 79 46 L 82 88 L 84 30 C 84 18 99 18 99 30 L 101 86 L 105 32 C 105 20 120 20 120 32 L 118 88 L 124 48 C 126 36 140 38 138 50 L 132 108 C 134 128 128 142 120 150 L 120 182 Z" fill="#D41920" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118 88 L 124 48 C 126 36 140 38 138 50 L 132 108 C 134 128 128 142 120 150 L 120 182 L 104 182 L 104 148 C 114 136 118 116 118 88 Z" fill="#AB1117"/>
+<path d="M 72 182 L 72 146 C 58 134 44 112 34 94 C 28 84 36 74 46 80 C 54 86 60 96 66 104 L 64 46 C 64 34 78 34 79 46 L 82 88 L 84 30 C 84 18 99 18 99 30 L 101 86 L 105 32 C 105 20 120 20 120 32 L 118 88 L 124 48 C 126 36 140 38 138 50 L 132 108 C 134 128 128 142 120 150 L 120 182 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 72 114 C 84 122 90 138 88 156" fill="none" stroke="#161618" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 74 106 Q 100 100 124 108" fill="none" stroke="#161618" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 78 120 Q 102 116 122 124" fill="none" stroke="#161618" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="68.00" y1="62.00" x2="76.00" y2="62.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="88.00" y1="52.00" x2="96.00" y2="52.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="108.00" y1="54.00" x2="116.00" y2="54.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="126.00" y1="68.00" x2="134.00" y2="68.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="86.00" y1="160.00" x2="86.00" y2="178.00" stroke="#EB464C" stroke-width="1.0" stroke-linecap="round"/>
+<line x1="96.00" y1="160.00" x2="96.00" y2="178.00" stroke="#161618" stroke-width="0.8" stroke-linecap="round"/>
 </svg>

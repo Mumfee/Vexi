@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="72" cy="100" r="54" fill="none" stroke="#1a1a1a" stroke-width="18"/>
-    <circle cx="128" cy="100" r="54" fill="none" stroke="#1a1a1a" stroke-width="18"/>
-
+<path d="M 126.00 100.00 A 54.00 54.00 0 1 0 18.00 100.00 A 54.00 54.00 0 1 0 126.00 100.00 Z M 112.00 100.00 A 40.00 40.00 0 1 1 32.00 100.00 A 40.00 40.00 0 1 1 112.00 100.00 Z" fill="#181818" fill-rule="evenodd"/>
+<path d="M 182.00 100.00 A 54.00 54.00 0 1 0 74.00 100.00 A 54.00 54.00 0 1 0 182.00 100.00 Z M 168.00 100.00 A 40.00 40.00 0 1 1 88.00 100.00 A 40.00 40.00 0 1 1 168.00 100.00 Z" fill="#181818" fill-rule="evenodd"/>
+<path d="M 81.77 54.03 A 47.00 47.00 0 0 1 114.24 79.40" fill="none" stroke="#FFFFFF" stroke-width="19.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 81.77 54.03 A 47.00 47.00 0 0 1 114.24 79.40" fill="none" stroke="#181818" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118.23 145.97 A 47.00 47.00 0 0 1 85.76 120.60" fill="none" stroke="#FFFFFF" stroke-width="19.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118.23 145.97 A 47.00 47.00 0 0 1 85.76 120.60" fill="none" stroke="#181818" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>

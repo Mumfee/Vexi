@@ -1,3 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(0 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(45 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(90 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(135 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(180 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(225 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(270 100 100)"/><rect x="86" y="18" width="28" height="28" fill="#1a1a1a" transform="rotate(315 100 100)"/><circle cx="100" cy="100" r="24" fill="#1a1a1a"/>
+<g transform="rotate(0.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(45.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(90.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(135.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(180.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(225.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(270.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<g transform="rotate(315.00 100 100)"><rect x="88.00" y="18.00" width="24.00" height="24.00" fill="#181818"/></g>
+<path d="M 150.00 100.00 A 50.00 50.00 0 1 0 50.00 100.00 A 50.00 50.00 0 1 0 150.00 100.00 Z M 142.00 100.00 A 42.00 42.00 0 1 1 58.00 100.00 A 42.00 42.00 0 1 1 142.00 100.00 Z" fill="#181818" fill-rule="evenodd"/>
+<rect x="86.00" y="86.00" width="28.00" height="28.00" fill="#181818"/>
+<rect x="93.00" y="93.00" width="14.00" height="14.00" fill="#FFFFFF"/>
 </svg>

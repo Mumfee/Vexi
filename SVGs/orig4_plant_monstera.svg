@@ -1,12 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <path d="M 100,16 C 148,24 176,72 162,126 C 152,156 126,168 106,158 V 184 H 94 V 158 C 74,168 48,156 38,126 C 24,72 52,24 100,16 Z" fill="#2e7d32" stroke="#1a1a1a" stroke-width="4"/>
-    <g fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5">
-      <ellipse cx="66" cy="70" rx="22" ry="7" transform="rotate(18 66 70)"/>
-      <ellipse cx="64" cy="108" rx="22" ry="7" transform="rotate(8 64 108)"/>
-      <ellipse cx="134" cy="70" rx="22" ry="7" transform="rotate(-18 134 70)"/>
-      <ellipse cx="136" cy="108" rx="22" ry="7" transform="rotate(-8 136 108)"/>
-    </g>
-    <line x1="100" y1="36" x2="100" y2="156" stroke="#1b4332" stroke-width="4"/>
-
+<path d="M 96 142 L 104 142 L 103 186 L 97 186 Z" fill="#075E24" stroke="#161618" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 18 C 82 22 62 34 48 52 L 74 62 C 76 64 74 68 70 68 L 42 64 C 34 78 30 92 30 106 L 68 100 C 72 100 72 106 68 108 L 34 118 C 38 134 48 148 64 156 L 82 134 C 85 132 88 135 86 138 L 76 158 C 86 162 94 156 100 144 Z" fill="#0B7E32" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="74.00" cy="82.00" rx="7.50" ry="4.20" fill="#FFFFFF" stroke="#161618" stroke-width="1.1" transform="rotate(20 74 82)"/><path d="M 100 140 L 58 140 M 100 120 L 42 108 M 100 94 L 46 78 M 100 66 L 62 46" fill="none" stroke="#161618" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(200,0) scale(-1,1)">
+<path d="M 100 18 C 82 22 62 34 48 52 L 74 62 C 76 64 74 68 70 68 L 42 64 C 34 78 30 92 30 106 L 68 100 C 72 100 72 106 68 108 L 34 118 C 38 134 48 148 64 156 L 82 134 C 85 132 88 135 86 138 L 76 158 C 86 162 94 156 100 144 Z" fill="#0B7E32" stroke="#161618" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="74.00" cy="82.00" rx="7.50" ry="4.20" fill="#FFFFFF" stroke="#161618" stroke-width="1.1" transform="rotate(20 74 82)"/><path d="M 100 140 L 58 140 M 100 120 L 42 108 M 100 94 L 46 78 M 100 66 L 62 46" fill="none" stroke="#161618" stroke-width="0.95" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<line x1="100.00" y1="22.00" x2="100.00" y2="148.00" stroke="#279E4E" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="100.00" y1="22.00" x2="100.00" y2="148.00" stroke="#161618" stroke-width="1.0" stroke-linecap="round"/>
 </svg>

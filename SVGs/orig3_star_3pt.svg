@@ -1,3 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<polygon points="100.00,26.00 120.78,98.00 172.75,152.00 100.00,134.00 27.25,152.00 79.22,98.00" fill="#d4af37" stroke="#1a1a1a" stroke-width="3.5"/>
+<polygon points="100.00,114.00 80.95,103.00 100.00,32.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,114.00 100.00,32.00 119.05,103.00" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,114.00 119.05,103.00 171.01,155.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,114.00 171.01,155.00 100.00,136.00" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,114.00 100.00,136.00 28.99,155.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,114.00 28.99,155.00 80.95,103.00" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,32.00 119.05,103.00 171.01,155.00 100.00,136.00 28.99,155.00 80.95,103.00" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="114.00" r="3.08" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
 </svg>

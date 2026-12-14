@@ -1,6 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <g transform="rotate(42 100 100)"><polygon points="118,14 54,108 98,108 82,186 146,90 102,90" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="miter"/></g>
-    <g transform="translate(200,0) scale(-1,1) rotate(42 100 100)"><polygon points="118,14 54,108 98,108 82,186 146,90 102,90" fill="#f5c42f" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="miter"/></g>
-    
+<g transform="translate(100,100) rotate(30) scale(0.92) translate(-100,-100)">
+<path d="M 118 16 L 62 104 L 96 104 L 78 184 L 140 88 L 106 88 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118 16 L 100 94 L 106 88 L 140 88 L 78 184 L 98 100 L 106 88 Z" fill="#D2A00E"/>
+<path d="M 114 24 L 72 98 L 96 98 L 100 94 Z" fill="#FCDD68"/>
+<path d="M 118 16 L 62 104 L 96 104 L 78 184 L 140 88 L 106 88 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="112.00" y1="28.00" x2="86.00" y2="98.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="110.00" y1="96.00" x2="86.00" y2="170.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,100) scale(-1,1) rotate(30) scale(0.92) translate(-100,-100)">
+<path d="M 118 16 L 62 104 L 96 104 L 78 184 L 140 88 L 106 88 Z" fill="#F2C21A" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 118 16 L 100 94 L 106 88 L 140 88 L 78 184 L 98 100 L 106 88 Z" fill="#D2A00E"/>
+<path d="M 114 24 L 72 98 L 96 98 L 100 94 Z" fill="#FCDD68"/>
+<path d="M 118 16 L 62 104 L 96 104 L 78 184 L 140 88 L 106 88 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="112.00" y1="28.00" x2="86.00" y2="98.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+<line x1="110.00" y1="96.00" x2="86.00" y2="170.00" stroke="#161618" stroke-width="0.9" stroke-linecap="round"/>
+</g>
+<polygon points="100.00,100.00 105.30,94.70 120.00,100.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 120.00,100.00 105.30,105.30" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 105.30,105.30 100.00,120.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 100.00,120.00 94.70,105.30" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 94.70,105.30 80.00,100.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 80.00,100.00 94.70,94.70" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 94.70,94.70 100.00,80.00" fill="#F2C21A" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="100.00,100.00 100.00,80.00 105.30,94.70" fill="#D2A00E" stroke="#161618" stroke-width="1.1" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="120.00,100.00 105.30,105.30 100.00,120.00 94.70,105.30 80.00,100.00 94.70,94.70 100.00,80.00 105.30,94.70" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="100.00" cy="100.00" r="1.60" fill="#FCDD68" stroke="#161618" stroke-width="0.8"/>
 </svg>

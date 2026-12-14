@@ -1,3 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-<circle cx="100" cy="100" r="82" fill="none" stroke="#c62828" stroke-width="12"/><circle cx="100" cy="100" r="46" fill="#c62828"/>
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 175.00 100.00 A 75.00 75.00 0 1 1 25.00 100.00 A 75.00 75.00 0 1 1 175.00 100.00 Z" fill="#C8102E" fill-rule="evenodd"/>
+<g transform="rotate(0.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(30.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(60.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(90.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(120.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(150.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(180.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(210.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(240.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(270.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(300.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<g transform="rotate(330.00 100 100)"><polygon points="100.00,26.00 94.50,64.00 105.50,64.00" fill="#C8102E"/></g>
+<circle cx="100.00" cy="100.00" r="31.00" fill="#FFFFFF"/>
+<circle cx="100.00" cy="100.00" r="25.00" fill="#C8102E"/>
 </svg>

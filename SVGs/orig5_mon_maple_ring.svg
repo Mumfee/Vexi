@@ -1,6 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <circle cx="100" cy="100" r="82" fill="none" stroke="#c62828" stroke-width="12"/>
-    <path d="M 100,36 L 90,58 L 80,54 L 86,82 L 66,68 L 62,76 L 44,74 L 54,90 L 44,98 L 68,118 L 62,128 L 95,124 L 95,164 H 105 V 124 L 138,128 L 132,118 L 156,98 L 146,90 L 156,74 L 138,76 L 134,68 L 114,82 L 120,54 L 110,58 Z" fill="#c62828"/>
-
+<path d="M 186.00 100.00 A 86.00 86.00 0 1 0 14.00 100.00 A 86.00 86.00 0 1 0 186.00 100.00 Z M 175.00 100.00 A 75.00 75.00 0 1 1 25.00 100.00 A 75.00 75.00 0 1 1 175.00 100.00 Z" fill="#C8102E" fill-rule="evenodd"/>
+<path d="M 100 116 C 98 134 94 148 86 160 L 92 162 C 100 150 103 134 103 116 Z" fill="#C8102E"/>
+<g transform="translate(100,116) rotate(-108)">
+<path d="M 0 0 C -9.0 -12.6 -6.3 -25.9 0 -36.0 C 6.3 -25.9 9.0 -12.6 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-29.52" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,116) rotate(108)">
+<path d="M 0 0 C -9.0 -12.6 -6.3 -25.9 0 -36.0 C 6.3 -25.9 9.0 -12.6 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-29.52" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,116) rotate(-68)">
+<path d="M 0 0 C -12.0 -19.6 -8.4 -40.3 0 -56.0 C 8.4 -40.3 12.0 -19.6 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-45.92" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,116) rotate(68)">
+<path d="M 0 0 C -12.0 -19.6 -8.4 -40.3 0 -56.0 C 8.4 -40.3 12.0 -19.6 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-45.92" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,116) rotate(-34)">
+<path d="M 0 0 C -13.0 -23.8 -9.1 -49.0 0 -68.0 C 9.1 -49.0 13.0 -23.8 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-55.76" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,116) rotate(34)">
+<path d="M 0 0 C -13.0 -23.8 -9.1 -49.0 0 -68.0 C 9.1 -49.0 13.0 -23.8 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-55.76" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<g transform="translate(100,116) rotate(0)">
+<path d="M 0 0 C -14.0 -26.6 -9.8 -54.7 0 -76.0 C 9.8 -54.7 14.0 -26.6 0 0 Z" fill="#C8102E"/><line x1="0.00" y1="-4.00" x2="0.00" y2="-62.32" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<circle cx="100.00" cy="114.00" r="5.50" fill="#C8102E"/>
 </svg>

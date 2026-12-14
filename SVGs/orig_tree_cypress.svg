@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-
-    <rect x="93" y="150" width="14" height="34" fill="#5d4037"/>
-    <path d="M 100,16 C 72,56 64,108 76,146 C 84,158 116,158 124,146 C 136,108 128,56 100,16 Z" fill="#1b5e20" stroke="#1a1a1a" stroke-width="3.5"/>
-    
+<path d="M 92 146 L 108 146 L 110 166 C 118 172 126 176 132 182 L 116 184 L 104 176 L 100 186 L 96 176 L 84 184 L 68 182 C 74 176 82 172 90 166 Z" fill="#965624" stroke="#161618" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="100.00" y1="150.00" x2="100.00" y2="180.00" stroke="#161618" stroke-width="0.85" stroke-linecap="round"/>
+<path d="M 100 16 C 112 34 120 52 122 68 L 128 76 L 124 88 L 132 102 L 126 116 L 132 132 C 128 148 118 156 100 158 C 82 156 72 148 68 132 L 74 116 L 68 102 L 76 88 L 72 76 L 78 68 C 80 52 88 34 100 16 Z" fill="#0B7E32" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 100 16 C 112 34 120 52 122 68 L 128 76 L 124 88 L 132 102 L 126 116 L 132 132 C 128 148 118 156 100 158 Z" fill="#075E24" opacity="0.48"/>
+<path d="M 86 144 C 80 116 82 76 96 32 C 88 76 88 114 94 144 Z" fill="#279E4E" opacity="0.45"/>
+<path d="M 100 16 C 112 34 120 52 122 68 L 128 76 L 124 88 L 132 102 L 126 116 L 132 132 C 128 148 118 156 100 158 C 82 156 72 148 68 132 L 74 116 L 68 102 L 76 88 L 72 76 L 78 68 C 80 52 88 34 100 16 Z" fill="none" stroke="#161618" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 88 46 Q 94.0 36 100 42 Q 106.0 36 112 46" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 82 68 Q 91.0 58 100 64 Q 109.0 58 118 68" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 78 92 Q 89.0 82 100 88 Q 111.0 82 122 92" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 76 116 Q 88.0 106 100 112 Q 112.0 106 124 116" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 78 138 Q 89.0 128 100 134 Q 111.0 128 122 138" fill="none" stroke="#161618" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
 </svg>
