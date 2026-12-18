@@ -442,7 +442,7 @@ class VexiApp {
       const text = await file.text();
       this.project = flagProjectFromJson(text);
       this.currentSavedId = null;
-      this.flagName = file.name.replace(/\.(flag|json)$/i, '') || 'Imported Flag';
+      this.flagName = file.name.replace(/(\.flag\.json|\.flag|\.json)$/i, '') || 'Imported Flag';
       this.selectedObject = null;
       this.isDirty = false;
       this._syncEditorUI();
@@ -784,7 +784,9 @@ class VexiApp {
 
   exportFlagFile() {
     const json = flagProjectToJson(this.project);
-    const blob = new Blob([json], { type: 'application/json;charset=utf-8' });
+    // Use application/octet-stream so iOS Safari preserves the exact .flag extension
+    // instead of automatically appending .json (creating .flag.json)
+    const blob = new Blob([json], { type: 'application/octet-stream' });
     this._downloadBlob(blob, this._safeFilename('flag'));
     this.showToast(`Exported ${this._safeFilename('flag')}`);
   }
