@@ -1,6 +1,6 @@
 // Vexi PWA Service Worker — Offline App Shell + On-Demand Emblem Caching
 
-const CACHE_VERSION = 'vexi-pwa-v3';
+const CACHE_VERSION = 'vexi-pwa-v4';
 const ASSET_CACHE = 'vexi-assets-v2';
 
 const APP_SHELL = [

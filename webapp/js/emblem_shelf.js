@@ -71,15 +71,37 @@ export class EmblemShelf {
     });
 
     this.fileInput?.addEventListener('change', async () => {
-      const file = this.fileInput.files?.[0];
-      if (!file) return;
-      const rawText = await file.text();
-      if (!rawText.includes('<svg')) {
-        this.callbacks.showToast?.('Selected file is not a valid SVG');
+      const files = Array.from(this.fileInput.files || []);
+      if (files.length === 0) return;
+
+      const validEntries = [];
+      let skipped = 0;
+      for (const file of files) {
+        const rawText = await file.text();
+        if (!rawText.includes('<svg')) {
+          skipped++;
+          continue;
+        }
+        const defaultName = file.name.replace(/\.svg$/i, '').replace(/[^a-zA-Z0-9 _-]/g, ' ').trim() || 'custom_emblem';
+        validEntries.push({
+          fileName: file.name,
+          defaultName,
+          rawText,
+        });
+      }
+
+      if (validEntries.length === 0) {
+        this.callbacks.showToast?.(files.length === 1
+          ? 'Selected file is not a valid SVG'
+          : 'None of the selected files are valid SVGs');
         return;
       }
-      const defaultName = file.name.replace(/\.svg$/i, '').replace(/[^a-zA-Z0-9 _-]/g, ' ').trim() || 'custom_emblem';
-      this._showImportModal(defaultName, rawText);
+
+      if (validEntries.length === 1) {
+        this._showImportModal(validEntries[0].defaultName, validEntries[0].rawText);
+      } else {
+        this._showBulkImportModal(validEntries, skipped);
+      }
     });
   }
 
@@ -333,6 +355,96 @@ export class EmblemShelf {
             });
             this.applyFilter();
             this.callbacks.showToast?.(`Imported custom emblem "${stem}"`);
+          },
+        },
+      ],
+    });
+  }
+
+  _showBulkImportModal(entries, skippedCount = 0) {
+    const count = entries.length;
+    const esc = (s) => String(s)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+
+    const body = document.createElement('div');
+    const fileItemsHtml = entries
+      .map((e) => `<div style="font-size:12px;opacity:0.8;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(e.fileName)}</div>`)
+      .join('');
+    const skippedNote = skippedCount > 0
+      ? ` <span style="opacity:0.75;">(${skippedCount} non-SVG skipped)</span>`
+      : '';
+
+    body.innerHTML = `
+      <div class="modal-field">
+        <label>${count} SVG files selected${skippedNote}</label>
+        <div style="max-height:110px;overflow-y:auto;padding:8px 10px;border-radius:8px;background:rgba(128,128,128,0.12);display:flex;flex-direction:column;gap:3px;">
+          ${fileItemsHtml}
+        </div>
+      </div>
+      <div class="modal-field">
+        <label for="imp-bulk-tags">Shared Search Tags (comma-separated)</label>
+        <input id="imp-bulk-tags" type="text" placeholder="e.g. hytale, faction, emblem" />
+        <small style="opacity:0.7;display:block;margin-top:4px;">Applied to all ${count} emblems so you can find them together in search.</small>
+      </div>
+      <label class="check-label">
+        <input id="imp-bulk-merge" type="checkbox" checked />
+        <span>Merge similar color shades for easy recoloring</span>
+      </label>
+    `;
+
+    this.callbacks.openModal?.({
+      title: `Import ${count} Custom SVG Emblems`,
+      bodyEl: body,
+      buttons: [
+        { label: 'Cancel', className: 'btn' },
+        {
+          label: `Import ${count} Emblems`,
+          className: 'btn suggested-action',
+          onClick: async () => {
+            const tags = [...new Set(
+              body.querySelector('#imp-bulk-tags').value
+                .split(',')
+                .map((t) => t.trim().toLowerCase())
+                .filter(Boolean)
+            )];
+            const merge = body.querySelector('#imp-bulk-merge').checked;
+            const threshold = merge ? COLOR_CLUSTER_THRESHOLD : 2.0;
+            const baseTime = Date.now();
+
+            // Iterate in reverse so items appear in selection order at the top
+            for (let i = entries.length - 1; i >= 0; i--) {
+              const entry = entries[i];
+              const stem = entry.defaultName
+                .toLowerCase()
+                .replace(/[^a-z0-9_-]+/g, '_')
+                .replace(/^_+|_+$/g, '') || `custom_${baseTime}_${i}`;
+              const taggedSvg = tagSvgColors(entry.rawText, threshold);
+
+              const rec = {
+                stem,
+                tags,
+                svgText: taggedSvg,
+                createdAt: baseTime + (entries.length - i),
+              };
+              await putCustomEmblem(rec);
+
+              this.allItems = this.allItems.filter((it) => !(it.isCustom && it.stem === stem));
+              this.allItems.unshift({
+                stem,
+                stemLower: stem.toLowerCase(),
+                tags,
+                tooltip: `${stem}${tags.length ? ` (${tags.join(', ')})` : ''} [Custom]`,
+                isCustom: true,
+                svgText: taggedSvg,
+                thumbUrl: `data:image/svg+xml;charset=utf-8,${encodeURIComponent(normalizeSvgForImage(taggedSvg))}`,
+              });
+            }
+
+            this.applyFilter();
+            this.callbacks.showToast?.(`Imported ${count} custom emblems`);
           },
         },
       ],

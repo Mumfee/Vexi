@@ -46,6 +46,15 @@
   </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.2.0" date="2026-12-18">
+      <description>
+        <p>Bulk custom emblem importing and color picker layout fix:</p>
+        <ul>
+          <li>Added bulk custom SVG emblem importing with shared tags and batch color merging in both the native app and web app</li>
+          <li>Fixed the custom color picker (+) dialog being clipped behind a vertical scrollbar so the full color plane, hue slider, and alpha bar fit cleanly</li>
+        </ul>
+      </description>
+    </release>
     <release version="1.1.0" date="2026-12-14">
       <description>
         <p>Major emblem artwork and color-editing update:</p>

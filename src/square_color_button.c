@@ -59,6 +59,96 @@ static void on_color_chosen(GObject *source, GAsyncResult *res, gpointer user_da
     g_free(task);
 }
 
+static GtkScrolledWindow* find_first_scrolled_window(GtkWidget *widget) {
+    if (!widget) return NULL;
+    if (GTK_IS_SCROLLED_WINDOW(widget)) return GTK_SCROLLED_WINDOW(widget);
+    for (GtkWidget *child = gtk_widget_get_first_child(widget);
+         child != NULL;
+         child = gtk_widget_get_next_sibling(child)) {
+        GtkScrolledWindow *found = find_first_scrolled_window(child);
+        if (found) return found;
+    }
+    return NULL;
+}
+
+static void sync_color_dialog_size(GtkWidget *chooser, GtkWindow *win) {
+    if (!chooser || !GTK_IS_WINDOW(win)) return;
+    gboolean show_editor = FALSE;
+    g_object_get(chooser, "show-editor", &show_editor, NULL);
+
+    GtkScrolledWindow *sc = find_first_scrolled_window(GTK_WIDGET(win));
+    if (sc) {
+        if (show_editor) {
+            /* Disable scrolling while in the '+' custom color editor so the
+             * dialog expands to show the full 300x300 color plane, hue bar,
+             * and alpha slider without any scrollbar or clipping. */
+            gtk_scrolled_window_set_max_content_height(sc, 600);
+            gtk_scrolled_window_set_policy(sc, GTK_POLICY_NEVER, GTK_POLICY_NEVER);
+        } else {
+            gtk_scrolled_window_set_max_content_height(sc, 520);
+            gtk_scrolled_window_set_policy(sc, GTK_POLICY_NEVER, GTK_POLICY_AUTOMATIC);
+        }
+        gtk_scrolled_window_set_propagate_natural_height(sc, TRUE);
+        gtk_scrolled_window_set_propagate_natural_width(sc, TRUE);
+    }
+
+    int min_w = 0, nat_w = 0, min_h = 0, nat_h = 0;
+    gtk_widget_measure(GTK_WIDGET(win), GTK_ORIENTATION_HORIZONTAL, -1, &min_w, &nat_w, NULL, NULL);
+    gtk_widget_measure(GTK_WIDGET(win), GTK_ORIENTATION_VERTICAL, nat_w > 0 ? nat_w : -1, &min_h, &nat_h, NULL, NULL);
+    if (nat_w > 0 && nat_h > 0) {
+        gtk_window_set_default_size(win, nat_w, nat_h);
+    }
+    gtk_widget_queue_resize(GTK_WIDGET(win));
+}
+
+static void on_color_chooser_show_editor_changed(GObject *obj, GParamSpec *pspec, gpointer user_data) {
+    (void)pspec;
+    sync_color_dialog_size(GTK_WIDGET(obj), GTK_WINDOW(user_data));
+}
+
+static void expand_color_dialog_children(GtkWidget *widget, GtkWindow *dialog_win) {
+    if (!widget) return;
+    if (GTK_IS_SCROLLED_WINDOW(widget)) {
+        GtkScrolledWindow *sc = GTK_SCROLLED_WINDOW(widget);
+        if (gtk_scrolled_window_get_max_content_height(sc) < 520) {
+            gtk_scrolled_window_set_max_content_height(sc, 520);
+        }
+        gtk_scrolled_window_set_propagate_natural_height(sc, TRUE);
+        gtk_scrolled_window_set_propagate_natural_width(sc, TRUE);
+    }
+    if (g_object_class_find_property(G_OBJECT_GET_CLASS(widget), "show-editor") != NULL) {
+        if (!g_object_get_data(G_OBJECT(widget), "vexi-editor-resize-hooked")) {
+            g_object_set_data(G_OBJECT(widget), "vexi-editor-resize-hooked", GINT_TO_POINTER(1));
+            g_signal_connect_object(widget, "notify::show-editor",
+                                    G_CALLBACK(on_color_chooser_show_editor_changed),
+                                    dialog_win, 0);
+        }
+        sync_color_dialog_size(widget, dialog_win);
+    }
+    for (GtkWidget *child = gtk_widget_get_first_child(widget);
+         child != NULL;
+         child = gtk_widget_get_next_sibling(child)) {
+        expand_color_dialog_children(child, dialog_win);
+    }
+}
+
+static gboolean fix_open_color_dialogs(gpointer user_data) {
+    GtkWindow *parent = user_data ? GTK_WINDOW(user_data) : NULL;
+    GListModel *toplevels = gtk_window_get_toplevels();
+    guint n = g_list_model_get_n_items(toplevels);
+    for (guint i = 0; i < n; i++) {
+        GtkWindow *win = GTK_WINDOW(g_list_model_get_item(toplevels, i));
+        if (win) {
+            if (gtk_widget_has_css_class(GTK_WIDGET(win), "colorchooser") &&
+                (!parent || gtk_window_get_transient_for(win) == parent)) {
+                expand_color_dialog_children(GTK_WIDGET(win), win);
+            }
+            g_object_unref(win);
+        }
+    }
+    return G_SOURCE_REMOVE;
+}
+
 static void on_clicked(GtkButton *button, gpointer user_data) {
     SquareColorButton *btn = (SquareColorButton*)user_data;
     GtkColorDialog *dialog = gtk_color_dialog_new();
@@ -70,6 +160,11 @@ static void on_clicked(GtkButton *button, gpointer user_data) {
     task->is_alive = btn->is_alive ? g_rc_box_acquire(btn->is_alive) : NULL;
 
     gtk_color_dialog_choose_rgba(dialog, window, &btn->rgba, btn->cancellable, on_color_chosen, task);
+    fix_open_color_dialogs(window);
+    g_idle_add_full(G_PRIORITY_DEFAULT_IDLE,
+                    fix_open_color_dialogs,
+                    window ? g_object_ref(window) : NULL,
+                    window ? (GDestroyNotify)g_object_unref : NULL);
     g_object_unref(dialog);
 }
 

@@ -199,7 +199,7 @@
               <input id="emblem-search-input" type="search" placeholder="Search emblems (e.g. crown, star, eagle)..." autocomplete="off" />
             </div>
             <span id="emblem-count-label" class="dim-label shelf-count">Loading...</span>
-            <button id="import-svg-btn" class="icon-btn flat" title="Import Custom SVG Emblem" aria-label="Import Custom SVG Emblem">
+            <button id="import-svg-btn" class="icon-btn flat" title="Import Custom SVG Emblem(s)" aria-label="Import Custom SVG Emblem(s)">
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
             </button>
           </div>
@@ -285,7 +285,7 @@
 
   <!-- Hidden file inputs -->
   <input id="file-open-flag" type="file" accept=".flag,.json" class="hidden" />
-  <input id="file-import-svg" type="file" accept=".svg,image/svg+xml" class="hidden" />
+  <input id="file-import-svg" type="file" accept=".svg,image/svg+xml" multiple class="hidden" />
 
   <!-- =====================================================================
        MODALS & TOAST OVERLAY

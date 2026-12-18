@@ -637,7 +637,7 @@ static void on_toggle_drawer_clicked(GtkButton *btn, gpointer user_data) {
 
 typedef struct {
     SvgViewer *viewer;
-    char *source_path;
+    GPtrArray *source_paths;
     GtkWidget *dialog;
     GtkWidget *merge_check;
     GtkWidget *tags_entry;
@@ -646,107 +646,11 @@ typedef struct {
 static void free_custom_emblem_dialog_data(gpointer data) {
     CustomEmblemDialogData *d = (CustomEmblemDialogData*)data;
     if (!d) return;
-    g_free(d->source_path);
+    if (d->source_paths) g_ptr_array_unref(d->source_paths);
     g_free(d);
 }
 
-static void save_custom_svg_tag_data(const char *stem, GList *tag_list) {
-    gchar *json_path = path_get_custom_svgs_json_path();
-    cJSON *root = NULL;
-    gchar *content = NULL;
-    if (g_file_get_contents(json_path, &content, NULL, NULL)) {
-        root = cJSON_Parse(content);
-        g_free(content);
-    }
-    if (!root) {
-        root = cJSON_CreateObject();
-    }
-
-    if (cJSON_GetObjectItem(root, stem)) {
-        cJSON_DeleteItemFromObject(root, stem);
-    }
-
-    cJSON *stem_obj = cJSON_CreateObject();
-    cJSON *arr = cJSON_CreateArray();
-    for (GList *l = tag_list; l != NULL; l = l->next) {
-        cJSON_AddItemToArray(arr, cJSON_CreateString((const char*)l->data));
-    }
-    cJSON_AddItemToObject(stem_obj, "tags", arr);
-    cJSON_AddItemToObject(root, stem, stem_obj);
-
-    char *json_out = cJSON_Print(root);
-    if (json_out) {
-        g_file_set_contents(json_path, json_out, -1, NULL);
-        cJSON_free(json_out);
-    }
-    cJSON_Delete(root);
-    g_free(json_path);
-}
-
-static void process_custom_svg(SvgViewer *viewer, const char *source_path, gboolean merge_colors, const char *tags_str) {
-    char *basename = g_path_get_basename(source_path);
-    char *stem = g_strdup(basename);
-    char *dot = strrchr(stem, '.');
-    if (dot) *dot = '\0';
-
-    gchar *custom_svgs_dir = path_get_custom_svgs_dir();
-    gchar *custom_pngs_dir = path_get_custom_svgs_pngs_dir();
-
-    char *dest_svg = g_build_filename(custom_svgs_dir, basename, NULL);
-    gchar *png_name = g_strdup_printf("%s.png", stem);
-    char *dest_png = g_build_filename(custom_pngs_dir, png_name, NULL);
-    g_free(png_name);
-    g_free(custom_svgs_dir);
-    g_free(custom_pngs_dir);
-
-    // Read source SVG
-    gchar *raw_svg = NULL;
-    gsize raw_len = 0;
-    GError *err = NULL;
-    if (!g_file_get_contents(source_path, &raw_svg, &raw_len, &err)) {
-        if (viewer->toast_overlay) {
-            gchar *msg = g_strdup_printf("Failed to read SVG: %s", err ? err->message : "unknown");
-            adw_toast_overlay_add_toast(viewer->toast_overlay, adw_toast_new(msg));
-            g_free(msg);
-        }
-        if (err) g_error_free(err);
-        g_free(basename);
-        g_free(stem);
-        g_free(dest_svg);
-        g_free(dest_png);
-        return;
-    }
-
-    // Tag SVG colors based on merge_colors setting
-    double threshold = merge_colors ? COLOR_CLUSTER_THRESHOLD : 2.0;
-    gchar *tagged = tag_svg_colors(raw_svg, raw_len, threshold);
-    const gchar *final_svg = tagged ? tagged : raw_svg;
-    g_file_set_contents(dest_svg, final_svg, -1, NULL);
-    if (tagged) g_free(tagged);
-    g_free(raw_svg);
-
-    // Rasterize thumbnail to PNG
-    RsvgHandle *h = rsvg_handle_new_from_file(dest_svg, NULL);
-    if (h) {
-        cairo_surface_t *surf = cairo_image_surface_create(CAIRO_FORMAT_ARGB32, 100, 100);
-        cairo_t *cr = cairo_create(surf);
-        double w = 100.0, height = 100.0;
-        rsvg_handle_get_intrinsic_size_in_pixels(h, &w, &height);
-        if (w <= 0.0 || height <= 0.0) {
-            w = 100.0;
-            height = 100.0;
-        }
-        double scale = 100.0 / fmax(w, height);
-        cairo_scale(cr, scale, scale);
-        RsvgRectangle vp = { 0, 0, w, height };
-        rsvg_handle_render_document(h, cr, &vp, NULL);
-        cairo_surface_write_to_png(surf, dest_png);
-        cairo_destroy(cr);
-        cairo_surface_destroy(surf);
-        g_object_unref(h);
-    }
-
-    // Parse tags (comma separated, trimmed, lowercased, deduplicated)
+static GList* parse_tags_list(const char *tags_str) {
     GList *tag_list = NULL;
     if (tags_str && *tags_str) {
         gchar **tokens = g_strsplit(tags_str, ",", -1);
@@ -771,9 +675,95 @@ static void process_custom_svg(SvgViewer *viewer, const char *source_path, gbool
         }
         g_strfreev(tokens);
     }
+    return tag_list;
+}
 
-    // Persist tags to custom_svgs/custom_svg_data.json
-    save_custom_svg_tag_data(stem, tag_list);
+static void update_json_root_tag_data(cJSON *root, const char *stem, GList *tag_list) {
+    if (!root || !stem) return;
+    if (cJSON_GetObjectItem(root, stem)) {
+        cJSON_DeleteItemFromObject(root, stem);
+    }
+    cJSON *stem_obj = cJSON_CreateObject();
+    cJSON *arr = cJSON_CreateArray();
+    for (GList *l = tag_list; l != NULL; l = l->next) {
+        cJSON_AddItemToArray(arr, cJSON_CreateString((const char*)l->data));
+    }
+    cJSON_AddItemToObject(stem_obj, "tags", arr);
+    cJSON_AddItemToObject(root, stem, stem_obj);
+}
+
+static gboolean process_single_custom_svg(SvgViewer *viewer,
+                                          const char *source_path,
+                                          gboolean merge_colors,
+                                          const char *tags_str,
+                                          cJSON *json_root,
+                                          char **out_basename) {
+    char *basename = g_path_get_basename(source_path);
+    char *stem = g_strdup(basename);
+    char *dot = strrchr(stem, '.');
+    if (dot) *dot = '\0';
+
+    gchar *custom_svgs_dir = path_get_custom_svgs_dir();
+    gchar *custom_pngs_dir = path_get_custom_svgs_pngs_dir();
+
+    char *dest_svg = g_build_filename(custom_svgs_dir, basename, NULL);
+    gchar *png_name = g_strdup_printf("%s.png", stem);
+    char *dest_png = g_build_filename(custom_pngs_dir, png_name, NULL);
+    g_free(png_name);
+    g_free(custom_svgs_dir);
+    g_free(custom_pngs_dir);
+
+    // Read source SVG
+    gchar *raw_svg = NULL;
+    gsize raw_len = 0;
+    GError *err = NULL;
+    if (!g_file_get_contents(source_path, &raw_svg, &raw_len, &err)) {
+        if (err) g_error_free(err);
+        if (out_basename) *out_basename = basename;
+        else g_free(basename);
+        g_free(stem);
+        g_free(dest_svg);
+        g_free(dest_png);
+        return FALSE;
+    }
+
+    // Tag SVG colors based on merge_colors setting
+    double threshold = merge_colors ? COLOR_CLUSTER_THRESHOLD : 2.0;
+    gchar *tagged = tag_svg_colors(raw_svg, raw_len, threshold);
+    const gchar *final_svg = tagged ? tagged : raw_svg;
+    g_file_set_contents(dest_svg, final_svg, -1, NULL);
+    if (tagged) g_free(tagged);
+    g_free(raw_svg);
+
+    // Rasterize thumbnail to PNG
+    RsvgHandle *h = rsvg_handle_new_from_file(dest_svg, NULL);
+    if (h) {
+        cairo_surface_t *surf = cairo_image_surface_create(CAIRO_FORMAT_ARGB32, 100, 100);
+        cairo_t *cr = cairo_create(surf);
+        double w = 100.0, height = 100.0;
+        rsvg_handle_get_intrinsic_size_in_pixels(h, &w, &height);
+        if (w <= 0.0 || height <= 0.0) {
+            w = 100.0;
+            height = 100.0;
+        }
+        double scale = 100.0 / fmax(w, height);
+        double ox = (100.0 - w * scale) / 2.0;
+        double oy = (100.0 - height * scale) / 2.0;
+        cairo_translate(cr, ox, oy);
+        cairo_scale(cr, scale, scale);
+        RsvgRectangle vp = { 0, 0, w, height };
+        rsvg_handle_render_document(h, cr, &vp, NULL);
+        cairo_surface_write_to_png(surf, dest_png);
+        cairo_destroy(cr);
+        cairo_surface_destroy(surf);
+        g_object_unref(h);
+    }
+
+    // Parse fresh tag list for this emblem
+    GList *tag_list = parse_tags_list(tags_str);
+
+    // Update JSON root in memory (persisted once at end of batch)
+    update_json_root_tag_data(json_root, stem, tag_list);
 
     // Remove existing item from viewer->store if replacing
     guint n_items = g_list_model_get_n_items(G_LIST_MODEL(viewer->store));
@@ -802,19 +792,84 @@ static void process_custom_svg(SvgViewer *viewer, const char *source_path, gbool
     g_list_store_insert(viewer->store, 0, new_item);
     g_object_unref(new_item);
 
-    gtk_filter_changed(GTK_FILTER(viewer->custom_filter), GTK_FILTER_CHANGE_DIFFERENT);
-    update_count_label(viewer);
+    if (out_basename) *out_basename = basename;
+    else g_free(basename);
+    g_free(stem);
+    g_free(dest_svg);
+    g_free(dest_png);
+    return TRUE;
+}
+
+static void process_custom_svgs_batch(SvgViewer *viewer,
+                                      GPtrArray *source_paths,
+                                      gboolean merge_colors,
+                                      const char *tags_str) {
+    if (!viewer || !source_paths || source_paths->len == 0) return;
+
+    gchar *json_path = path_get_custom_svgs_json_path();
+    cJSON *json_root = NULL;
+    gchar *content = NULL;
+    if (g_file_get_contents(json_path, &content, NULL, NULL)) {
+        json_root = cJSON_Parse(content);
+        g_free(content);
+    }
+    if (!json_root) {
+        json_root = cJSON_CreateObject();
+    }
+
+    guint imported = 0;
+    guint failed = 0;
+    char *single_basename = NULL;
+
+    // Insert in reverse order so imported emblems appear in selection order at the top
+    for (gint i = (gint)source_paths->len - 1; i >= 0; i--) {
+        const char *path = (const char*)g_ptr_array_index(source_paths, i);
+        char *bname = NULL;
+        if (process_single_custom_svg(viewer, path, merge_colors, tags_str, json_root, &bname)) {
+            imported++;
+        } else {
+            failed++;
+        }
+        if (source_paths->len == 1) {
+            single_basename = bname;
+        } else {
+            g_free(bname);
+        }
+    }
+
+    if (imported > 0) {
+        char *json_out = cJSON_Print(json_root);
+        if (json_out) {
+            g_file_set_contents(json_path, json_out, -1, NULL);
+            cJSON_free(json_out);
+        }
+        gtk_filter_changed(GTK_FILTER(viewer->custom_filter), GTK_FILTER_CHANGE_DIFFERENT);
+        update_count_label(viewer);
+    }
+
+    cJSON_Delete(json_root);
+    g_free(json_path);
 
     if (viewer->toast_overlay) {
-        gchar *msg = g_strdup_printf("Added custom emblem: %s", basename);
+        gchar *msg = NULL;
+        if (source_paths->len == 1) {
+            if (imported == 1) {
+                msg = g_strdup_printf("Added custom emblem: %s", single_basename ? single_basename : "emblem");
+            } else {
+                msg = g_strdup_printf("Failed to read SVG: %s", single_basename ? single_basename : "file");
+            }
+        } else if (imported > 0 && failed == 0) {
+            msg = g_strdup_printf("Added %u custom emblems", imported);
+        } else if (imported > 0 && failed > 0) {
+            msg = g_strdup_printf("Added %u custom emblems (%u failed)", imported, failed);
+        } else {
+            msg = g_strdup("Failed to import selected SVGs");
+        }
         adw_toast_overlay_add_toast(viewer->toast_overlay, adw_toast_new(msg));
         g_free(msg);
     }
 
-    g_free(basename);
-    g_free(stem);
-    g_free(dest_svg);
-    g_free(dest_png);
+    g_free(single_basename);
 }
 
 static void on_dialog_add_clicked(GtkButton *btn, gpointer user_data) {
@@ -826,15 +881,17 @@ static void on_dialog_add_clicked(GtkButton *btn, gpointer user_data) {
     const char *tags_text = gtk_editable_get_text(GTK_EDITABLE(data->tags_entry));
 
     SvgViewer *viewer = data->viewer;
-    char *source_path = g_strdup(data->source_path);
+    GPtrArray *paths_ref = data->source_paths ? g_ptr_array_ref(data->source_paths) : NULL;
     char *tags_copy = g_strdup(tags_text ? tags_text : "");
     GtkWidget *dlg = data->dialog;
     data->dialog = NULL;
 
     gtk_window_destroy(GTK_WINDOW(dlg));
 
-    process_custom_svg(viewer, source_path, merge_similar, tags_copy);
-    g_free(source_path);
+    if (paths_ref) {
+        process_custom_svgs_batch(viewer, paths_ref, merge_similar, tags_copy);
+        g_ptr_array_unref(paths_ref);
+    }
     g_free(tags_copy);
 }
 
@@ -865,22 +922,98 @@ static gboolean on_dialog_key_pressed(GtkEventControllerKey *controller,
     return GDK_EVENT_PROPAGATE;
 }
 
-static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path) {
+static GdkPaintable* render_preview_paintable(GPtrArray *source_paths) {
+    if (!source_paths || source_paths->len == 0) return NULL;
+    const int sz = 100;
+    cairo_surface_t *surf = cairo_image_surface_create(CAIRO_FORMAT_ARGB32, sz, sz);
+    cairo_t *cr = cairo_create(surf);
+    gboolean drew_any = FALSE;
+
+    if (source_paths->len == 1) {
+        const char *path = (const char*)g_ptr_array_index(source_paths, 0);
+        RsvgHandle *h = rsvg_handle_new_from_file(path, NULL);
+        if (h) {
+            double pw = 64.0, ph = 64.0;
+            rsvg_handle_get_intrinsic_size_in_pixels(h, &pw, &ph);
+            if (pw <= 0.0 || ph <= 0.0) { pw = 64.0; ph = 64.0; }
+            double scale = (double)sz / fmax(pw, ph);
+            double ox = (sz - pw * scale) / 2.0;
+            double oy = (sz - ph * scale) / 2.0;
+            cairo_save(cr);
+            cairo_translate(cr, ox, oy);
+            cairo_scale(cr, scale, scale);
+            RsvgRectangle vp = { 0, 0, pw, ph };
+            rsvg_handle_render_document(h, cr, &vp, NULL);
+            cairo_restore(cr);
+            g_object_unref(h);
+            drew_any = TRUE;
+        }
+    } else {
+        // Render a crisp 2x2 preview collage of up to the first 4 selected SVGs
+        guint preview_count = MIN(source_paths->len, 4);
+        const double cell = 46.0;
+        const double gap = 4.0;
+        const double pad = 2.0;
+        for (guint i = 0; i < preview_count; i++) {
+            const char *path = (const char*)g_ptr_array_index(source_paths, i);
+            RsvgHandle *h = rsvg_handle_new_from_file(path, NULL);
+            if (!h) continue;
+            double pw = 64.0, ph = 64.0;
+            rsvg_handle_get_intrinsic_size_in_pixels(h, &pw, &ph);
+            if (pw <= 0.0 || ph <= 0.0) { pw = 64.0; ph = 64.0; }
+            double scale = cell / fmax(pw, ph);
+            double cx = pad + (i % 2) * (cell + gap) + (cell - pw * scale) / 2.0;
+            double cy = pad + (i / 2) * (cell + gap) + (cell - ph * scale) / 2.0;
+            cairo_save(cr);
+            cairo_translate(cr, cx, cy);
+            cairo_scale(cr, scale, scale);
+            RsvgRectangle vp = { 0, 0, pw, ph };
+            rsvg_handle_render_document(h, cr, &vp, NULL);
+            cairo_restore(cr);
+            g_object_unref(h);
+            drew_any = TRUE;
+        }
+    }
+
+    cairo_destroy(cr);
+    cairo_surface_flush(surf);
+
+    GdkPaintable *paintable = NULL;
+    if (drew_any) {
+        int stride = cairo_image_surface_get_stride(surf);
+        GBytes *bytes = g_bytes_new(cairo_image_surface_get_data(surf), stride * sz);
+        GdkTexture *tex = gdk_memory_texture_new(sz, sz, GDK_MEMORY_B8G8R8A8_PREMULTIPLIED, bytes, stride);
+        g_bytes_unref(bytes);
+        if (tex) paintable = GDK_PAINTABLE(tex);
+    }
+    cairo_surface_destroy(surf);
+    return paintable;
+}
+
+static void show_custom_emblem_dialog(SvgViewer *viewer, GPtrArray *source_paths) {
+    if (!source_paths || source_paths->len == 0) return;
+    guint count = source_paths->len;
+    gboolean is_bulk = (count > 1);
+
     GtkRoot *root = gtk_widget_get_root(viewer->container);
     GtkWindow *parent_win = GTK_IS_WINDOW(root) ? GTK_WINDOW(root) : NULL;
 
+    gchar *win_title = is_bulk
+        ? g_strdup_printf("Add %u Custom Emblems", count)
+        : g_strdup("Add Custom Emblem");
+
     GtkWidget *dialog = gtk_window_new();
-    gtk_window_set_title(GTK_WINDOW(dialog), "Add Custom Emblem");
+    gtk_window_set_title(GTK_WINDOW(dialog), win_title);
     if (parent_win) {
         gtk_window_set_transient_for(GTK_WINDOW(dialog), parent_win);
     }
     gtk_window_set_modal(GTK_WINDOW(dialog), TRUE);
-    gtk_window_set_default_size(GTK_WINDOW(dialog), 420, -1);
+    gtk_window_set_default_size(GTK_WINDOW(dialog), 440, -1);
     gtk_window_set_resizable(GTK_WINDOW(dialog), FALSE);
 
     CustomEmblemDialogData *data = g_new0(CustomEmblemDialogData, 1);
     data->viewer = viewer;
-    data->source_path = g_strdup(source_path);
+    data->source_paths = g_ptr_array_ref(source_paths);
     data->dialog = dialog;
 
     g_object_set_data_full(G_OBJECT(dialog), "custom-dialog-data", data, free_custom_emblem_dialog_data);
@@ -892,37 +1025,12 @@ static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path
     gtk_widget_set_margin_end(main_box, 22);
     gtk_window_set_child(GTK_WINDOW(dialog), main_box);
 
-    // Header with thumbnail & name
+    // Header with thumbnail (single or 2x2 collage) & title
     GtkWidget *header_box = gtk_box_new(GTK_ORIENTATION_HORIZONTAL, 14);
     gtk_widget_set_valign(header_box, GTK_ALIGN_CENTER);
 
     GtkWidget *preview_img = NULL;
-    GdkPaintable *preview_paintable = NULL;
-    RsvgHandle *prev_h = rsvg_handle_new_from_file(source_path, NULL);
-    if (prev_h) {
-        double pw = 64.0, ph = 64.0;
-        rsvg_handle_get_intrinsic_size_in_pixels(prev_h, &pw, &ph);
-        if (pw <= 0.0 || ph <= 0.0) { pw = 64.0; ph = 64.0; }
-        int sz = 100;
-        double scale = (double)sz / fmax(pw, ph);
-        double ox = (sz - pw * scale) / 2.0;
-        double oy = (sz - ph * scale) / 2.0;
-        cairo_surface_t *surf = cairo_image_surface_create(CAIRO_FORMAT_ARGB32, sz, sz);
-        cairo_t *cr = cairo_create(surf);
-        cairo_translate(cr, ox, oy);
-        cairo_scale(cr, scale, scale);
-        RsvgRectangle vp = { 0, 0, pw, ph };
-        rsvg_handle_render_document(prev_h, cr, &vp, NULL);
-        cairo_destroy(cr);
-        cairo_surface_flush(surf);
-        int stride = cairo_image_surface_get_stride(surf);
-        GBytes *bytes = g_bytes_new(cairo_image_surface_get_data(surf), stride * sz);
-        GdkTexture *tex = gdk_memory_texture_new(sz, sz, GDK_MEMORY_B8G8R8A8_PREMULTIPLIED, bytes, stride);
-        g_bytes_unref(bytes);
-        cairo_surface_destroy(surf);
-        g_object_unref(prev_h);
-        if (tex) preview_paintable = GDK_PAINTABLE(tex);
-    }
+    GdkPaintable *preview_paintable = render_preview_paintable(source_paths);
     if (preview_paintable) {
         preview_img = gtk_image_new_from_paintable(preview_paintable);
         g_object_unref(preview_paintable);
@@ -942,21 +1050,57 @@ static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path
     GtkWidget *title_box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 3);
     gtk_widget_set_valign(title_box, GTK_ALIGN_CENTER);
 
-    GtkWidget *title_lbl = gtk_label_new("Add Custom Emblem");
+    GtkWidget *title_lbl = gtk_label_new(win_title);
     gtk_widget_add_css_class(title_lbl, "title-4");
     gtk_widget_set_halign(title_lbl, GTK_ALIGN_START);
     gtk_box_append(GTK_BOX(title_box), title_lbl);
+    g_free(win_title);
 
-    char *basename = g_path_get_basename(source_path);
-    GtkWidget *file_lbl = gtk_label_new(basename);
+    gchar *subtitle = NULL;
+    if (is_bulk) {
+        subtitle = g_strdup_printf("%u SVG files selected — shared settings below apply to all.", count);
+    } else {
+        subtitle = g_path_get_basename((const char*)g_ptr_array_index(source_paths, 0));
+    }
+    GtkWidget *file_lbl = gtk_label_new(subtitle);
     gtk_widget_add_css_class(file_lbl, "dim-label");
     gtk_label_set_ellipsize(GTK_LABEL(file_lbl), PANGO_ELLIPSIZE_MIDDLE);
     gtk_widget_set_halign(file_lbl, GTK_ALIGN_START);
     gtk_box_append(GTK_BOX(title_box), file_lbl);
-    g_free(basename);
+    g_free(subtitle);
 
     gtk_box_append(GTK_BOX(header_box), title_box);
     gtk_box_append(GTK_BOX(main_box), header_box);
+
+    // Compact scrollable list of selected filenames for bulk imports
+    if (is_bulk) {
+        GtkWidget *list_scroll = gtk_scrolled_window_new();
+        gtk_scrolled_window_set_policy(GTK_SCROLLED_WINDOW(list_scroll),
+                                       GTK_POLICY_NEVER, GTK_POLICY_AUTOMATIC);
+        gtk_scrolled_window_set_propagate_natural_height(GTK_SCROLLED_WINDOW(list_scroll), TRUE);
+        gtk_scrolled_window_set_max_content_height(GTK_SCROLLED_WINDOW(list_scroll), 108);
+        gtk_widget_add_css_class(list_scroll, "card");
+
+        GtkWidget *list_box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 2);
+        gtk_widget_set_margin_top(list_box, 8);
+        gtk_widget_set_margin_bottom(list_box, 8);
+        gtk_widget_set_margin_start(list_box, 10);
+        gtk_widget_set_margin_end(list_box, 10);
+
+        for (guint i = 0; i < count; i++) {
+            char *bname = g_path_get_basename((const char*)g_ptr_array_index(source_paths, i));
+            GtkWidget *row_lbl = gtk_label_new(bname);
+            gtk_widget_add_css_class(row_lbl, "caption");
+            gtk_widget_add_css_class(row_lbl, "dim-label");
+            gtk_label_set_ellipsize(GTK_LABEL(row_lbl), PANGO_ELLIPSIZE_MIDDLE);
+            gtk_widget_set_halign(row_lbl, GTK_ALIGN_START);
+            gtk_box_append(GTK_BOX(list_box), row_lbl);
+            g_free(bname);
+        }
+
+        gtk_scrolled_window_set_child(GTK_SCROLLED_WINDOW(list_scroll), list_box);
+        gtk_box_append(GTK_BOX(main_box), list_scroll);
+    }
 
     gtk_box_append(GTK_BOX(main_box), gtk_separator_new(GTK_ORIENTATION_HORIZONTAL));
 
@@ -966,7 +1110,8 @@ static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path
     gtk_check_button_set_active(GTK_CHECK_BUTTON(data->merge_check), TRUE);
     gtk_box_append(GTK_BOX(merge_box), data->merge_check);
 
-    GtkWidget *merge_desc = gtk_label_new("Combines subtle variations into unified color groups. Uncheck to keep every distinct shade separate.");
+    GtkWidget *merge_desc = gtk_label_new(
+        "Combines subtle variations into unified color groups. Uncheck to keep every distinct shade separate.");
     gtk_widget_add_css_class(merge_desc, "dim-label");
     gtk_widget_add_css_class(merge_desc, "caption");
     gtk_label_set_wrap(GTK_LABEL(merge_desc), TRUE);
@@ -977,16 +1122,21 @@ static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path
 
     // Option 2: Tags entry
     GtkWidget *tags_box = gtk_box_new(GTK_ORIENTATION_VERTICAL, 6);
-    GtkWidget *tags_lbl = gtk_label_new("Tags");
+    GtkWidget *tags_lbl = gtk_label_new(is_bulk ? "Shared Tags" : "Tags");
     gtk_widget_add_css_class(tags_lbl, "heading");
     gtk_widget_set_halign(tags_lbl, GTK_ALIGN_START);
     gtk_box_append(GTK_BOX(tags_box), tags_lbl);
 
     data->tags_entry = gtk_entry_new();
-    gtk_entry_set_placeholder_text(GTK_ENTRY(data->tags_entry), "e.g. bird, animal, eagle");
+    gtk_entry_set_placeholder_text(GTK_ENTRY(data->tags_entry),
+        is_bulk ? "e.g. hytale, faction, emblem" : "e.g. bird, animal, eagle");
     gtk_box_append(GTK_BOX(tags_box), data->tags_entry);
 
-    GtkWidget *tags_desc = gtk_label_new("Separate tags with commas so you can find this emblem via the search bar.");
+    gchar *tags_desc_str = is_bulk
+        ? g_strdup_printf("Applied to all %u emblems. Separate tags with commas so you can find them via the search bar.", count)
+        : g_strdup("Separate tags with commas so you can find this emblem via the search bar.");
+    GtkWidget *tags_desc = gtk_label_new(tags_desc_str);
+    g_free(tags_desc_str);
     gtk_widget_add_css_class(tags_desc, "dim-label");
     gtk_widget_add_css_class(tags_desc, "caption");
     gtk_label_set_wrap(GTK_LABEL(tags_desc), TRUE);
@@ -1004,7 +1154,11 @@ static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path
     g_signal_connect(cancel_btn, "clicked", G_CALLBACK(on_dialog_cancel_clicked), data);
     gtk_box_append(GTK_BOX(btn_box), cancel_btn);
 
-    GtkWidget *add_btn = gtk_button_new_with_label("Add Emblem");
+    gchar *add_lbl = is_bulk
+        ? g_strdup_printf("Add %u Emblems", count)
+        : g_strdup("Add Emblem");
+    GtkWidget *add_btn = gtk_button_new_with_label(add_lbl);
+    g_free(add_lbl);
     gtk_widget_add_css_class(add_btn, "suggested-action");
     g_signal_connect(add_btn, "clicked", G_CALLBACK(on_dialog_add_clicked), data);
     gtk_box_append(GTK_BOX(btn_box), add_btn);
@@ -1019,28 +1173,40 @@ static void show_custom_emblem_dialog(SvgViewer *viewer, const char *source_path
     gtk_window_present(GTK_WINDOW(dialog));
 }
 
-static void on_custom_file_chosen(GObject *source, GAsyncResult *res, gpointer user_data) {
+static void on_custom_files_chosen(GObject *source, GAsyncResult *res, gpointer user_data) {
     SvgViewer *viewer = (SvgViewer*)user_data;
     GError *error = NULL;
-    GFile *file = gtk_file_dialog_open_finish(GTK_FILE_DIALOG(source), res, &error);
-    if (!file) {
+    GListModel *files = gtk_file_dialog_open_multiple_finish(GTK_FILE_DIALOG(source), res, &error);
+    if (!files) {
         if (error) g_error_free(error);
         return;
     }
 
-    char *path = g_file_get_path(file);
-    g_object_unref(file);
-    if (!path) return;
+    GPtrArray *paths = g_ptr_array_new_with_free_func(g_free);
+    guint n = g_list_model_get_n_items(files);
+    for (guint i = 0; i < n; i++) {
+        GFile *file = G_FILE(g_list_model_get_item(files, i));
+        if (file) {
+            char *path = g_file_get_path(file);
+            if (path) {
+                g_ptr_array_add(paths, path);
+            }
+            g_object_unref(file);
+        }
+    }
+    g_object_unref(files);
 
-    show_custom_emblem_dialog(viewer, path);
-    g_free(path);
+    if (paths->len > 0) {
+        show_custom_emblem_dialog(viewer, paths);
+    }
+    g_ptr_array_unref(paths);
 }
 
 static void on_add_custom_svg_clicked(GtkButton *btn, gpointer user_data) {
     (void)btn;
     SvgViewer *viewer = (SvgViewer*)user_data;
     GtkFileDialog *dialog = gtk_file_dialog_new();
-    gtk_file_dialog_set_title(dialog, "Select Custom SVG Emblem");
+    gtk_file_dialog_set_title(dialog, "Select Custom SVG Emblem(s)");
 
     GtkFileFilter *filter = gtk_file_filter_new();
     gtk_file_filter_set_name(filter, "SVG files (*.svg)");
@@ -1054,7 +1220,7 @@ static void on_add_custom_svg_clicked(GtkButton *btn, gpointer user_data) {
     g_object_unref(filters);
 
     GtkRoot *root = gtk_widget_get_root(viewer->container);
-    gtk_file_dialog_open(dialog, GTK_WINDOW(root), NULL, on_custom_file_chosen, viewer);
+    gtk_file_dialog_open_multiple(dialog, GTK_WINDOW(root), NULL, on_custom_files_chosen, viewer);
     g_object_unref(dialog);
 }
 
@@ -1321,7 +1487,7 @@ SvgViewer* svg_viewer_new(SvgSelectedCallback on_selected, AdwToastOverlay *toas
 
     // Add Custom SVG Button
     GtkWidget *add_btn = gtk_button_new_from_icon_name("list-add-symbolic");
-    gtk_widget_set_tooltip_text(add_btn, "Import Custom SVG Emblem");
+    gtk_widget_set_tooltip_text(add_btn, "Import Custom SVG Emblem(s)");
     gtk_widget_add_css_class(add_btn, "flat");
     gtk_widget_set_valign(add_btn, GTK_ALIGN_CENTER);
     g_signal_connect(add_btn, "clicked", G_CALLBACK(on_add_custom_svg_clicked), viewer);

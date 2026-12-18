@@ -43,7 +43,7 @@ Section "Vexi Core" SecCore
     ; Windows Add/Remove Programs integration
     WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "DisplayName" "Vexi"
     WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "DisplayIcon" "$INSTDIR\vexi.exe,0"
-    WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "DisplayVersion" "1.1.0"
+    WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "DisplayVersion" "1.2.0"
     WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "Publisher" "Mumfee"
     WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "UninstallString" '"$INSTDIR\uninstall.exe"'
     WriteRegDWORD HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\Vexi" "NoModify" 1
