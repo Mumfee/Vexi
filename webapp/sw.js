@@ -1,6 +1,6 @@
 // Vexi PWA Service Worker — Offline App Shell + On-Demand Emblem Caching
 
-const CACHE_VERSION = 'vexi-pwa-v4';
+const CACHE_VERSION = 'vexi-pwa-v5';
 const ASSET_CACHE = 'vexi-assets-v2';
 
 const APP_SHELL = [
@@ -8,6 +8,7 @@ const APP_SHELL = [
   './index.html',
   './manifest.webmanifest',
   './icon.svg',
+  './apple-touch-icon.png',
   './icon-192.png',
   './icon-512.png',
   './css/styles.css',

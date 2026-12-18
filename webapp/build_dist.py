@@ -18,7 +18,7 @@ def main():
     os.makedirs(DIST_DIR, exist_ok=True)
 
     # Copy webapp shell files
-    for item in ("index.html", "manifest.webmanifest", "sw.js", "icon.svg", "icon-192.png", "icon-512.png"):
+    for item in ("index.html", "manifest.webmanifest", "sw.js", "icon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png"):
         src = os.path.join(WEBAPP_DIR, item)
         if os.path.exists(src):
             shutil.copy2(src, os.path.join(DIST_DIR, item))
