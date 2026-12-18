@@ -1,6 +1,6 @@
 // Vexi PWA Service Worker — Offline App Shell + On-Demand Emblem Caching
 
-const CACHE_VERSION = 'vexi-pwa-v6';
+const CACHE_VERSION = 'vexi-pwa-v7';
 const ASSET_CACHE = 'vexi-assets-v2';
 
 const APP_SHELL = [
@@ -26,7 +26,13 @@ const APP_SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_VERSION)
-      .then((cache) => cache.addAll(APP_SHELL))
+      .then((cache) => Promise.all(
+        APP_SHELL.map((u) =>
+          fetch(u, { cache: 'no-cache' })
+            .then((resp) => (resp.ok ? cache.put(u, resp) : null))
+            .catch(() => null)
+        )
+      ))
       .then(() => self.skipWaiting())
   );
 });
@@ -64,9 +70,9 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Network-first with offline fallback for app shell
+  // Network-first (bypassing 10-min GitHub Pages HTTP cache) with offline fallback
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: 'no-cache' })
       .then((resp) => {
         if (resp.ok) {
           caches.open(CACHE_VERSION).then((c) => c.put(req, resp.clone()));
